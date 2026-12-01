@@ -1,0 +1,383 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.225
+David: Welcome to LitShare.
+
+00:00:03.475 --> 00:00:06.400
+This is Protein Degradation English
+Corner.
+
+00:00:06.462 --> 00:00:07.712
+Episode thirteen.
+
+00:00:09.650 --> 00:00:12.575
+Nature, Peng R. Chen.
+
+00:00:13.850 --> 00:00:18.875
+RNA Codon Expansion: New Words for the
+Genetic Code.
+
+00:00:21.050 --> 00:00:27.550
+For five episodes we have used genetic
+code expansion to install caged amino
+acids into proteins.
+
+00:00:28.775 --> 00:00:34.000
+Today we step back to the foundation
+itself, and ask a simple question.
+
+00:00:34.775 --> 00:00:38.100
+Can we make genetic code expansion
+cleaner?
+
+00:00:39.175 --> 00:00:42.025
+Alex: The problem is the blank codon
+itself.
+
+00:00:42.800 --> 00:00:52.100
+The classic method reassigns a stop codon,
+usually U G A, and tells the ribosome to
+put a new amino acid there instead of
+stopping.
+
+00:00:52.925 --> 00:00:54.875
+But stop codons are everywhere.
+
+00:00:55.675 --> 00:01:00.325
+U G A alone is about half of all stop
+codons in the human genome.
+
+00:01:01.000 --> 00:01:11.000
+So the suppressor t R N A also reads
+through stop codons on ordinary messages,
+making longer, wrong proteins all over the
+cell.
+
+00:01:11.425 --> 00:01:14.200
+David: And those mistakes are not
+harmless.
+
+00:01:15.875 --> 00:01:16.150
+Alex: No.
+
+00:01:16.450 --> 00:01:21.975
+Extra readthrough is linked to protein
+mislocalisation, aggregation, and
+instability.
+
+00:01:22.625 --> 00:01:23.875
+It is a real cost.
+
+00:01:24.675 --> 00:01:34.500
+The field has tried to fix it with recoded
+genomes and orthogonal ribosomes in
+bacteria, but moving those tricks into
+mammalian cells is hard.
+
+00:01:35.175 --> 00:01:40.675
+So this paper, from Peng R. Chen and
+Chengqi Yi, takes a different route.
+
+00:01:41.275 --> 00:01:44.200
+Do not hijack a codon that already exists.
+
+00:01:44.800 --> 00:01:45.225
+Write a new one.
+
+00:01:46.225 --> 00:01:47.725
+David: Write a new codon.
+
+00:01:48.275 --> 00:01:48.675
+How?
+
+00:01:49.450 --> 00:01:51.000
+Alex: With pseudouridine, called psi.
+
+00:01:52.175 --> 00:01:57.675
+It is a small chemical tweak to the RNA
+letter U, and it already exists in our
+cells.
+
+00:01:58.375 --> 00:02:14.450
+The team uses a programmable guide R N A,
+a guide sno R N A, plus an enzyme called D
+K C one, in a tool named RESTART, to
+convert one chosen U into psi on one
+chosen message.
+
+00:02:15.225 --> 00:02:33.475
+A stop codon U G A becomes psi G A. A stop
+codon U A A becomes psi A A. U A G becomes
+psi A G. Three new codons that do not
+exist anywhere in the natural genetic
+code.
+
+00:02:34.175 --> 00:02:38.550
+David: So the first step is encoding,
+writing the new codon into the message.
+
+00:02:39.275 --> 00:02:40.000
+Does it work?
+
+00:02:40.700 --> 00:02:41.400
+Alex: Very well.
+
+00:02:41.750 --> 00:02:48.075
+On test reporters the psi yield ran from
+fifty-five to ninety-six percent,
+averaging about seventy-one.
+
+00:02:50.000 --> 00:02:51.275
+And it is specific.
+
+00:02:51.925 --> 00:03:00.400
+Scanning the whole transcriptome, they
+found only nine off-target psi sites, and
+none of them sits on a stop codon.
+
+00:03:01.075 --> 00:03:04.200
+The guide R N A only writes where it is
+told to.
+
+00:03:04.675 --> 00:03:06.125
+David: Encoding is half the job.
+
+00:03:06.975 --> 00:03:12.650
+The ribosome still has to read psi G A and
+put the right amino acid there.
+
+00:03:13.325 --> 00:03:14.700
+That needs a decoder t R N A.
+
+00:03:18.925 --> 00:03:20.175
+Alex: Exactly, and this was the hard part.
+
+00:03:20.825 --> 00:03:43.600
+The natural Pyl t R N A, the one genetic
+code expansion normally uses, could barely
+tell psi G A apart from ordinary U G A. So
+they screened a hundred and fifty
+variants, changing single letters in the
+anticodon stem-loop, the part of the t R N
+A that grips the codon.
+
+00:03:44.375 --> 00:03:47.600
+Mutations at position thirty-seven were
+the key.
+
+00:03:47.600 --> 00:04:02.550
+The winner, a variant called thirty-seven
+G, prefers psi G A by two point seven to
+eleven point seven fold, depending on the
+message, with about nineteen to twenty-one
+percent readthrough.
+
+00:04:03.750 --> 00:04:05.750
+David: Nineteen to twenty-one percent.
+
+00:04:06.125 --> 00:04:08.025
+That is the on-target efficiency.
+
+00:04:08.625 --> 00:04:11.200
+But the whole point is the off-target
+cost.
+
+00:04:11.975 --> 00:04:13.450
+How much cleaner is it, really?
+
+00:04:14.125 --> 00:04:20.050
+Alex: That is where they did the most
+careful measurement in the paper, ribosome
+profiling across the whole translatome.
+
+00:04:21.575 --> 00:04:27.275
+On the intended message, the new method
+and the old method read through at almost
+the same rate.
+
+00:04:28.000 --> 00:04:31.400
+But on every other message, the median
+off-target readthrough fell four fold.
+
+00:04:33.925 --> 00:04:38.925
+Counting transcripts, the number with
+strong off-target readthrough dropped from
+sixty-three to thirty-four.
+
+00:04:42.000 --> 00:04:47.900
+And for one natural readthrough gene, M D
+H one, the off-target signal fell twelve
+fold.
+
+00:04:49.875 --> 00:04:52.800
+The new codons leave the rest of the cell
+alone.
+
+00:04:53.200 --> 00:04:54.875
+David: What about the protein level?
+
+00:04:55.725 --> 00:04:59.875
+Ribosome profiling is one thing, wrong
+proteins are another.
+
+00:05:00.700 --> 00:05:03.625
+Alex: They checked that too, with mass
+spectrometry.
+
+00:05:04.325 --> 00:05:10.075
+Feeding cells a clickable amino acid, they
+counted the proteins that wrongly picked
+it up.
+
+00:05:10.575 --> 00:05:14.350
+The old method mislabelled a hundred and
+thirteen proteins.
+
+00:05:14.875 --> 00:05:15.250
+The new method, forty-three.
+
+00:05:17.400 --> 00:05:24.775
+And almost all of those forty-three were
+already on the old method's list, so it
+adds very little new damage.
+
+00:05:25.150 --> 00:05:27.100
+David: So the foundation is stronger.
+
+00:05:28.000 --> 00:05:29.350
+What can you build on it?
+
+00:05:29.350 --> 00:05:33.200
+Alex: The same caged amino acids we have
+seen all series.
+
+00:05:33.850 --> 00:05:50.625
+They put T C O K, a lysine caged with a
+strained ring, into S R C kinase at lysine
+two ninety-five, the spot that holds A T
+P. The kinase is dead until a tetrazine
+called Me two T Z cuts the cage off.
+
+00:05:51.400 --> 00:05:59.700
+Then S R C wakes up, and its known targets
+light up with phosphate, including its own
+autophosphorylation site, tyrosine four
+one six.
+
+00:06:02.625 --> 00:06:09.375
+It is the same tetrazine trick as episode
+nine, but now the cage is delivered by a
+cleaner code.
+
+00:06:09.675 --> 00:06:11.550
+David: And the other two codons?
+
+00:06:12.975 --> 00:06:20.350
+Alex: Psi A A works the same way, with
+about a hundred percent psi yield on one
+reporter and a two point one fold
+preference.
+
+00:06:22.125 --> 00:06:26.525
+Psi A G needed a second round of
+screening, a double mutant, and reached
+about fifteen percent readthrough.
+
+00:06:29.250 --> 00:06:38.925
+They proved it on p fifty-three, putting
+the caged lysine at lysine three oh five,
+the spot that sends p fifty-three into the
+nucleus.
+
+00:06:39.825 --> 00:06:43.375
+Caged, p fifty-three stays in the
+cytoplasm.
+
+00:06:44.025 --> 00:06:46.525
+Cut the cage, it moves into the nucleus.
+
+00:06:47.350 --> 00:06:50.725
+A protein's address, controlled by a new
+codon.
+
+00:06:51.100 --> 00:06:52.625
+David: Three new codons.
+
+00:06:53.100 --> 00:06:54.825
+Are they independent of each other?
+
+00:06:56.325 --> 00:06:56.775
+Alex: Yes, and that is the point.
+
+00:06:58.275 --> 00:07:08.975
+The three pairs, psi G A, psi A A, and psi
+A G, each with its own decoder t R N A,
+are mutually orthogonal.
+
+00:07:09.675 --> 00:07:10.425
+They do not cross-talk.
+
+00:07:11.725 --> 00:07:31.275
+And the new method cooperates with the old
+one, so you can put two different new
+amino acids into the same protein: T C O K
+at lysine two ninety-five and Boc K at
+tyrosine five twenty-seven in S R C, one
+by the new code, one by the old.
+
+00:07:31.338 --> 00:07:33.088
+David: What are the limits?
+
+00:07:33.150 --> 00:07:35.375
+Alex: Three, stated by the authors.
+
+00:07:36.225 --> 00:07:44.350
+First, they only built new codons from
+stop codons so far, though in principle
+the same trick could reach sense codons.
+
+00:07:44.775 --> 00:07:51.425
+Second, the readthrough is still partial,
+around fifteen to twenty-one percent, not
+complete.
+
+00:07:52.275 --> 00:08:00.500
+Third, the psi A G decoder needed extra
+engineering, so not every new codon will
+be equally easy.
+
+00:08:01.175 --> 00:08:03.875
+But the bigger idea is the alphabet
+itself.
+
+00:08:04.675 --> 00:08:12.175
+More than a hundred and fifty RNA
+modifications are known, and each one
+could in principle become a new letter.
+
+00:08:12.175 --> 00:08:33.250
+David: So the arc of the series: episodes
+eight to eleven used genetic code
+expansion to switch proteins on, episode
+twelve built a drug from the same
+chemistry, and now episode thirteen goes
+back and rebuilds the tool itself, so the
+next generation of switches can be
+cleaner.
+
+00:08:33.950 --> 00:08:34.475
+Alex: Exactly.
+
+00:08:35.100 --> 00:08:38.750
+The code got a new letter, and the cell
+barely noticed.
+
+00:08:39.575 --> 00:08:41.175
+David: That is a good place to stop.
+
+00:08:42.075 --> 00:08:47.000
+You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+00:08:47.725 --> 00:08:48.800
+See you next time.

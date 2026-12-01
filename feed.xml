@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP13 | Nature | Peng R. Chen: RNA Codon Expansion: New Words for the Genetic Code</title>
+      <description><![CDATA[Every decaging switch in this series depended on genetic code expansion — hijacking a stop codon to install a caged amino acid. But stop codons are not blank: the cell's release factors compete for them, and the machinery leaks into other proteins. In this 2025 Nature paper, the Chen group, with Chengqi Yi, rewrote the foundation. A programmable guide RNA installs pseudouridine at a chosen spot on a specific mRNA, creating new codons — ΨGA, ΨAA, ΨAG — that do not exist in nature. Engineered tRNAs read them and insert non-canonical amino acids, with only nine off-target edits across the whole transcriptome and four-fold less off-target readthrough than classic code expansion. They proved it by caging and uncaging SRC kinase and by controlling p53's nuclear localisation. The three Ψ codon systems are mutually orthogonal, and they can combine with classic code expansion to install two different non-canonical amino acids in one protein. The limits: readthrough is partial, around 15–21%, and only stop codons have been rewritten so far.
+
+Paper: Liu, J. et al. "RNA codon expansion via programmable pseudouridine editing and decoding." Nature (2025). DOI: 10.1038/s41586-025-09165-x]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP13-0.8X.mp3" length="2118029" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP13-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP13-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 10:38:29 +0800</pubDate>
+      <itunes:duration>8:49</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP12 | Cell | Peng R. Chen: Multi-TAC: One Molecule, Three Immune Signals</title>
       <description><![CDATA[Most immunotherapies pull one lever: a checkpoint antibody, a T-cell engager, a vaccine. In this 2024 Cell paper, the Chen group built a molecule that pulls three at once. A triple-orthogonal linker, T-Linker, assembles multimodal targeting chimeras — Multi-TACs — one molecule carrying three modules. The lead, EGFR-CD3-PDL1, targets the tumour, engages T cells, and engages dendritic cells, physically bringing both immune cell types together on the tumour. In co-culture it beat all three bispecific controls by one to over four orders of magnitude, and in three humanised mouse models it shrank tumours to under 200 cubic millimetres. In patient-derived tumour clusters from 44 samples across six cancers, it worked in 75% overall and 87% of lung cancers, beating pembrolizumab in six of seven lung samples. The catch: the three-cell complexes have not yet been seen inside a living tumour, and the linker and half-life still need optimisation.
 
