@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP9 | Nat Chem Biol | Peng R. Chen: Diels-Alder Decaging: A Five-Minute Protein Switch</title>
+      <description><![CDATA[Palladium can switch a protein on, but it takes three hours. The Chen group wanted a faster switch. In this 2014 follow-up, they replaced the metal with a purely organic reaction: the inverse electron-demand Diels-Alder reaction between a trans-cyclooctene-caged lysine and a dimethyl tetrazine. The axial isomer of the TCO cage reacts in minutes — over 95% uncaged in five minutes — while the equatorial isomer needs three hours, a stereochemical detail that confirms the mechanism. In living cells, a caged firefly luciferase recovered over 80% of its activity within 15 minutes, and the tetrazine showed little toxicity even at five times the working dose. The limitation: only two proteins were demonstrated, so generality was still open — the motivation for the universal CAGE-prox approach in the next episode.
+
+Paper: Li, J. et al. "Diels-Alder reaction-triggered bioorthogonal protein decaging in living cells." Nature Chemical Biology (2014). DOI: 10.1038/nchembio.1656]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP9-0.8X.mp3" length="2447981" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP9-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP9-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 09:53:37 +0800</pubDate>
+      <itunes:duration>10:11</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP8 | Nat Chem | Peng R. Chen: Palladium-Triggered Decaging: Switching Proteins On</title>
       <description><![CDATA[Most tools in chemical biology turn proteins off. Inhibitors block them; PROTACs destroy them. But switching a protein on, inside a living cell, on your schedule, is much harder — and small-molecule activators are rare. In 2014, Peng R. Chen's group at Peking University showed how: cage a key lysine with a propargyl carbamate cap, install it site-specifically by genetic code expansion, then cut the cap off with a palladium catalyst. They proved it on OspF, a Shigella phosphothreonine lyase, restoring over 80% of wild-type activity in HeLa cells. The catch: three hours, 15–30% efficiency — the problem the next episode's faster tetrazine chemistry solves. The gain-of-function mirror image of PROTACs, and the starting point of the decaging series.
 

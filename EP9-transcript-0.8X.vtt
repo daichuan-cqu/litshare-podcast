@@ -1,0 +1,640 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.050
+David: Welcome to LitShare.
+
+2
+00:00:02.675 --> 00:00:05.350
+This is Protein Degradation English
+Corner.
+
+3
+00:00:05.412 --> 00:00:06.662
+Episode nine.
+
+4
+00:00:07.650 --> 00:00:10.950
+Nature Chemical Biology, Peng R. Chen.
+
+5
+00:00:12.150 --> 00:00:15.625
+Diels-Alder Decaging: A Five-Minute
+Protein Switch.
+
+6
+00:00:16.200 --> 00:00:22.400
+Last time, we saw how palladium can switch
+a protein on inside a living cell.
+
+7
+00:00:23.125 --> 00:00:28.150
+But it took three hours, and it only
+worked fifteen to thirty percent of the
+time.
+
+8
+00:00:29.175 --> 00:00:30.425
+So here is the question.
+
+9
+00:00:31.075 --> 00:00:33.100
+How do you make that switch fast?
+
+10
+00:00:34.025 --> 00:00:38.650
+Alex: That is the question the same group
+asked, in the very same year.
+
+11
+00:00:39.225 --> 00:00:40.800
+The paper is in Nature Chemical Biology,
+2014.
+
+12
+00:00:43.225 --> 00:00:45.450
+First authors Jie Li and Shang Jia.
+
+13
+00:00:46.275 --> 00:00:50.250
+Corresponding author Peng R. Chen, at
+Peking University.
+
+14
+00:00:50.975 --> 00:00:55.350
+Their answer is to throw out the metal and
+use a Diels-Alder reaction.
+
+15
+00:00:55.900 --> 00:00:57.875
+David: A Diels-Alder reaction?
+
+16
+00:00:58.900 --> 00:01:01.950
+That builds rings and sticks molecules
+together.
+
+17
+00:01:02.850 --> 00:01:04.925
+How does that switch a protein on?
+
+18
+00:01:04.925 --> 00:01:07.025
+Alex: That is the clever part.
+
+19
+00:01:07.575 --> 00:01:12.425
+They use it in reverse, not to attach
+something, but to cut something off.
+
+20
+00:01:13.200 --> 00:01:17.675
+The reaction is called an inverse
+electron-demand Diels-Alder.
+
+21
+00:01:18.450 --> 00:01:28.950
+A tetrazine meets a trans-cyclooctene, the
+two snap together into a ring, and then
+that ring falls apart, kicking the cage
+off the lysine.
+
+22
+00:01:29.650 --> 00:01:33.225
+The free lysine comes back, and the
+protein turns on.
+
+23
+00:01:34.250 --> 00:01:36.475
+David: So the cage is different this time.
+
+24
+00:01:36.475 --> 00:01:39.525
+In the palladium paper, it was a propargyl
+carbamate.
+
+25
+00:01:41.600 --> 00:01:42.475
+What is it here?
+
+26
+00:01:43.175 --> 00:01:44.500
+Alex: Here the cage is a cyclooctene
+carbamate.
+
+27
+00:01:46.750 --> 00:01:51.850
+The lysine carries a trans-cyclooctene
+group, called T C O for short.
+
+28
+00:01:52.375 --> 00:01:58.975
+Same idea as before, a cap on the lysine's
+amino group, but one that a tetrazine can
+grab.
+
+29
+00:01:59.725 --> 00:02:00.775
+David: And the tetrazine?
+
+30
+00:02:01.225 --> 00:02:02.050
+There are many.
+
+31
+00:02:03.100 --> 00:02:03.525
+Which one works?
+
+32
+00:02:04.200 --> 00:02:08.050
+Alex: They tested four, with different
+electronic and steric properties.
+
+33
+00:02:08.050 --> 00:02:17.975
+The winner was a dimethyl tetrazine,
+called Me two Tet, with the highest
+elimination efficiency for both isomers of
+the cage.
+
+34
+00:02:18.475 --> 00:02:20.175
+David: Both isomers?
+
+35
+00:02:20.800 --> 00:02:22.175
+What isomers?
+
+36
+00:02:22.825 --> 00:02:28.675
+Alex: The cyclooctene ring can hold the
+cage in two shapes, axial and equatorial.
+
+37
+00:02:29.325 --> 00:02:33.475
+Same atoms, different geometry, and that
+changes everything.
+
+38
+00:02:34.325 --> 00:02:41.325
+With Me two Tet, the axial isomer reached
+over ninety-five percent elimination
+within five minutes.
+
+39
+00:02:41.325 --> 00:02:45.650
+The equatorial isomer took three hours to
+reach the same point.
+
+40
+00:02:48.525 --> 00:02:50.175
+Alex: Exactly, five minutes versus three
+hours.
+
+41
+00:02:50.875 --> 00:03:00.250
+The axial form is much more reactive,
+which was already known from earlier work,
+but here it decides whether the switch is
+fast or slow.
+
+42
+00:03:00.950 --> 00:03:06.225
+So they picked the axial isomer and Me two
+Tet as their decaging pair.
+
+43
+00:03:07.050 --> 00:03:12.100
+David: How do you get this caged lysine
+into a protein, at exactly the right spot?
+
+44
+00:03:12.100 --> 00:03:16.075
+Alex: The same trick as last time, genetic
+code expansion.
+
+45
+00:03:16.850 --> 00:03:25.150
+The caged lysine, called T C O K, is an
+analogue of pyrrolysine, the twenty-second
+amino acid.
+
+46
+00:03:25.975 --> 00:03:41.275
+An engineered double-mutant pyrrolysine
+synthetase reads an amber stop codon as T
+C O K. So the protein is built with the
+cage already in place, at one chosen
+position, and nowhere else.
+
+47
+00:03:41.725 --> 00:03:44.825
+David: And the first test was on a model
+protein?
+
+48
+00:03:44.825 --> 00:03:55.300
+Alex: Yes, green fluorescent protein, G F
+P. They put T C O K at position one forty-
+nine, confirmed by mass spectrometry.
+
+49
+00:03:57.000 --> 00:03:57.825
+Then they added Me two Tet.
+
+50
+00:03:59.475 --> 00:04:07.175
+The mass dropped by exactly the weight of
+the cage, one hundred fifty-two daltons,
+proof that the cage had come off.
+
+51
+00:04:07.775 --> 00:04:14.175
+In the test tube, the axial version
+reached seventy-five percent decaging
+within ten minutes.
+
+52
+00:04:14.725 --> 00:04:18.550
+The equatorial version needed about four
+hours to reach eighty percent.
+
+53
+00:04:19.975 --> 00:04:23.350
+Same pattern as the small-molecule test.
+
+54
+00:04:23.925 --> 00:04:25.675
+Shape decides speed.
+
+55
+00:04:26.250 --> 00:04:28.150
+David: But a test tube is not a cell.
+
+56
+00:04:28.850 --> 00:04:30.600
+Does it work inside a living cell?
+
+57
+00:04:31.675 --> 00:04:33.075
+Alex: That was the next test.
+
+58
+00:04:33.575 --> 00:04:39.250
+They put the caged G F P into human
+embryonic kidney cells, at a different
+position, tyrosine forty.
+
+59
+00:04:41.300 --> 00:04:44.600
+Then they added the tetrazine and watched
+by mass spectrometry.
+
+60
+00:04:46.275 --> 00:04:54.275
+The axial version reached about eighty
+percent free lysine within fifteen
+minutes, and ninety percent after sixty
+minutes.
+
+61
+00:04:54.275 --> 00:05:00.050
+The equatorial version only reached about
+fifty-five percent after an hour.
+
+62
+00:05:00.500 --> 00:05:01.875
+David: That is fast.
+
+63
+00:05:02.500 --> 00:05:04.875
+But is the tetrazine safe for the cells?
+
+64
+00:05:05.700 --> 00:05:08.100
+Alex: Much gentler than you might expect.
+
+65
+00:05:08.700 --> 00:05:14.525
+They tested viability up to two millimolar
+of Me two Tet for two hours.
+
+66
+00:05:15.325 --> 00:05:23.000
+At half a millimolar, five times the
+working concentration, over ninety-five
+percent of the cells were still alive.
+
+67
+00:05:23.750 --> 00:05:27.850
+Even at two millimolar, about seventy
+percent survived.
+
+68
+00:05:27.850 --> 00:05:32.000
+For a reactive small molecule, that is
+excellent.
+
+69
+00:05:32.475 --> 00:05:35.700
+David: So the chemistry works, and it is
+fast and gentle.
+
+70
+00:05:36.400 --> 00:05:38.350
+But G F P is just a model.
+
+71
+00:05:38.925 --> 00:05:40.300
+What about a real enzyme?
+
+72
+00:05:41.725 --> 00:05:47.300
+Alex: That is where firefly luciferase
+comes in, the enzyme that makes fireflies
+glow.
+
+73
+00:05:48.050 --> 00:05:56.700
+It needs a catalytic lysine, lysine five
+twenty-nine, to turn luciferin into
+oxyluciferin, the light-emitting product.
+
+74
+00:05:57.900 --> 00:06:02.575
+Earlier work had shown that caging that
+lysine kills the enzyme completely.
+
+75
+00:06:02.575 --> 00:06:03.650
+Alex: Exactly.
+
+76
+00:06:04.525 --> 00:06:07.075
+The caged luciferase was completely dark.
+
+77
+00:06:07.650 --> 00:06:12.550
+Then they added one hundred micromolar of
+Me two Tet to the cells.
+
+78
+00:06:13.975 --> 00:06:20.100
+Within sixty minutes, the light came back,
+with a mean rescue of eighty-nine percent
+of the wild-type brightness.
+
+79
+00:06:20.675 --> 00:06:21.300
+David: Eighty-nine percent.
+
+80
+00:06:22.175 --> 00:06:24.650
+And how quickly did the light appear?
+
+81
+00:06:25.375 --> 00:06:33.250
+Alex: Light was already obviously
+increased after three to five minutes, and
+the rescue passed eighty percent at about
+fifteen minutes.
+
+82
+00:06:33.775 --> 00:06:37.575
+So you can watch the enzyme wake up,
+almost in real time.
+
+83
+00:06:37.575 --> 00:06:40.125
+David: That light readout seems important.
+
+84
+00:06:40.850 --> 00:06:43.200
+The palladium paper used a reporter, too.
+
+85
+00:06:43.975 --> 00:06:45.000
+What is different here?
+
+86
+00:06:45.750 --> 00:06:47.300
+Alex: The difference is directness.
+
+87
+00:06:47.875 --> 00:06:56.550
+Before, you measured decaging indirectly,
+by mass spectrometry or a biochemical
+assay, which is slow and laborious.
+
+88
+00:06:57.300 --> 00:06:59.350
+Here, the light is the measurement.
+
+89
+00:07:00.075 --> 00:07:04.850
+The brightness tells you, in living cells,
+how much free lysine has come back.
+
+90
+00:07:05.300 --> 00:07:09.725
+David: And can you control how much
+activity comes back, or is it all or
+nothing?
+
+91
+00:07:10.500 --> 00:07:11.750
+Alex: You can control it.
+
+92
+00:07:12.875 --> 00:07:14.650
+They titrated the dose.
+
+93
+00:07:14.650 --> 00:07:23.850
+As little as one hundred micromolar gave
+full activation, but lower doses gave
+partial rescue, and the rescue tracked the
+dose.
+
+94
+00:07:24.600 --> 00:07:29.400
+So by choosing the concentration, you can
+dial the activity up or down.
+
+95
+00:07:30.075 --> 00:07:33.775
+A switch with a volume knob, not just on
+and off.
+
+96
+00:07:34.175 --> 00:07:35.825
+David: Let us be honest about the limits.
+
+97
+00:07:36.600 --> 00:07:38.175
+What does not work yet?
+
+98
+00:07:39.250 --> 00:07:40.100
+Alex: A few things.
+
+99
+00:07:40.750 --> 00:07:43.500
+First, the reaction is not perfectly
+clean.
+
+100
+00:07:44.025 --> 00:07:59.050
+A small amount of protein never decages,
+probably because the cyclooctene flips to
+an unreactive cis form inside the cell,
+and some gets stuck halfway, as the
+addition product, without releasing the
+cage.
+
+101
+00:07:59.875 --> 00:08:07.550
+Second, only two proteins were shown, G F
+P and luciferase, both model systems.
+
+102
+00:08:08.300 --> 00:08:12.675
+The paper is a proof of concept, not yet a
+general toolkit.
+
+103
+00:08:13.225 --> 00:08:16.100
+David: Still, the speed changes the game.
+
+104
+00:08:16.825 --> 00:08:17.300
+Alex: It does.
+
+105
+00:08:17.300 --> 00:08:24.050
+The palladium method took three hours, too
+slow for most signaling events, which
+happen in minutes.
+
+106
+00:08:24.700 --> 00:08:30.125
+Five minutes opens up a whole class of
+fast biology that was out of reach before.
+
+107
+00:08:30.650 --> 00:08:34.300
+David: And there is a bigger idea here,
+about the chemistry itself.
+
+108
+00:08:35.575 --> 00:08:35.875
+Alex: Yes.
+
+109
+00:08:36.650 --> 00:08:42.900
+The Diels-Alder reaction was famous for
+conjugation, sticking molecules together
+in living cells.
+
+110
+00:08:43.700 --> 00:08:50.675
+This paper shows the same chemistry can do
+the opposite, elimination, cutting a bond
+to release something.
+
+111
+00:08:50.675 --> 00:08:56.000
+The bioorthogonal toolkit grows from
+conjugation to elimination.
+
+112
+00:08:56.700 --> 00:09:05.300
+And because tetrazines are already widely
+used, with fluorescent versions for
+labeling, other labs can pick this up
+easily.
+
+113
+00:09:05.800 --> 00:09:06.900
+David: Let us step back.
+
+114
+00:09:07.275 --> 00:09:11.225
+Why does this matter for our series, which
+is about protein degradation?
+
+115
+00:09:12.150 --> 00:09:14.150
+Alex: Because it is the same theme as
+Episode eight.
+
+116
+00:09:16.325 --> 00:09:19.825
+PROTACs and molecular glues destroy
+proteins to test necessity.
+
+117
+00:09:20.625 --> 00:09:27.725
+Decaging switches proteins on to test
+sufficiency, and now the switch is fast
+enough to catch real signaling.
+
+118
+00:09:27.725 --> 00:09:31.050
+You need both sides, on the right
+timescale.
+
+119
+00:09:31.825 --> 00:09:32.075
+Alex: Yes.
+
+120
+00:09:32.675 --> 00:09:34.200
+Palladium proved the idea.
+
+121
+00:09:34.800 --> 00:09:36.125
+Tetrazine made it fast.
+
+122
+00:09:36.600 --> 00:09:38.725
+And the story does not stop here.
+
+123
+00:09:39.425 --> 00:09:45.100
+The next step is to make decaging general,
+so you are not limited to a catalytic
+lysine.
+
+124
+00:09:45.725 --> 00:09:46.175
+That is Episode ten.
+
+125
+00:09:47.550 --> 00:09:49.000
+David: One sentence to remember?
+
+126
+00:09:49.725 --> 00:09:55.375
+Alex: Swap the metal for a tetrazine, and
+the protein switch goes from three hours
+to five minutes.
+
+127
+00:09:55.975 --> 00:09:56.875
+David: Thanks, Alex.
+
+128
+00:09:57.500 --> 00:10:03.825
+That was Episode nine, Diels-Alder
+Decaging, from the Chen lab at Peking
+University.
+
+129
+00:10:04.850 --> 00:10:09.925
+Alex: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+130
+00:10:10.450 --> 00:10:11.300
+See you next time.
