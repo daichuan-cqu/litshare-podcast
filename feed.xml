@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP15 | Nature | Peng R. Chen: iVAC: Turning Tumour Cells into Vaccines</title>
+      <description><![CDATA[Most T cells inside a tumour are bystanders — they recognise viral antigens, not the tumour — and the tumour hides behind the checkpoint protein PD-L1. In this 2026 Nature paper, the Chen group built a molecule that flips both problems at once. iVAC, an intratumoural vaccination chimera, is a covalent PD-L1 degrader conjugated to an immunogenic antigen: it degrades PD-L1, lifting the checkpoint brake, and forces the tumour cell to present the foreign antigen on MHC-I, reprogramming it into an APC-like cell that activates the resident T cells already there. The degrader is a covalent nanobody, GlueBody2 — 2,3-difluoro FSY cross-linked to PD-L1 — which destroyed 92% of PD-L1 in four hours via the lysosome, not the proteasome. In mice, intratumoural iVAC cured every tumour and the cured mice resisted rechallenge on day 70. The human version swaps in a CMV peptide to redirect the memory T cells most adults already carry: in patient tumour clusters from 28 patients, it worked in 61% overall. The catch: delivery is intratumoural injection, not systemic, and it partly depends on PD-L1 expression.
+
+Paper: Han, Y. et al. "Intratumoural vaccination via checkpoint degradation-coupled antigen presentation." Nature 650, 736–747 (2026). DOI: 10.1038/s41586-025-09903-1]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP15-0.8X.mp3" length="2417069" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP15-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP15-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 18:30:11 +0800</pubDate>
+      <itunes:duration>10:04</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP14 | ChemRxiv | Peng R. Chen: Halo-Decaging: Switching On Phenylalanine</title>
       <description><![CDATA[Phenylalanine is the amino acid with nothing to grab onto — no heteroatom, just a bare phenyl ring. Lysine, tyrosine and tryptophan all got decaging methods; phenylalanine resisted them all. In this 2026 ChemRxiv preprint, the Chen group solved it by installing a handle: iodine on the phenyl ring, which blocks the ring's hydrophobic and π interactions by sheer size and by draining its electron density. Palladium then cleaves the carbon–iodine bond tracelessly, restoring native phenylalanine. In a test peptide the iodine made it gel; palladium dissolved the gel in minutes. In a HER2-targeting affibody, iodination cut binding four- to six-fold and palladium brought it back; in a tumour antigen, caging silenced T-cell activation and uncaging restored it to three-quarters of normal. One caveat: the palladium system works on cell surfaces but stalls inside cells, where glutathione chelates the metal — a different catalyst restores only 48%. And a reminder: this is a preprint, not yet peer-reviewed.
 

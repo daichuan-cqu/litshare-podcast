@@ -1,0 +1,422 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.800
+David: Welcome to LitShare.
+
+00:00:02.375 --> 00:00:05.200
+This is Protein Degradation English
+Corner.
+
+00:00:05.262 --> 00:00:06.512
+Episode fifteen.
+
+00:00:07.300 --> 00:00:09.725
+Nature, Peng R. Chen.
+
+00:00:10.725 --> 00:00:14.075
+iVAC: Turning Tumour Cells into Vaccines.
+
+00:00:15.475 --> 00:00:18.675
+Most T cells inside a tumour are
+bystanders.
+
+00:00:19.100 --> 00:00:23.675
+And the tumour hides behind the checkpoint
+protein P D L one.
+
+00:00:24.750 --> 00:00:29.575
+Can you turn the tumour cell itself into
+the thing that wakes the T cells up?
+
+00:00:30.575 --> 00:00:32.425
+Alex: That is what this paper does.
+
+00:00:33.025 --> 00:00:36.650
+iVAC stands for intratumoural vaccination
+chimera.
+
+00:00:37.275 --> 00:00:39.075
+One molecule does two jobs.
+
+00:00:39.700 --> 00:00:42.650
+It degrades P D L one, lifting the
+checkpoint brake.
+
+00:00:43.500 --> 00:00:50.250
+And it carries a foreign antigen into the
+tumour cell, which then presents that
+antigen on its own surface.
+
+00:00:51.075 --> 00:00:57.000
+The tumour cell becomes an A P C like
+cell, an antigen presenting cell like
+cell.
+
+00:00:57.475 --> 00:00:59.275
+David: Start with the degrader half.
+
+00:01:00.025 --> 00:01:04.225
+How do you degrade P D L one, a protein on
+the cell surface?
+
+00:01:04.225 --> 00:01:07.325
+Alex: With a covalent nanobody, called a
+GlueBody.
+
+00:01:08.300 --> 00:01:15.150
+The starting point is K N zero three five,
+a small anti P D L one nanobody.
+
+00:01:16.000 --> 00:01:31.000
+At leucine one zero eight, the team
+installed a reactive amino acid,
+fluorosulfate L tyrosine, called F S Y. F
+S Y reacts with histidine sixty-nine on
+human P D L one.
+
+00:01:31.825 --> 00:01:36.375
+Once it reacts, the nanobody is locked on
+by a covalent bond.
+
+00:01:36.375 --> 00:01:38.650
+David: And they tuned that warhead.
+
+00:01:39.350 --> 00:01:40.150
+What won?
+
+00:01:40.975 --> 00:01:49.500
+Alex: They made fluoride variants of F S
+Y. The winner was two three difluoro F S
+Y. That version became GlueBody two.
+
+00:01:51.325 --> 00:01:58.350
+It cross-linked over forty percent of P D
+L one in thirty minutes, and eighty
+percent in two hours.
+
+00:01:59.375 --> 00:02:08.075
+Note the trap: three five difluoro F S Y
+gave the best chemical yield, but two
+three cross-linked best.
+
+00:02:10.075 --> 00:02:10.550
+GlueBody two is the two three difluoro
+one.
+
+00:02:13.400 --> 00:02:16.425
+David: A nanobody alone cannot get inside
+a cell.
+
+00:02:17.300 --> 00:02:19.350
+How does it reach P D L one?
+
+00:02:20.075 --> 00:02:36.200
+Alex: It carries a cell penetrating
+peptide, nine D arginines in a row,
+attached by the enzyme sortase A. Once
+inside, the complex goes down the endosome
+lysosome pathway, and P D L one is
+destroyed there.
+
+00:02:36.200 --> 00:02:40.425
+It is lysosomal degradation, not a PROTAC.
+
+00:02:41.200 --> 00:02:52.225
+In H C C two nine three five cells,
+GlueBody two degraded ninety-two percent
+of P D L one at one hundred nanomolar in
+four hours.
+
+00:02:52.975 --> 00:02:54.625
+David: So the brake is off.
+
+00:02:55.125 --> 00:02:56.525
+Now the antigen.
+
+00:02:57.325 --> 00:02:58.650
+Which version works?
+
+00:02:59.750 --> 00:03:15.225
+Alex: The team linked the ovalbumin
+peptide O V A two five seven to two six
+four, S I I N F E K L, to GlueBody two
+through four linkers, D one to D four.
+
+00:03:15.650 --> 00:03:24.750
+The D four version won, because cathepsin,
+the lysosomal protease, recognises it best
+and frees the antigen for processing.
+
+00:03:25.375 --> 00:03:28.550
+That D four version is iVAC.
+
+00:03:29.125 --> 00:03:38.000
+It degrades P D L one and reactivates T
+cells just as well as GlueBody two alone,
+so adding the antigen costs nothing.
+
+00:03:38.400 --> 00:03:41.775
+David: How does a foreign peptide end up
+on M H C class one?
+
+00:03:43.350 --> 00:03:47.525
+Alex: Through cross presentation, and the
+team blocked each step to prove it.
+
+00:03:48.050 --> 00:03:56.300
+The antigen escapes the lysosome, helped
+by perforin two, P F N two, which iVAC
+turns up.
+
+00:03:57.200 --> 00:04:00.225
+Knocking perforin two down cuts
+presentation.
+
+00:04:01.000 --> 00:04:11.200
+Then the proteasome trims the peptide, the
+endoplasmic reticulum loads it onto M H C
+class one, and the Golgi ships it to the
+surface.
+
+00:04:11.200 --> 00:04:21.200
+Chloroquine, M G one three two, an E R A P
+one inhibitor, and brefeldin A each shut
+presentation down.
+
+00:04:21.575 --> 00:04:22.500
+David: Does it last?
+
+00:04:23.300 --> 00:04:25.650
+Free peptide usually falls off quickly.
+
+00:04:26.425 --> 00:04:28.075
+Alex: That is one of the cleanest results.
+
+00:04:28.625 --> 00:04:42.775
+By immunopeptidomics, mass spectrometry of
+the peptides on M H C class one, the iVAC
+delivered peptide, O V A pep, dominated
+the surface and kept accumulating over
+twenty-four hours.
+
+00:04:43.500 --> 00:04:46.400
+Free peptide dissociated after six hours.
+
+00:04:46.400 --> 00:04:48.200
+David: Then the T cells.
+
+00:04:48.200 --> 00:04:50.500
+As good as a real dendritic cell?
+
+00:04:51.200 --> 00:04:54.075
+Alex: That is the comparison they made,
+and it holds up.
+
+00:04:54.875 --> 00:05:11.025
+Tumour cells treated with two hundred
+nanomolar iVAC for one hour, then co-
+cultured with O T one memory C D eight T
+cells, matched bone marrow derived
+dendritic cells, B M D C, the professional
+antigen presenters.
+
+00:05:11.775 --> 00:05:22.225
+The T cells turned on activation markers
+and secreted interferon gamma and T N F.
+Tumour killing beat peptide alone or
+degrader alone.
+
+00:05:22.225 --> 00:05:24.675
+David: Now the animal test.
+
+00:05:25.250 --> 00:05:26.475
+Mice, cured?
+
+00:05:27.350 --> 00:05:27.700
+Alex: Yes.
+
+00:05:29.900 --> 00:05:34.225
+P D L one humanised mice, pre immunised
+with O V A pep, then given human P D L one
+M C three eight tumours.
+
+00:05:38.000 --> 00:05:45.750
+iVAC was injected directly into the
+tumour, zero point five milligrams per
+kilogram, every three days.
+
+00:05:46.600 --> 00:05:48.000
+Every mouse was cured.
+
+00:05:48.800 --> 00:05:56.000
+On day seventy, the cured mice were
+rechallenged with fresh tumour cells, and
+they still resisted.
+
+00:05:56.000 --> 00:05:59.625
+The tumour microenvironment remodelled
+too.
+
+00:06:00.225 --> 00:06:04.950
+There was even antigen spreading to the
+tumour's own antigens.
+
+00:06:06.200 --> 00:06:08.075
+David: Ovalbumin is a mouse model antigen.
+
+00:06:08.850 --> 00:06:10.375
+How does this reach patients?
+
+00:06:11.750 --> 00:06:14.650
+Alex: Through C M V, cytomegalovirus.
+
+00:06:15.500 --> 00:06:26.000
+The team built iVAC C M V, loaded with the
+C M V peptide N L V P M V A T V, called N
+L V pep.
+
+00:06:26.000 --> 00:06:28.650
+D eight was the best linker.
+
+00:06:29.325 --> 00:06:38.500
+In human breast cancer cells, M D A M B
+two three one, the C M V antigen dominated
+the H L A complexes.
+
+00:06:39.325 --> 00:06:45.225
+The reprogrammed cells activated N L V
+specific T C R reporter cells, J C five.
+
+00:06:47.150 --> 00:06:49.400
+David: And in real human blood?
+
+00:06:49.400 --> 00:07:00.950
+Alex: In H L A A zero two zero one
+positive donors, seventy-five percent,
+twelve out of sixteen, responded,
+secreting interferon gamma.
+
+00:07:01.925 --> 00:07:12.900
+And in a humanised mouse model, M D A
+cells co inoculated with human P B M C,
+iVAC significantly slowed tumour growth.
+
+00:07:13.250 --> 00:07:17.100
+David: The strongest human evidence is the
+patient tumour clusters.
+
+00:07:17.925 --> 00:07:18.775
+What did they show?
+
+00:07:18.775 --> 00:07:24.925
+Alex: Patient derived tumour cell
+clusters, P T C, from twenty-eight
+patients, covering H L A A zero two zero
+one, A one one zero one, and A two four
+zero two.
+
+00:07:32.525 --> 00:07:37.200
+The overall response rate was sixty-one
+percent, seventeen out of twenty-eight.
+
+00:07:38.825 --> 00:07:56.775
+By allele, A zero two zero one responded
+in sixty-nine percent, nine out of
+thirteen, A one one zero one in sixty-two
+point five percent, five out of eight, and
+A two four zero two in forty percent, four
+out of ten.
+
+00:07:57.800 --> 00:08:02.075
+David: How does this differ from episode
+twelve, Multi-TAC?
+
+00:08:02.575 --> 00:08:12.825
+Alex: Multi-TAC works outside the cell:
+one molecule grabs three cells at once,
+the tumour, a T cell, and a dendritic
+cell, and holds them together.
+
+00:08:13.700 --> 00:08:26.525
+iVAC works inside the tumour cell: it
+reprograms that one cell into an antigen
+presenting cell, degrading its own P D L
+one and presenting antigen on its own
+surface.
+
+00:08:27.500 --> 00:08:31.325
+Multi-TAC assembles an immune synapse
+between cells.
+
+00:08:32.175 --> 00:08:35.375
+iVAC turns the tumour cell into the
+presenter.
+
+00:08:35.375 --> 00:08:37.050
+David: The caveats, then.
+
+00:08:37.550 --> 00:08:38.500
+What is still missing?
+
+00:08:40.200 --> 00:08:40.775
+Alex: Four, and they matter.
+
+00:08:41.350 --> 00:08:48.150
+First, delivery is intratumoural
+injection, straight into the tumour, not
+systemic dosing.
+
+00:08:48.875 --> 00:08:52.625
+Second, it partly depends on P D L one
+expression.
+
+00:08:53.575 --> 00:09:01.075
+Third, the C M V strategy depends on the
+patient already having C M V specific
+memory T cells.
+
+00:09:01.075 --> 00:09:07.250
+Fourth, humanised mice and patient tumour
+clusters are not the clinic.
+
+00:09:08.050 --> 00:09:13.850
+Retention was long, off tumour effects
+low, toxicity negligible.
+
+00:09:14.175 --> 00:09:14.825
+David: So the takeaway?
+
+00:09:16.075 --> 00:09:17.900
+Alex: Two halves, one molecule.
+
+00:09:18.575 --> 00:09:23.900
+Degrade the checkpoint, deliver the
+antigen, and the tumour cell becomes its
+own vaccine.
+
+00:09:25.350 --> 00:09:34.725
+A nanobody that locks onto P D L one, a
+peptide on display for a full day, cured
+mice, and six out of ten patient clusters
+responding.
+
+00:09:35.500 --> 00:09:42.300
+It is chemical reprogramming, not genetic
+reprogramming, and it happens inside the
+tumour bed.
+
+00:09:42.675 --> 00:09:43.600
+David: Thanks, Alex.
+
+00:09:44.550 --> 00:09:54.525
+That was Episode fifteen, iVAC, Turning
+Tumour Cells into Vaccines, from the Chen
+lab, published in Nature in February
+twenty twenty-six.
+
+00:09:56.275 --> 00:10:02.225
+Alex: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+00:10:02.750 --> 00:10:03.625
+See you next time.
