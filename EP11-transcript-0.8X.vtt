@@ -1,0 +1,633 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.900
+David: Welcome to LitShare.
+
+2
+00:00:02.425 --> 00:00:05.100
+This is Protein Degradation English
+Corner.
+
+3
+00:00:05.162 --> 00:00:06.412
+Episode eleven.
+
+4
+00:00:07.175 --> 00:00:09.925
+Nature Chemistry, Peng R. Chen.
+
+5
+00:00:10.750 --> 00:00:15.775
+Trp-CAGE: Caging Tryptophan, the Amino
+Acid with No Handle.
+
+6
+00:00:16.525 --> 00:00:24.275
+We have switched proteins on by caging a
+lysine, with palladium, with a tetrazine,
+and from the side.
+
+7
+00:00:24.875 --> 00:00:29.825
+But every trick so far left out one amino
+acid, the hardest one of all.
+
+8
+00:00:30.500 --> 00:00:30.850
+Today, tryptophan.
+
+9
+00:00:33.375 --> 00:00:35.425
+Alex: And tryptophan is worth the trouble.
+
+10
+00:00:36.075 --> 00:00:51.925
+It is the rarest amino acid, and the only
+one coded by a single codon, U G G. Its
+side chain is an indole ring, the biggest
+flat, greasy surface of any amino acid,
+with a single N H group.
+
+11
+00:00:52.675 --> 00:00:59.025
+That lets it stack, grab positive charges,
+hold metals, and grip methylated lysines.
+
+12
+00:00:59.675 --> 00:01:02.750
+Wherever it sits, it is doing something
+important.
+
+13
+00:01:03.425 --> 00:01:06.350
+David: So it is the amino acid you most
+want to control.
+
+14
+00:01:07.000 --> 00:01:08.975
+What makes it so hard to cage?
+
+15
+00:01:10.475 --> 00:01:10.925
+Alex: The handle.
+
+16
+00:01:11.700 --> 00:01:17.050
+Lysine has a free amino group, cysteine
+has a sulfur, tyrosine has a hydroxyl.
+
+17
+00:01:17.650 --> 00:01:19.575
+You can hang a cage on any of those.
+
+18
+00:01:20.825 --> 00:01:26.250
+Tryptophan has none of that: just the
+indole ring, with one N H. Nothing to grab
+onto.
+
+19
+00:01:27.450 --> 00:01:32.675
+That is why, for ten years of decaging
+chemistry, tryptophan stayed out of reach.
+
+20
+00:01:33.250 --> 00:01:35.250
+David: And this paper finally gets it.
+
+21
+00:01:35.625 --> 00:01:37.350
+Who did the work, and how?
+
+22
+00:01:38.125 --> 00:01:42.400
+Alex: From Peng R. Chen's group at Peking
+University, in Nature Chemistry, twenty
+twenty-four.
+
+23
+00:01:44.900 --> 00:01:45.600
+First authors Yuchao Zhu and Wenlong Ding.
+
+24
+00:01:48.475 --> 00:01:53.300
+Their trick is a vinyl group on the indole
+nitrogen, the N one position.
+
+25
+00:01:53.950 --> 00:02:10.875
+They call the caged amino acid V Y W. It
+is small, but it does two jobs at once: it
+blocks the N H, so no hydrogen bonding,
+and it shuts down the pi cloud, so no
+stacking and no cation-pi interaction.
+
+26
+00:02:10.875 --> 00:02:14.900
+One small cap, and the tryptophan goes
+quiet.
+
+27
+00:02:15.475 --> 00:02:20.650
+The synthesis is one step, over ninety
+percent yield, on the gram scale.
+
+28
+00:02:21.775 --> 00:02:23.000
+David: A cage is only half the story.
+
+29
+00:02:23.350 --> 00:02:26.500
+You need a trigger that takes it off
+inside a living cell.
+
+30
+00:02:28.750 --> 00:02:29.800
+Alex: Right, and that was the hard part.
+
+31
+00:02:30.575 --> 00:02:35.025
+Metal catalysts and light-triggered
+cleavage both failed, zero conversion.
+
+32
+00:02:35.825 --> 00:02:47.475
+What worked was an inverse electron-demand
+Diels-Alder reaction, with an electron-
+poor tetrazine, the same family as episode
+nine, but tuned for a tougher target.
+
+33
+00:02:47.475 --> 00:02:55.450
+One stood out: Tz four, a three-six-
+dipyridyl tetrazine, with the highest
+yield.
+
+34
+00:02:55.900 --> 00:02:57.675
+David: But Tz four is big.
+
+35
+00:02:58.750 --> 00:03:01.975
+What if the tryptophan is buried deep
+inside the protein?
+
+36
+00:03:02.800 --> 00:03:10.275
+Alex: So they designed smaller, asymmetric
+tetrazines, with a small group on one side
+and an electron-withdrawing group on the
+other.
+
+37
+00:03:10.875 --> 00:03:21.550
+Four of them, Tz ten, twelve, thirteen and
+fourteen, matched Tz four, and the small
+ones reached buried sites that Tz four
+could not.
+
+38
+00:03:21.550 --> 00:03:30.300
+With Tz thirteen, the half-life is about
+five minutes, and the yield reaches about
+eighty percent within thirty minutes.
+
+39
+00:03:30.900 --> 00:03:38.675
+And the same tetrazine cuts the vinyl
+group off tryptophan a thousand times
+faster than off a plain benzene ring.
+
+40
+00:03:39.325 --> 00:03:45.750
+David: Now, how do you get this caged
+tryptophan into a real protein, at exactly
+the right spot?
+
+41
+00:03:46.500 --> 00:03:48.025
+Alex: By genetic code expansion.
+
+42
+00:03:48.675 --> 00:03:57.825
+You engineer a synthetase that recognises
+the caged amino acid and loads it onto a t
+R N A that reads the amber stop codon.
+
+43
+00:03:57.825 --> 00:04:04.000
+Put that stop codon where you want, and
+the cell builds the protein with the cage
+in place.
+
+44
+00:04:04.500 --> 00:04:07.000
+David: The synthetase is usually the hard
+part.
+
+45
+00:04:08.075 --> 00:04:08.575
+Alex: It was.
+
+46
+00:04:09.100 --> 00:04:12.050
+Direct evolution failed, round after
+round.
+
+47
+00:04:12.650 --> 00:04:21.100
+So they took a detour: first evolve a
+synthetase for N one methyl tryptophan,
+which differs by a single carbon.
+
+48
+00:04:21.850 --> 00:04:22.525
+That worked.
+
+49
+00:04:23.100 --> 00:04:27.500
+Then they docked the vinyl version in and
+mutated it to open up space.
+
+50
+00:04:28.325 --> 00:04:33.700
+The winner, with seven mutations, became
+the vinyl tryptophan synthetase.
+
+51
+00:04:33.700 --> 00:04:35.475
+David: Did it work in cells?
+
+52
+00:04:36.675 --> 00:04:36.950
+Alex: Yes.
+
+53
+00:04:37.675 --> 00:04:48.825
+They confirmed it first in green
+fluorescent protein: mass spectrometry
+showed the cage went in cleanly and came
+off completely, with no side reactions in
+the proteome.
+
+54
+00:04:49.475 --> 00:04:53.175
+Then they moved to a protein where
+switching it on does something.
+
+55
+00:04:53.700 --> 00:04:55.050
+David: And the real test?
+
+56
+00:04:55.850 --> 00:04:59.500
+Alex: They used Renilla luciferase, the
+light-making enzyme.
+
+57
+00:05:00.250 --> 00:05:06.075
+They replaced phenylalanine two sixty-one,
+right next to the substrate, with the
+caged tryptophan.
+
+58
+00:05:06.775 --> 00:05:08.900
+That killed the enzyme.
+
+59
+00:05:09.900 --> 00:05:14.775
+Add the tetrazine, and about fifty-four
+percent of the activity came back.
+
+60
+00:05:15.350 --> 00:05:19.900
+The control is clean: the tetrazine does
+nothing to the normal enzyme.
+
+61
+00:05:20.675 --> 00:05:27.025
+The signal appears within one minute,
+reaching half its maximum within ten to
+fifteen minutes.
+
+62
+00:05:27.425 --> 00:05:28.975
+David: Fifty-four percent is not a
+hundred.
+
+63
+00:05:29.038 --> 00:05:30.288
+Why?
+
+64
+00:05:30.850 --> 00:05:32.925
+Alex: That is one of the honest limits
+here.
+
+65
+00:05:33.450 --> 00:05:40.525
+The vinyl group sits close to a key
+peroxide intermediate, so a little
+leftover cage caps the recovery.
+
+66
+00:05:40.525 --> 00:05:51.025
+But substrate binding did not change: the
+K m values are essentially identical,
+thirteen point nine versus thirteen point
+three micromolar.
+
+67
+00:05:51.575 --> 00:05:54.650
+The cage blocks the chemistry, not the
+binding.
+
+68
+00:05:56.275 --> 00:05:57.200
+David: OK, the switch works.
+
+69
+00:05:57.875 --> 00:05:59.975
+But the real claim is generality.
+
+70
+00:06:00.525 --> 00:06:02.300
+One enzyme is not enough.
+
+71
+00:06:03.575 --> 00:06:10.075
+Alex: That is the heart of the paper: one
+protein for each type of tryptophan
+interaction, five in total.
+
+72
+00:06:10.075 --> 00:06:13.300
+First, Src, a tyrosine kinase.
+
+73
+00:07:49.600 --> 00:07:54.650
+Tryptophan four two eight forms a hydrogen
+bond that holds the kinase in its active
+shape.
+
+74
+00:07:56.500 --> 00:07:57.800
+Cage it, and the kinase goes dead.
+
+75
+00:07:58.950 --> 00:08:02.125
+Add tetrazine twelve, and it comes back.
+
+76
+00:08:02.525 --> 00:08:03.075
+David: Second?
+
+77
+00:08:04.775 --> 00:08:06.200
+Alex: mCherry, the red fluorescent
+protein.
+
+78
+00:08:08.350 --> 00:08:10.925
+Tryptophan ninety-two sits in the
+hydrophobic core, where the chromophore
+matures.
+
+79
+00:08:14.000 --> 00:08:15.650
+Cage it, and there is no red fluorescence
+at all.
+
+80
+00:08:16.600 --> 00:08:20.300
+Add the smallest tetrazine, Tz ten, and it
+returns.
+
+81
+00:08:20.300 --> 00:08:28.675
+Slow, though: about four hours to half
+activity, because the chromophore has to
+mature and the site is buried.
+
+82
+00:08:29.475 --> 00:08:30.100
+David: Third?
+
+83
+00:08:31.900 --> 00:08:33.525
+Alex: KatG, a catalase-peroxidase.
+
+84
+00:08:34.100 --> 00:08:37.075
+Its tryptophan holds the iron in the haem
+group.
+
+85
+00:08:38.725 --> 00:08:40.525
+Cage it, and the catalase activity is
+gone.
+
+86
+00:08:41.400 --> 00:08:45.725
+Treat with Tz thirteen for three hours,
+and it comes back strongly.
+
+87
+00:08:46.525 --> 00:08:51.500
+Again, the small tetrazines beat the big
+one, because the site is buried.
+
+88
+00:08:53.125 --> 00:08:53.450
+David: Fourth and fifth?
+
+89
+00:08:53.450 --> 00:08:58.600
+Alex: Fourth is E I F four E, the
+translation initiation factor.
+
+90
+00:08:59.300 --> 00:09:12.650
+Two tryptophans, fifty-six and one zero
+two, grip the methylated G cap of
+messenger R N A. Cage tryptophan fifty-
+six, and the factor can no longer drive
+translation of c-myc.
+
+91
+00:09:14.550 --> 00:09:19.400
+Add Tz fourteen, and c-myc comes back,
+dose by dose.
+
+92
+00:09:20.350 --> 00:09:24.400
+Fifth is C D Y L one, an epigenetic
+reader.
+
+93
+00:09:24.400 --> 00:09:31.125
+Its tryptophan twenty-nine reads a
+trimethylated lysine on histone H three.
+
+94
+00:09:32.700 --> 00:09:33.750
+Cage it, and the reader lets go.
+
+95
+00:09:35.500 --> 00:09:36.500
+Decage it, and the grip returns.
+
+96
+00:09:37.050 --> 00:09:41.575
+David: Five proteins, five jobs, one
+switch.
+
+97
+00:09:42.375 --> 00:09:42.950
+Alex: Exactly.
+
+98
+00:09:43.625 --> 00:09:49.150
+Then they push into epigenetic readers,
+which read methylation marks on histones.
+
+99
+00:09:49.625 --> 00:09:53.650
+More than eighty percent of their aromatic
+pockets contain a key tryptophan.
+
+100
+00:09:55.225 --> 00:09:59.275
+They tested four reader domains, for four
+marks on histone H three: K four, K nine,
+K twenty-seven and K thirty-six.
+
+101
+00:10:05.825 --> 00:10:11.125
+In every case, the cage blocked binding,
+and the tetrazine brought it back.
+
+102
+00:10:11.775 --> 00:10:17.350
+In living cells, switching the reader on
+also changed where it sits in the nucleus.
+
+103
+00:10:18.150 --> 00:10:21.650
+David: How many proteins could this work
+on, in principle?
+
+104
+00:10:22.375 --> 00:10:30.575
+Alex: They mined nearly two hundred
+thousand structures in the P D B for
+tryptophans within five angstroms of a
+bound ligand.
+
+105
+00:10:30.575 --> 00:10:37.150
+The answer: more than twenty-eight
+thousand structures, about nine thousand
+ligands.
+
+106
+00:10:37.700 --> 00:10:42.475
+And more than seventeen hundred proteins
+use tryptophan to bind metals.
+
+107
+00:10:43.125 --> 00:10:43.775
+David: Impressive.
+
+108
+00:10:44.375 --> 00:10:45.525
+But what are the limits?
+
+109
+00:10:46.425 --> 00:10:46.725
+Alex: Three.
+
+110
+00:10:47.275 --> 00:10:56.250
+First, you must engineer the protein in
+advance: install the synthetase and the t
+R N A, and put an amber codon at the right
+spot.
+
+111
+00:10:56.900 --> 00:10:59.450
+You cannot just add a drug to a native
+protein.
+
+112
+00:11:00.400 --> 00:11:02.650
+Second, the tetrazine has to fit.
+
+113
+00:11:02.650 --> 00:11:09.500
+A buried tryptophan needs a small one, and
+even then it can be slow, like the four
+hours for mCherry.
+
+114
+00:11:10.975 --> 00:11:16.500
+Third, the rescue is not always complete:
+fifty-four percent for the luciferase.
+
+115
+00:11:17.025 --> 00:11:20.675
+And it is all in living cells, no animal
+data yet.
+
+116
+00:11:21.025 --> 00:11:23.525
+David: So where does this leave the
+series?
+
+117
+00:11:24.275 --> 00:11:24.875
+Alex: Think of the arc.
+
+118
+00:11:27.375 --> 00:11:31.650
+Episode eight caged a lysine and cut it
+with palladium, slow, three hours.
+
+119
+00:11:33.200 --> 00:11:37.250
+Episode nine cut the same lysine with a
+tetrazine, fast, five minutes.
+
+120
+00:11:39.025 --> 00:11:41.725
+Episode ten caged the space next to the
+site, with light.
+
+121
+00:11:42.350 --> 00:11:47.525
+Now episode eleven takes the chemistry to
+the amino acid with no handle at all.
+
+122
+00:11:48.325 --> 00:11:53.875
+Each step widens the scope: a new trigger,
+a new strategy, a new amino acid.
+
+123
+00:11:54.625 --> 00:11:58.600
+The next paper pushes it to phenylalanine,
+which is harder still.
+
+124
+00:11:59.550 --> 00:12:01.000
+David: That is a good place to stop.
+
+125
+00:12:01.975 --> 00:12:07.000
+You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+126
+00:12:07.625 --> 00:12:08.750
+See you next time.
