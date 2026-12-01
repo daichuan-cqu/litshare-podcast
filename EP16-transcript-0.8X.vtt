@@ -1,0 +1,551 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.925
+David: Welcome to LitShare.
+
+00:00:02.475 --> 00:00:05.150
+This is Protein Degradation English
+Corner.
+
+00:00:05.212 --> 00:00:06.462
+Episode sixteen.
+
+00:00:07.475 --> 00:00:09.700
+Cell, Stuart L. Schreiber.
+
+00:00:11.800 --> 00:00:14.500
+Calcineurin: The Common Target of Two
+Molecular Glues.
+
+00:00:15.150 --> 00:00:15.775
+Two drugs.
+
+00:00:16.350 --> 00:00:17.425
+Two different receptors.
+
+00:00:18.150 --> 00:00:19.075
+The same effect.
+
+00:00:19.850 --> 00:00:20.075
+How?
+
+00:00:21.075 --> 00:00:23.675
+Alex: That is the puzzle this paper
+solves.
+
+00:00:24.475 --> 00:00:31.075
+Cyclosporin A, C S A, and F K five zero
+six are both immunosuppressants.
+
+00:00:31.075 --> 00:00:33.100
+They shut down T cells.
+
+00:00:33.750 --> 00:00:36.450
+But they bind completely different
+proteins.
+
+00:00:37.500 --> 00:00:39.450
+C S A binds cyclophilin.
+
+00:00:41.750 --> 00:00:44.100
+F K five zero six binds F K B P twelve.
+
+00:00:44.775 --> 00:00:47.025
+So why do they do the same thing?
+
+00:00:47.625 --> 00:00:50.125
+David: And neither drug was discovered by
+Schreiber.
+
+00:00:50.700 --> 00:00:52.525
+Let us get that straight first.
+
+00:00:53.300 --> 00:00:54.050
+Alex: Right.
+
+00:00:54.450 --> 00:00:58.550
+C S A was found in nineteen seventy-one,
+in a soil sample, by Sandoz.
+
+00:01:01.200 --> 00:01:04.200
+F K five zero six was found in nineteen
+eighty-four, by Fujisawa.
+
+00:01:04.975 --> 00:01:08.675
+Rapamycin came from a soil bacterium on
+Easter Island, in nineteen seventy-five.
+
+00:01:11.300 --> 00:01:13.275
+Schreiber did not discover any of them.
+
+00:01:13.925 --> 00:01:17.600
+What his group did, in nineteen ninety-
+one, was ask how they work.
+
+00:01:18.225 --> 00:01:21.400
+The answer turned out to be the first
+molecular glue.
+
+00:01:22.050 --> 00:01:23.200
+David: Start with the receptors.
+
+00:01:23.925 --> 00:01:26.925
+What are cyclophilin and F K B P twelve?
+
+00:01:27.725 --> 00:01:32.150
+Alex: They are immunophilins, small
+proteins in the cytoplasm.
+
+00:01:32.675 --> 00:01:34.125
+Both are enzymes called rotamases.
+
+00:01:35.525 --> 00:01:39.925
+They flip proline bonds in other proteins,
+between cis and trans.
+
+00:01:40.825 --> 00:01:44.975
+C S A blocks cyclophilin with a K I of six
+nanomolar.
+
+00:01:47.525 --> 00:01:52.850
+F K five zero six blocks F K B P twelve
+with a K I of zero point four nanomolar.
+
+00:01:53.425 --> 00:01:55.350
+So the obvious idea was simple.
+
+00:01:55.950 --> 00:01:58.675
+The drugs work by blocking rotamase
+activity.
+
+00:01:58.675 --> 00:02:01.000
+David: Obvious, but wrong?
+
+00:02:01.925 --> 00:02:02.175
+Alex: Wrong.
+
+00:02:02.775 --> 00:02:17.300
+The same lab had already made a synthetic
+molecule called five zero six B D. It
+blocks the rotamase of F K B P twelve with
+a K I of five nanomolar, almost as tightly
+as F K five zero six.
+
+00:02:19.775 --> 00:02:21.675
+But it barely blocks T cell signalling.
+
+00:02:23.200 --> 00:02:25.050
+Blocking the enzyme is not enough.
+
+00:02:25.725 --> 00:02:28.800
+Something else must happen when the real
+drug binds.
+
+00:02:29.400 --> 00:02:32.900
+David: So the drug does not just switch
+the protein off.
+
+00:02:33.350 --> 00:02:34.500
+It gives it a new job.
+
+00:02:34.500 --> 00:02:36.700
+Alex: That is the key idea.
+
+00:02:37.250 --> 00:02:39.550
+Gain of function, not loss of function.
+
+00:02:40.150 --> 00:02:46.850
+The drug plus the immunophilin together
+form a new surface, and that surface grabs
+a third protein.
+
+00:02:47.475 --> 00:02:50.550
+To find it, the team built molecular
+fishing hooks.
+
+00:02:50.850 --> 00:02:51.850
+David: Fishing hooks.
+
+00:02:52.375 --> 00:02:52.750
+How?
+
+00:02:53.450 --> 00:03:01.575
+Alex: They fused each immunophilin to G S
+T, glutathione S-transferase, a tag that
+sticks to glutathione beads.
+
+00:03:01.575 --> 00:03:04.775
+One hook carried F K B P twelve.
+
+00:03:05.425 --> 00:03:16.250
+The other carried cyclophilin C. They
+loaded the hooks with drug, dropped them
+into calf thymus, brain, and spleen
+extracts, and pulled out whatever stuck.
+
+00:03:16.900 --> 00:03:17.750
+David: And what stuck?
+
+00:03:18.525 --> 00:03:19.275
+Alex: Four proteins.
+
+00:03:19.338 --> 00:03:20.588
+Sixty-one, fifty-seven, seventeen, and
+fifteen kilodaltons.
+
+00:03:25.700 --> 00:03:27.250
+And here is the clean part.
+
+00:03:27.875 --> 00:03:30.275
+They stuck only to the drug-loaded hooks.
+
+00:03:30.850 --> 00:03:36.475
+The empty hooks caught nothing, and the
+hook loaded with rapamycin caught nothing
+either.
+
+00:03:36.475 --> 00:03:45.650
+Only C S A and F K five zero six, each
+with its own immunophilin, caught the same
+four proteins.
+
+00:03:45.712 --> 00:03:46.962
+David: The same four.
+
+00:03:47.900 --> 00:03:50.300
+That is the first hint of a common target.
+
+00:03:51.100 --> 00:03:56.150
+But is it the same target, or two
+different ones that happen to be the same
+size?
+
+00:03:57.425 --> 00:03:59.175
+Alex: They tested that by competition.
+
+00:04:00.050 --> 00:04:05.850
+They caught the four proteins on the F K
+five zero six hook, then tried to wash
+them off.
+
+00:04:05.850 --> 00:04:09.150
+Free F K B P twelve did nothing.
+
+00:04:09.700 --> 00:04:11.300
+Free drug did nothing.
+
+00:04:11.975 --> 00:04:18.325
+But the soluble F K B P twelve F K five
+zero six complex washed them off.
+
+00:04:18.975 --> 00:04:23.100
+And so did the soluble cyclophilin A C S A
+complex.
+
+00:04:24.025 --> 00:04:28.200
+Two different complexes, competing for the
+same binding site.
+
+00:04:28.875 --> 00:04:33.500
+And E G T A, a calcium chelator, washed
+them off too.
+
+00:04:34.350 --> 00:04:35.625
+Binding needs calcium.
+
+00:04:36.550 --> 00:04:38.075
+David: So what are the four proteins?
+
+00:04:38.075 --> 00:04:47.325
+Alex: Sixty-one kilodaltons is calcineurin
+A. Fifty-seven is a fragment of
+calcineurin A, cut at its tail.
+
+00:04:48.125 --> 00:04:50.025
+Seventeen is calmodulin.
+
+00:04:50.600 --> 00:04:57.950
+Fifteen is calcineurin B, a nineteen
+kilodalton protein that runs at fifteen on
+a gel.
+
+00:04:58.475 --> 00:05:01.525
+They proved each identity three ways.
+
+00:05:04.175 --> 00:05:07.900
+Calmodulin and calcineurin B change speed
+on a gel when calcium is present.
+
+00:05:07.900 --> 00:05:12.425
+Antibodies against calcineurin lit up the
+right bands.
+
+00:05:13.100 --> 00:05:22.775
+And they sequenced pieces of the sixty-one
+and fifteen kilodalton bands, twenty-five
+and twenty amino acids, a perfect match.
+
+00:05:24.350 --> 00:05:25.625
+David: Calcineurin is a phosphatase.
+
+00:05:27.100 --> 00:05:28.600
+Calcium and calmodulin dependent.
+
+00:05:29.450 --> 00:05:33.225
+So the target is an enzyme that removes
+phosphates.
+
+00:05:33.225 --> 00:05:34.175
+Alex: Yes.
+
+00:05:34.875 --> 00:05:37.075
+A serine threonine phosphatase.
+
+00:05:37.825 --> 00:05:40.000
+The team then asked the sharpest question.
+
+00:05:40.775 --> 00:05:47.000
+Does the drug complex bind calcineurin
+directly, or does it need calmodulin as a
+bridge?
+
+00:05:47.900 --> 00:05:51.475
+They used pure calcineurin, no calmodulin
+at all.
+
+00:05:52.150 --> 00:05:54.800
+It bound directly, in the presence of
+calcium.
+
+00:05:55.725 --> 00:05:58.275
+Calmodulin alone did not bind the hook.
+
+00:05:58.900 --> 00:06:01.950
+It only came along because it was already
+sitting on calcineurin.
+
+00:06:02.775 --> 00:06:10.450
+With calmodulin present, more calcineurin
+was caught, but the direct contact is with
+calcineurin itself.
+
+00:06:11.850 --> 00:06:12.175
+David: Binding is one thing.
+
+00:06:12.800 --> 00:06:14.700
+Does it change what calcineurin does?
+
+00:06:16.100 --> 00:06:19.525
+Alex: That is the second half of the
+paper, and it is decisive.
+
+00:06:20.350 --> 00:06:26.400
+They measured calcineurin activity on a
+phosphopeptide, a piece of a real
+substrate.
+
+00:06:26.400 --> 00:06:40.150
+Both complexes, F K B P twelve F K five
+zero six and cyclophilin C S A, potently
+shut it down, whether calmodulin was there
+or not.
+
+00:06:41.150 --> 00:06:44.825
+The F K B P rapamycin complex did nothing.
+
+00:06:47.550 --> 00:06:48.900
+The five zero six B D complex did nothing.
+
+00:06:49.875 --> 00:06:52.800
+Only the two real drug complexes inhibit.
+
+00:06:53.950 --> 00:06:56.150
+David: There is a twist in that
+experiment, is there not?
+
+00:06:57.075 --> 00:07:00.675
+With a small substrate, the complexes did
+the opposite.
+
+00:07:00.675 --> 00:07:01.975
+Alex: Good catch.
+
+00:07:02.500 --> 00:07:12.775
+With p nitrophenyl phosphate, a tiny
+artificial substrate, the same two
+complexes slightly increased activity,
+about two to three fold.
+
+00:07:13.375 --> 00:07:15.975
+So they do not block the active site
+itself.
+
+00:07:16.650 --> 00:07:21.750
+They bind next to it, and they block the
+big, real substrate from reaching in.
+
+00:07:22.550 --> 00:07:24.725
+That is a composite surface at work.
+
+00:07:25.350 --> 00:07:26.900
+David: And that explains the biology.
+
+00:07:28.550 --> 00:07:37.025
+Calcineurin normally removes phosphates
+from transcription factors like N F A T,
+letting them switch on T cell activation
+genes.
+
+00:07:37.025 --> 00:07:41.250
+Block calcineurin, and those genes stay
+off.
+
+00:07:41.975 --> 00:07:42.625
+Alex: Exactly.
+
+00:07:43.325 --> 00:07:43.750
+Two drugs.
+
+00:07:44.300 --> 00:07:44.950
+Two receptors.
+
+00:07:45.375 --> 00:07:46.075
+One target.
+
+00:07:46.650 --> 00:07:49.300
+That is why this is the first molecular
+glue.
+
+00:07:50.100 --> 00:07:52.875
+The small molecule does not just occupy a
+pocket.
+
+00:07:53.425 --> 00:08:00.200
+It glues two proteins together that would
+never meet otherwise, and the new pair
+does something neither could do alone.
+
+00:08:01.075 --> 00:08:05.475
+Thirty years later, Schreiber traced the
+whole field back to this paper.
+
+00:08:05.475 --> 00:08:07.225
+David: And rapamycin?
+
+00:08:08.150 --> 00:08:13.200
+Same receptor, F K B P twelve, but a
+different ending.
+
+00:08:14.100 --> 00:08:16.975
+Alex: That is the control that makes the
+story complete.
+
+00:08:18.850 --> 00:08:23.650
+F K B P twelve plus rapamycin does not
+touch calcineurin at all.
+
+00:08:24.400 --> 00:08:27.450
+Same protein, different drug, different
+target.
+
+00:08:28.250 --> 00:08:36.100
+Its own target turned out to be mTOR, the
+mammalian target of rapamycin, found a few
+years later.
+
+00:08:36.825 --> 00:08:41.400
+One protein can go to two targets,
+depending on which drug it holds.
+
+00:08:41.400 --> 00:08:48.600
+David: Two years after this paper,
+Schreiber and Crabtree made that idea
+programmable.
+
+00:08:49.175 --> 00:08:49.500
+Alex: Yes.
+
+00:08:51.825 --> 00:08:59.775
+In nineteen ninety-three, they built F K
+one zero one two, two F K five zero six
+molecules joined together.
+
+00:09:00.375 --> 00:09:05.625
+It pulls two F K B P twelve proteins
+together on demand.
+
+00:09:05.625 --> 00:09:12.575
+That is chemically induced dimerisation,
+the direct ancestor of molecular glues and
+PROTACs.
+
+00:09:15.975 --> 00:09:20.300
+PROTACs themselves came from Craig Crews,
+Schreiber's postdoc.
+
+00:09:20.650 --> 00:09:21.975
+David: The caveats, then.
+
+00:09:22.800 --> 00:09:24.400
+What did this paper not show?
+
+00:09:25.125 --> 00:09:25.425
+Alex: Three.
+
+00:09:26.000 --> 00:09:30.825
+First, this is test tube biochemistry, in
+calf tissue extracts.
+
+00:09:31.225 --> 00:09:37.900
+The paper itself says the next step is to
+prove calcineurin is the relevant target
+inside a living T cell.
+
+00:09:37.900 --> 00:09:41.025
+Second, there is no structure here.
+
+00:09:41.625 --> 00:09:45.300
+The shape of the three-part complex had to
+wait for later work.
+
+00:09:46.025 --> 00:10:00.600
+Third, the paper does not explain why F K
+five zero six works at about one hundred
+fold lower concentrations than C S A. Same
+target, different potency, and the reason
+was still open.
+
+00:10:01.275 --> 00:10:01.650
+David: So the takeaway?
+
+00:10:02.900 --> 00:10:07.125
+Alex: Two immunosuppressants, two
+receptors, one phosphatase.
+
+00:10:07.725 --> 00:10:11.550
+A drug that creates a new protein protein
+interface instead of blocking one.
+
+00:10:12.250 --> 00:10:15.400
+That is the molecular glue idea, found in
+nineteen ninety-one.
+
+00:10:17.050 --> 00:10:20.650
+And every glue and degrader since descends
+from it.
+
+00:10:20.925 --> 00:10:21.775
+David: Thanks, Alex.
+
+00:10:22.650 --> 00:10:33.525
+That was Episode sixteen, Calcineurin, The
+Common Target of Two Molecular Glues, from
+the Schreiber lab, published in Cell in
+August nineteen ninety-one.
+
+00:10:36.250 --> 00:10:40.850
+Alex: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+00:10:41.375 --> 00:10:42.250
+See you next time.

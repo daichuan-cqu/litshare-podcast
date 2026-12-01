@@ -1,0 +1,456 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.900
+David: Welcome to LitShare.
+
+00:00:02.400 --> 00:00:05.425
+This is Protein Degradation English
+Corner.
+
+00:00:05.488 --> 00:00:06.738
+Episode nineteen.
+
+00:00:07.825 --> 00:00:10.325
+Science, Stuart L. Schreiber.
+
+00:00:11.300 --> 00:00:18.025
+From Knowing to Controlling: A Path from
+Genomics to Drugs Using Small Molecule
+Probes.
+
+00:00:19.800 --> 00:00:23.050
+Genomics can tell us which genes go wrong
+in cancer.
+
+00:00:23.850 --> 00:00:25.750
+But knowing is not controlling.
+
+00:00:26.700 --> 00:00:29.575
+How do you turn a list of genes into a
+drug?
+
+00:00:30.525 --> 00:00:32.850
+Alex: That is the gap this paper is about.
+
+00:00:33.325 --> 00:00:35.100
+And it is not a research paper.
+
+00:00:35.525 --> 00:00:48.175
+It is a Viewpoint, published in Science in
+April two thousand three, by Robert L.
+Strausberg of the National Cancer
+Institute, the N C I, and Stuart L.
+Schreiber of Harvard.
+
+00:00:49.750 --> 00:00:50.925
+Strausberg is the first author.
+
+00:00:51.650 --> 00:00:53.000
+The argument is simple.
+
+00:00:53.975 --> 00:00:55.925
+Genomics tells us what is broken.
+
+00:00:56.575 --> 00:00:59.050
+It does not give us the tools to fix it.
+
+00:00:59.750 --> 00:01:02.750
+Small molecule probes could close that
+gap.
+
+00:01:03.450 --> 00:01:04.425
+David: Start with the gap.
+
+00:01:05.275 --> 00:01:08.475
+What can genomics do, and what can it not
+do?
+
+00:01:08.475 --> 00:01:14.125
+Alex: Genomics can measure which genes are
+turned on in normal and cancer cells.
+
+00:01:14.725 --> 00:01:22.975
+The N C I's Cancer Genome Anatomy Project
+was collecting exactly those profiles and
+sharing them with the whole community.
+
+00:01:23.700 --> 00:01:29.825
+The authors are confident that data will
+improve detection, diagnosis, and
+treatment over time.
+
+00:01:30.625 --> 00:01:42.875
+But there is a large gap between knowing
+which genes are overexpressed and being
+able to modulate their functions, with
+temporal and spatial control, in cells or
+animals.
+
+00:01:43.600 --> 00:01:48.200
+That control must come before drug
+development can begin in earnest.
+
+00:01:48.750 --> 00:01:50.025
+David: Why not use genetics?
+
+00:01:50.850 --> 00:01:52.850
+Knock out the gene and see what happens.
+
+00:01:54.300 --> 00:01:57.050
+Alex: Knockout mice are helpful, but
+frustratingly slow.
+
+00:01:57.875 --> 00:02:03.750
+R N A interference holds promise, but in
+two thousand three it still needed
+development.
+
+00:02:04.300 --> 00:02:06.700
+And cancer is not one broken gene.
+
+00:02:07.325 --> 00:02:10.025
+It results after many changes occur in the
+cell.
+
+00:02:11.000 --> 00:02:16.275
+Ideally you would test perturbing many
+gene functions in different ways and
+combinations.
+
+00:02:17.225 --> 00:02:23.250
+The authors say plainly: this is simply
+not possible with the tools available to
+science.
+
+00:02:23.850 --> 00:02:26.050
+David: So the answer is small molecules?
+
+00:02:27.200 --> 00:02:28.000
+Alex: Yes.
+
+00:02:28.500 --> 00:02:30.225
+Small molecule probes.
+
+00:02:30.675 --> 00:02:38.225
+Molecules that can switch a protein's
+function on or off, fast, reversibly, in a
+chosen place and time.
+
+00:02:39.000 --> 00:02:46.150
+That is the idea of chemical genetics: use
+chemistry the way genetics uses mutations,
+but with time control.
+
+00:02:46.762 --> 00:02:54.825
+The N C I set up a new Initiative in
+Chemical Genetics, the I C G, to encourage
+the development of such probes.
+
+00:02:55.325 --> 00:02:59.900
+The probes are the critical link from
+genomic discovery to drug development.
+
+00:03:00.325 --> 00:03:01.750
+David: This did not start in two thousand
+three.
+
+00:03:03.925 --> 00:03:06.075
+Where did the N C I's interest begin?
+
+00:03:06.138 --> 00:03:07.388
+Alex: In nineteen ninety-seven.
+
+00:03:08.825 --> 00:03:16.250
+The N C I announced a program called
+Cancer Drug Discovery: Diversity
+Generation and Smart Assays.
+
+00:03:16.925 --> 00:03:20.425
+It eventually funded six biology chemistry
+centers.
+
+00:03:22.575 --> 00:03:30.750
+All six shared one idea: modern synthetic
+organic chemistry could make more small
+molecules available as probes of biology.
+
+00:03:31.175 --> 00:03:37.800
+And all six took on the challenge of
+increasing interactions between biologists
+and chemists.
+
+00:03:37.975 --> 00:03:40.000
+David: Did those centers produce anything?
+
+00:03:40.725 --> 00:03:42.700
+Alex: An early success was monastrol.
+
+00:03:43.350 --> 00:03:46.950
+Monastrol inhibits the kinesin motor
+protein E g five.
+
+00:03:47.700 --> 00:03:52.225
+It was the first small molecule known to
+target a member of the kinesin family.
+
+00:03:53.425 --> 00:03:55.225
+Mayer and colleagues reported it in
+Science in nineteen ninety-nine.
+
+00:03:57.375 --> 00:04:04.800
+At the time, E g five inhibitors were
+entering Phase one trials, with promising
+results in animal models of cancer.
+
+00:04:05.500 --> 00:04:11.300
+That is the proof of concept: a probe from
+an academic screen can walk toward the
+clinic.
+
+00:04:11.675 --> 00:04:14.200
+David: And the second product of those
+centers?
+
+00:04:15.000 --> 00:04:30.200
+Alex: Diversity oriented synthesis, D O S:
+small molecules aimed at large expanses of
+chemical descriptor space, made by a
+planning algorithm for efficient syntheses
+of stereochemically complex, skeletally
+diverse molecules.
+
+00:04:30.875 --> 00:04:35.000
+That is Schreiber's Science paper from two
+thousand, the subject of our episode
+eighteen.
+
+00:04:37.700 --> 00:04:48.875
+Monastrol and D O S reinforced one belief:
+giving academics access to high throughput
+screening and diverse compound collections
+could accelerate drug target discovery.
+
+00:04:49.425 --> 00:04:51.625
+David: So the I C G is the next step.
+
+00:04:52.325 --> 00:04:53.800
+What does it actually do?
+
+00:04:55.075 --> 00:05:06.075
+Alex: After a national competition,
+Harvard's Institute for Chemistry and Cell
+Biology, the I C C B, was chosen as the
+first recipient of I C G funding.
+
+00:05:06.825 --> 00:05:21.250
+The I C C B shares expertise in three
+ways: high throughput screening and how to
+set up a facility; the D O S platform and
+other chemical genetics techniques; and,
+with the N C I, ChemBank.
+
+00:05:21.312 --> 00:05:22.562
+David: ChemBank.
+
+00:05:22.625 --> 00:05:23.938
+What is it?
+
+00:05:23.963 --> 00:05:30.800
+Alex: ChemBank is a suite of informatics
+tools and federated databases for chemical
+genetics.
+
+00:05:30.800 --> 00:05:37.625
+One mission is common standards and
+language, so chemical genetic data can be
+managed and shared.
+
+00:05:38.800 --> 00:05:47.000
+ChemBank is being developed to identify
+the proteins that small molecules bind,
+and to explore the principles of
+biological networks.
+
+00:05:47.800 --> 00:05:56.825
+Analysis tools relate the choice of
+reagents and pathways in D O S to the
+swaths of chemical or biological space of
+interest.
+
+00:05:58.200 --> 00:06:12.225
+Figure one shows the layers: raw screening
+and compound data at the bottom, publicly
+available data and tools at the top, with
+the upper layers linked to outside
+databases like GenBank and the Protein
+Data Bank.
+
+00:06:12.750 --> 00:06:21.525
+Even in its infancy, ChemBank already
+offered an interactive database of over
+two thousand known bioactive compounds.
+
+00:06:22.150 --> 00:06:28.875
+The authors invite readers with data on
+small molecules to contribute to this open
+access forum.
+
+00:06:29.250 --> 00:06:30.975
+David: What is the vision at the end?
+
+00:06:31.575 --> 00:06:32.425
+Where does this lead?
+
+00:06:33.775 --> 00:06:37.150
+Alex: The closing section is A Hopeful
+View of the Future.
+
+00:06:38.450 --> 00:06:44.775
+Watson and Crick's chemical description of
+D N A forged an everlasting connection
+between chemistry and genetics.
+
+00:06:46.350 --> 00:06:59.200
+Now, fifty years after that publication,
+the authors expect the I C G to catalyze a
+new era, in which chemistry is applied to
+understand the functions of D N A and its
+encoded products.
+
+00:06:59.875 --> 00:07:04.575
+The genome sequence gives the precise
+chemical structure of our chromosomes.
+
+00:07:05.350 --> 00:07:12.200
+Through precise chemical perturbation,
+they hope to learn the functions of the
+genome and to intervene in disease.
+
+00:07:12.875 --> 00:07:14.450
+David: That sounds grand.
+
+00:07:15.350 --> 00:07:18.700
+What does it mean in practice, for a
+working biologist?
+
+00:07:19.250 --> 00:07:20.450
+Alex: It means this.
+
+00:07:21.000 --> 00:07:33.050
+In the future, biologists will have
+routine access to small molecule probes,
+to modulate one protein at a time, or to
+dissect networks by switching combinations
+on and off.
+
+00:07:34.850 --> 00:07:38.825
+Cheminformatics will no longer be largely
+the province of the pharmaceutical
+industry.
+
+00:07:39.450 --> 00:07:52.275
+And chemists will use organic synthesis to
+populate virgin swaths of chemical
+descriptor space, or the swaths
+empirically identified as optimal for
+overlap with medically relevant biology.
+
+00:07:53.325 --> 00:08:02.650
+The key premise: using chemistry and
+information science as up front discovery
+tools can diminish the gap between biology
+and medicine.
+
+00:08:03.175 --> 00:08:05.325
+David: How does this episode fit the
+series?
+
+00:08:05.850 --> 00:08:07.025
+We did D O S in episode eighteen.
+
+00:08:09.875 --> 00:08:14.700
+Alex: Episode eighteen was the idea:
+target oriented versus diversity oriented
+synthesis.
+
+00:08:15.400 --> 00:08:25.600
+This episode is the infrastructure: the
+national program, the screening centers,
+and the database that turn the idea into
+something every lab can use.
+
+00:08:26.225 --> 00:08:34.000
+And episode twenty is the experiment:
+generating diverse skeletons of small
+molecules, combinatorially.
+
+00:08:34.500 --> 00:08:37.850
+Idea, then infrastructure, then execution.
+
+00:08:38.300 --> 00:08:39.550
+David: And the limitation?
+
+00:08:40.225 --> 00:08:42.400
+This is a Viewpoint, not data.
+
+00:08:43.600 --> 00:08:44.025
+Alex: Exactly.
+
+00:08:44.800 --> 00:08:46.975
+There is no new experiment here.
+
+00:08:47.625 --> 00:08:49.475
+It is an argument and a plan.
+
+00:08:51.100 --> 00:08:59.325
+Monastrol and D O S are real, but ChemBank
+was still in its infancy, and routine
+probes for every protein remain a long
+range goal.
+
+00:09:00.225 --> 00:09:04.450
+The paper does not show that chemical
+genetics will work for every target.
+
+00:09:05.125 --> 00:09:10.075
+It shows why the gap matters, and what
+would have to be built to close it.
+
+00:09:10.625 --> 00:09:11.450
+David: So the takeaway?
+
+00:09:12.250 --> 00:09:15.500
+Alex: Knowing which genes are wrong is
+only half the job.
+
+00:09:16.125 --> 00:09:23.600
+Without tools to control protein function,
+in time and in space, genomic knowledge
+cannot become medicine.
+
+00:09:24.400 --> 00:09:37.300
+Small molecule probes are the missing
+tool, and the way to get them is shared
+infrastructure: screening centers, diverse
+compound collections, and open databases
+like ChemBank.
+
+00:09:38.025 --> 00:09:41.000
+From knowing to controlling, that is the
+path.
+
+00:09:41.700 --> 00:09:42.700
+David: Thanks, Alex.
+
+00:09:43.200 --> 00:09:53.350
+That was Episode nineteen, From Knowing to
+Controlling, a Science Viewpoint by Robert
+L. Strausberg and Stuart L. Schreiber,
+published in April two thousand three.
+
+00:09:55.800 --> 00:10:00.400
+Alex: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+00:10:00.900 --> 00:10:01.800
+See you next time.

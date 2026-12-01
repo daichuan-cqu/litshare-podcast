@@ -16,6 +16,132 @@
     <itunes:image href="https://daichuan-cqu.github.io/litshare-podcast/cover.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+<item>
+      <title>EP24 | Adv Sci | Stuart L. Schreiber: A DNA-Encoded Library for Cooperative Inducers of Proximity</title>
+      <description><![CDATA[Molecular glues are usually found by luck. In this 2026 Advanced Science paper, Bingqi Tong and the Schreiber lab — with Novartis — built a platform to find them on purpose: a DNA-encoded library that screens directly for chemical inducers of proximity. One generic precursor library, built by on-DNA strained allene cycloaddition, becomes three presenter-specific libraries — CRBN, VHL and FKBP12, nearly a million compounds in total. Screening the CRBN library against BRD9 found B67b, a molecular glue-like compound with cooperativity above 300: its binary Kd is above 20 micromolar, but with cereblon present it binds BRD9 at about 60 nanomolar, and a single stereocentre flip destroys the effect. In synovial sarcoma cells it stops growth as well as a potent BRD9 degrader — yet it does not degrade BRD9 at all, a reminder that cooperativity and degradation are not the same thing. The closing episode of the Schreiber series: from one glue found in 1991 to a platform for finding many.
+
+Paper: Tong, B. et al. "A versatile DNA-encoded library platform for the discovery of highly cooperative chemical inducers of proximity." Advanced Science 2026, e77819. DOI: 10.1002/advs.77819]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP24-0.8X.mp3" length="3323309" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP24-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP24-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 21:29:46 +0800</pubDate>
+      <itunes:duration>13:50</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item>
+      <title>EP23 | Cell | Stuart L. Schreiber: The Rise of Molecular Glues</title>
+      <description><![CDATA[Thirty years ago, three natural products taught chemists a new trick: they do not block a protein, they glue two proteins together. In this 2021 Cell review, written for the thirtieth anniversary of his lab's discovery, Stuart L. Schreiber tells the whole arc — cyclosporin A and FK506 gluing their binding proteins to calcineurin, rapamycin steering the same binding protein to mTOR instead, the 1993 FK1012 chemical inducer of proximity, and the modern molecular-glue drugs and PROTACs that grew out of it. None of the three founding drugs was discovered by Schreiber; his lab discovered how they work. A retrospective, not a single experiment — and the bridge to the series finale, Episode 24, where the same lab searches for molecular glues systematically with a DNA-encoded library.
+
+Paper: Schreiber, S. L. "The Rise of Molecular Glues." Cell 184, 3–9 (2021). DOI: 10.1016/j.cell.2020.12.020]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP23-0.8X.mp3" length="2507565" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP23-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP23-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 20:53:52 +0800</pubDate>
+      <itunes:duration>10:27</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item>
+      <title>EP22 | Nat Chem Biol | Stuart L. Schreiber: Small Molecules: The Missing Link in the Central Dogma</title>
+      <description><![CDATA[The central dogma says information flows from DNA to RNA to protein — but where do small molecules fit? In this 2005 commentary, Stuart Schreiber argues they are the missing link: small molecules bind DNA, switch RNA through riboswitches, and are built by protein enzymes, yet the dogma leaves them out. Chemical biology, he says, supplies that missing piece — and he sets out four grand challenges for the field: illuminate the origins of life and create alternative life forms, complete the inventory of all naturally occurring small molecules, find a small-molecule modulator for each individual function of all human proteins, and build the genotype–phenotype Matrix and find the Oracle hiding in it, to bridge basic and clinical research. The sharpest example is rapamycin: bound to FKBP12, it shuts down mTOR with raptor but spares mTOR with rictor — one molecule, one function, more precise than deleting a gene. This is a commentary, not an experiment, so it offers no new data, only a direction — and twenty years on, that direction still holds.
+
+Paper: Schreiber, S. L. "Small molecules: the missing link in the central dogma." Nat Chem Biol 1, 64–66 (2005). DOI: 10.1038/nchembio0705-64]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP22-0.8X.mp3" length="2531789" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP22-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP22-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 21:05:09 +0800</pubDate>
+      <itunes:duration>10:33</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item>
+      <title>EP21 | Angew Chem Int Ed | Stuart L. Schreiber: Planning Diversity-Oriented Synthesis</title>
+      <description><![CDATA[How do you plan a synthesis when you do not know what molecule you want? In this 2004 review, Martin D. Burke and Stuart L. Schreiber lay out a planning strategy for diversity-oriented synthesis (DOS): the method paper of the DOS series, after the 2000 manifesto and the 2003 combinatorial experiment. Target-oriented synthesis has retrosynthetic analysis, Corey's method of working backwards from a known target — but DOS has no target, so Burke and Schreiber build the parallel method in the forward direction: forward-synthetic analysis, planned from simple and similar starting materials toward complex and diverse products, chained together by products-equals-substrates relationships. The review works through the three elements of diversity — appendages, stereochemistry, and skeletons — with the key examples: the Ugi coupling plus intramolecular Diels–Alder that builds a 7-5-5-7 ring system in three steps; Jacobsen's chiral catalyst that overrides substrate bias to give either diastereomer; and the two routes to skeletal diversity, reagent-based differentiating processes and substrate-based folding processes in which sigma elements pre-encode the skeleton, six skeletons from a 3 × 2 matrix in one pot. The challenge it leaves: three- to five-step pathways with untapped appending potential for post-screening maturation, and the bet that the unexplored regions of chemistry space hold better molecules than the familiar ones.
+
+Paper: Burke, M. D., and Schreiber, S. L. "A Planning Strategy for Diversity-Oriented Synthesis." Angewandte Chemie International Edition 43, 46–58 (2004). DOI: 10.1002/anie.200300626. Review article, not original research.]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP21-0.8X.mp3" length="2797709" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP21-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP21-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 21:52:12 +0800</pubDate>
+      <itunes:duration>11:39</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item>
+      <title>EP20 | Science | Stuart L. Schreiber: Generating Diverse Skeletons, Combinatorially</title>
+      <description><![CDATA[Chemists can already make thousands of molecules at once, but almost all of them share one skeleton — and a protein recognises a molecule by its three-dimensional shape. In this 2003 Science paper, first author Martin Burke, then a graduate student in Stuart Schreiber's Harvard lab, showed how to make the skeleton itself combinatorial. The trick is the sigma element: a small appendage that pre-encodes skeletal information, so that substrates sharing one furan core but carrying different sigma elements turn into different skeletons under the same reagents. Three side chains give three skeletons; a second sigma element at the furan 4-position gives three more; pooled in one flask, six substrates give a complete six-skeleton matrix. The same logic scales to a split-pool synthesis of about 1,260 compounds, each carrying a chemical barcode, with 120 out of 120 sampled beads matching their encoded skeleton. The catch: there is no biological screening in this paper — the collection is a tool, and the biology is downstream.
+
+Paper: Burke, M. D. et al. "Generating Diverse Skeletons of Small Molecules Combinatorially." Science 302, 613–618 (2003). DOI: 10.1126/science.1089946]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP20-0.8X.mp3" length="2756237" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP20-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP20-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 21:39:26 +0800</pubDate>
+      <itunes:duration>11:29</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item>
+      <title>EP19 | Science | Stuart L. Schreiber: From Knowing to Controlling</title>
+      <description><![CDATA[Genomics can tell us which genes go wrong in cancer — but knowing is not controlling. In this 2003 Science Viewpoint, Robert L. Strausberg of the National Cancer Institute and Stuart L. Schreiber of Harvard argue that the missing piece between genomic knowledge and new drugs is a set of tools: small-molecule probes that switch protein function on and off, in a chosen place and time. The paper is an argument and a plan, not new data: the NCI's Initiative in Chemical Genetics, six biology–chemistry centers, and an open database called ChemBank. The proof of concept is monastrol, the first small molecule known to target a kinesin motor protein, Eg5 — in Phase I trials at the time. The vision: biologists with routine access to probes for their favourite protein, and chemistry as an up-front discovery tool. The catch: this is a Viewpoint, and routine probes for every protein remain a long-range goal.
+
+Paper: Strausberg, R. L. and Schreiber, S. L. "From Knowing to Controlling: A Path from Genomics to Drugs Using Small Molecule Probes." Science 300, 294–295 (2003). DOI: 10.1126/science.1083395]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP19-0.8X.mp3" length="2409869" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP19-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP19-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 21:13:29 +0800</pubDate>
+      <itunes:duration>10:02</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item>
+      <title>EP18 | Science | Stuart L. Schreiber: Target-Oriented vs Diversity-Oriented Synthesis</title>
+      <description><![CDATA[Drug discovery has two paths, and in 2000 Stuart L. Schreiber's Science review drew the line between them. Target-oriented synthesis picks a protein first and designs a molecule to bind it, planned by retrosynthetic analysis, usually as a focused library of variations on one scaffold. Diversity-oriented synthesis does the opposite: it builds collections of structurally complex and diverse molecules, screens them for the ability to perturb a biological pathway in cells, and only then asks which protein was hit — finding the molecule and the target together. The review proposes forward synthetic analysis as the planning method: start from simple building blocks and branch forward, using complexity-generating reactions in pairs, varying the skeleton, the stereochemistry, and the appendages. The example is monastrol, found by screening cells that could not finish dividing and later shown to block the motor protein Eg5. The review is a proposal, not an experiment — the proof came in 2003 and 2004 — and it sits in the middle of Schreiber's larger story, from chemically induced proximity in 1993 to PROTACs invented by his postdoc Craig Crews. This episode is a review, not original research.
+
+Paper: Schreiber, S. L. "Target-Oriented and Diversity-Oriented Organic Synthesis in Drug Discovery." Science 287, 1964–1969 (2000). DOI: 10.1126/science.287.5460.1964. PMID: 10720315.]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP18-0.8X.mp3" length="8534829" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP18-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP18-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 21:48:11 +0800</pubDate>
+      <itunes:duration>8:53</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item>
+      <title>EP17 | Bioorg Med Chem | Stuart L. Schreiber: Chemical Genetics, Born from Synthesis</title>
+      <description><![CDATA[This episode is not a report of one experiment — it is a personal story. In 1998, Stuart Schreiber, a synthetic chemist who had never taken a biology course, looked back on seventeen years of building molecules and explained how that work pulled him into biology, and gave the new field a name: chemical genetics. The story runs from a cockroach pheromone, periplanone-B, through three natural products — cyclosporin A, FK506 and rapamycin — whose three distinct binding lines revealed calcineurin and mTOR, to trapoxin, whose probe fished out the enzyme HDAC1. Then come the tools: small molecules used the way geneticists use mutations, dimerizers that pull two proteins together, and the bump-hole trick for building private molecular switches. Schreiber closes with a manifesto: a small-molecule partner for every gene product. Episode 16 gave us the discovery; Episode 17 turns it into a method.
+
+Paper: Schreiber, S. L. "Chemical genetics resulting from a passion for synthetic organic chemistry." Bioorganic & Medicinal Chemistry 6, 1127–1152 (1998). DOI: 10.1016/S0968-0896(98)00126-6]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP17-0.8X.mp3" length="2991341" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP17-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP17-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 21:05:00 +0800</pubDate>
+      <itunes:duration>12:28</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+<item>
+      <title>EP16 | Cell | Stuart L. Schreiber: Calcineurin: The Common Target of Two Molecular Glues</title>
+      <description><![CDATA[Two immunosuppressant drugs, two completely different protein receptors, and the same biological effect. Cyclosporin A binds cyclophilin; FK506 binds FKBP12 — yet in T cells and mast cells the two drugs are almost indistinguishable. In this 1991 Cell paper, Jun Liu and Stuart L. Schreiber's group asked what the shared target was, and answered it with a fishing experiment: GST fusion-protein hooks loaded with each drug pulled the same four proteins out of calf tissue extracts, and all four turned out to be calcineurin and calmodulin. Both drug complexes bind calcineurin directly and shut down its phosphatase activity, while the FKBP12-rapamycin complex does nothing — the control that makes the story. The drug does not just switch its receptor off; together, drug and receptor form a new surface that grabs a third protein. That is the molecular glue, found thirty years before the field had a name for it — and the direct ancestor of chemically induced dimerisation and PROTACs. The catch: this is test-tube biochemistry, with no structure of the three-part complex yet, and no explanation for why FK506 is about 100-fold more potent than cyclosporin A on the same target.
+
+Paper: Liu, J. et al. "Calcineurin is a common target of cyclophilin-cyclosporin A and FKBP-FK506 complexes." Cell 66(4), 807–815 (1991). DOI: 10.1016/0092-8674(91)90124-h]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP16-0.8X.mp3" length="2571725" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP16-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP16-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 20:57:31 +0800</pubDate>
+      <itunes:duration>10:42</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>EP15 | Nature | Peng R. Chen: iVAC: Turning Tumour Cells into Vaccines</title>
       <description><![CDATA[Most T cells inside a tumour are bystanders — they recognise viral antigens, not the tumour — and the tumour hides behind the checkpoint protein PD-L1. In this 2026 Nature paper, the Chen group built a molecule that flips both problems at once. iVAC, an intratumoural vaccination chimera, is a covalent PD-L1 degrader conjugated to an immunogenic antigen: it degrades PD-L1, lifting the checkpoint brake, and forces the tumour cell to present the foreign antigen on MHC-I, reprogramming it into an APC-like cell that activates the resident T cells already there. The degrader is a covalent nanobody, GlueBody2 — 2,3-difluoro FSY cross-linked to PD-L1 — which destroyed 92% of PD-L1 in four hours via the lysosome, not the proteasome. In mice, intratumoural iVAC cured every tumour and the cured mice resisted rechallenge on day 70. The human version swaps in a CMV peptide to redirect the memory T cells most adults already carry: in patient tumour clusters from 28 patients, it worked in 61% overall. The catch: delivery is intratumoural injection, not systemic, and it partly depends on PD-L1 expression.

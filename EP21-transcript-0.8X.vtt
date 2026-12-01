@@ -1,0 +1,541 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.725
+David: Welcome to LitShare.
+
+00:00:02.450 --> 00:00:05.300
+This is Protein Degradation English
+Corner.
+
+00:00:05.362 --> 00:00:06.612
+Episode twenty-one.
+
+00:00:09.175 --> 00:00:12.350
+Angewandte Chemie International Edition,
+Stuart L. Schreiber.
+
+00:00:13.350 --> 00:00:15.625
+Planning diversity oriented synthesis.
+
+00:00:16.600 --> 00:00:18.525
+Here is a strange question.
+
+00:00:19.400 --> 00:00:23.875
+How do you plan a synthesis when you do
+not know what molecule you want?
+
+00:00:24.800 --> 00:00:27.200
+Alex: That is the question this paper
+answers.
+
+00:00:27.700 --> 00:00:30.075
+It is a review, not a new experiment.
+
+00:00:30.075 --> 00:00:43.300
+Martin D. Burke, who had just finished his
+PhD under Schreiber at Harvard, and
+Schreiber himself, lay out a planning
+strategy for diversity-oriented synthesis,
+D O S for short.
+
+00:00:44.125 --> 00:00:46.925
+Most synthesis plans start from a target.
+
+00:00:47.650 --> 00:00:48.575
+D O S starts without one.
+
+00:00:49.900 --> 00:00:51.575
+David: Start with the three ways in.
+
+00:00:52.175 --> 00:00:52.675
+What are they?
+
+00:00:53.850 --> 00:00:57.050
+Alex: The paper opens with Figure one,
+three panels.
+
+00:00:57.825 --> 00:01:07.150
+First, target-oriented synthesis, T O S.
+You pick one complex natural product and
+build exactly that molecule.
+
+00:01:07.975 --> 00:01:11.600
+One target, one precise point in chemistry
+space.
+
+00:01:12.475 --> 00:01:15.925
+Second, medicinal and combinatorial
+chemistry.
+
+00:01:16.725 --> 00:01:20.225
+Start near a known drug and make analogues
+around it.
+
+00:01:21.000 --> 00:01:33.300
+Third, D O S. Build a broad collection of
+complex molecules with different skeletons
+and stereochemistry, spread widely across
+chemistry space, and screen them.
+
+00:01:33.300 --> 00:01:39.725
+Behind it sits one question: are the
+familiar regions really the most fertile?
+
+00:01:40.600 --> 00:01:46.000
+The authors think probably not, but you
+can only test that by making the
+molecules.
+
+00:01:47.250 --> 00:01:49.050
+David: T O S has a famous planning tool.
+
+00:01:50.450 --> 00:01:51.025
+Retrosynthetic analysis.
+
+00:01:51.900 --> 00:01:53.850
+Why can it not do this job?
+
+00:01:55.675 --> 00:02:00.225
+Alex: Retrosynthetic analysis is E J
+Corey's planning method, more than forty
+years old.
+
+00:02:00.750 --> 00:02:08.250
+You take a complex target and work
+backwards into simpler pieces, until you
+reach starting materials you can buy.
+
+00:02:08.250 --> 00:02:13.500
+It helps chemists plan routes, share a
+language, and teach synthesis.
+
+00:02:14.150 --> 00:02:15.475
+But it needs a target.
+
+00:02:16.175 --> 00:02:19.525
+The whole method asks, how do I make this
+molecule?
+
+00:02:20.575 --> 00:02:23.450
+In D O S there is no this molecule.
+
+00:02:24.025 --> 00:02:28.050
+So the authors build a parallel method, in
+the forward direction.
+
+00:02:28.825 --> 00:02:31.625
+They call it forward-synthetic analysis.
+
+00:02:32.300 --> 00:02:33.925
+David: Forward instead of backward.
+
+00:02:34.900 --> 00:02:36.175
+What is the basic unit?
+
+00:02:36.825 --> 00:02:45.550
+Alex: In retrosynthetic analysis the basic
+unit is the transform: you take a product
+and imagine the reaction that made it, in
+reverse.
+
+00:02:46.450 --> 00:02:50.275
+The key is the retron, the feature that
+lets you apply it.
+
+00:02:50.875 --> 00:02:55.100
+In forward-synthetic analysis the basic
+unit is the process.
+
+00:02:55.725 --> 00:03:00.025
+You take a collection of substrates and
+turn them into a collection of products.
+
+00:03:00.775 --> 00:03:09.000
+The key is common reactivity, the
+reactivity shared by the whole collection,
+so they can all go through the same
+reaction.
+
+00:03:09.850 --> 00:03:13.500
+And the trick is the products-equals-
+substrates relationship.
+
+00:03:13.500 --> 00:03:17.925
+The products of one process must be
+substrates for the next one.
+
+00:03:19.050 --> 00:03:21.400
+Then you can chain processes together.
+
+00:03:22.000 --> 00:03:24.075
+David: First goal: complexity.
+
+00:03:24.925 --> 00:03:27.525
+How do you get complex molecules fast?
+
+00:03:28.450 --> 00:03:34.250
+Alex: The target is three to five steps,
+with no room for protecting group
+manipulations.
+
+00:03:34.975 --> 00:03:41.375
+So you need complexity-generating
+reactions, which build a lot of skeleton
+in one step.
+
+00:03:42.075 --> 00:03:46.750
+And you pair them, so the product of one
+is the substrate for another.
+
+00:03:48.550 --> 00:03:49.475
+Scheme one is the showcase.
+
+00:03:50.425 --> 00:03:56.625
+The Ugi four-component coupling joins four
+simple starting materials in one step.
+
+00:03:57.325 --> 00:04:07.175
+They carry a diene and a dienophile, so
+the Ugi product is already set up for an
+intramolecular Diels Alder reaction.
+
+00:04:08.300 --> 00:04:18.025
+Two complexity-generating reactions, one
+after the other, give a complex polycyclic
+skeleton in a single synthetic step.
+
+00:04:18.025 --> 00:04:32.400
+Then bisallylation and a ring-opening
+ring-closing metathesis with the Grubbs
+catalyst give a seven five five seven ring
+system in three steps total.
+
+00:04:33.000 --> 00:04:34.150
+David: That is complexity.
+
+00:04:34.950 --> 00:04:35.950
+What about diversity?
+
+00:04:37.150 --> 00:04:39.400
+The paper splits it into three parts.
+
+00:04:40.275 --> 00:04:43.025
+Alex: Appendages, stereochemistry, and
+skeletons.
+
+00:04:43.800 --> 00:04:45.850
+Appendage diversity is the simplest.
+
+00:04:46.550 --> 00:04:52.925
+You attach different building blocks to a
+common skeleton, and split-pool synthesis
+makes every combination.
+
+00:04:52.925 --> 00:04:57.025
+This is the one-synthesis one-skeleton
+approach.
+
+00:04:57.900 --> 00:05:01.975
+Scheme two A shows it with a shikimic acid
+derived skeleton.
+
+00:05:02.850 --> 00:05:07.175
+First a Sonogashira coupling adds diverse
+alkyne building blocks.
+
+00:05:07.850 --> 00:05:15.550
+Every product still shares a reactive
+lactone, so the whole collection can go
+through an amine mediated lactone opening.
+
+00:05:16.325 --> 00:05:19.525
+Then a third step couples carboxylic
+acids.
+
+00:05:20.200 --> 00:05:25.225
+Four steps, split-pool, and you get the
+complete matrix of building blocks.
+
+00:05:26.100 --> 00:05:27.450
+David: Stereochemistry is harder.
+
+00:05:27.950 --> 00:05:34.475
+A molecule can have the same skeleton and
+the same appendages, but a different
+three-dimensional shape.
+
+00:05:35.500 --> 00:05:36.250
+Alex: Exactly.
+
+00:05:37.200 --> 00:05:42.925
+And stereochemical diversity needs
+reagents that can override the substrate's
+own bias.
+
+00:05:43.650 --> 00:05:50.075
+A highly selective reaction usually gives
+one stereoisomer, the one the substrate
+prefers.
+
+00:05:51.050 --> 00:05:54.275
+To get the opposite one you need a
+powerful chiral reagent.
+
+00:05:54.950 --> 00:05:57.650
+The example is Jacobsen's chiral catalyst
+twenty-three.
+
+00:05:58.825 --> 00:06:07.875
+It turns a chiral enal into one
+dihydropyran, through an inverse electron
+demand hetero Diels Alder reaction.
+
+00:06:08.825 --> 00:06:14.175
+Use the mirror image of the catalyst, and
+you get the diastereomeric product
+instead.
+
+00:06:14.975 --> 00:06:17.600
+One catalyst, two hands, two shapes.
+
+00:06:20.200 --> 00:06:27.200
+Intramolecular Diels Alder reactions show
+the same idea, and Scheme five builds a
+matrix of four stereoisomers.
+
+00:06:27.550 --> 00:06:30.650
+David: Now the hardest one: skeletal
+diversity.
+
+00:06:31.550 --> 00:06:34.525
+Different skeletons, not just different
+decorations.
+
+00:06:34.525 --> 00:06:36.250
+Alex: Two strategies.
+
+00:06:36.900 --> 00:06:40.350
+The first is reagent-based, called
+differentiating.
+
+00:06:41.050 --> 00:06:50.475
+You take one common substrate that can
+react in many ways, a pluripotent
+substrate, and different reagents push it
+to different skeletons.
+
+00:06:51.400 --> 00:06:53.175
+The analogy is a stem cell.
+
+00:06:53.950 --> 00:06:57.175
+One cell, different signals, different
+cell types.
+
+00:07:01.275 --> 00:07:07.450
+Scheme six: one dialkenylboronic ester,
+treated with hydrogen peroxide and sodium
+hydroxide, gives an enone.
+
+00:07:07.450 --> 00:07:12.350
+The same substrate, treated with trioxane,
+gives an allene.
+
+00:07:17.950 --> 00:07:18.550
+Scheme seven: one triene, four reagents,
+four skeletons.
+
+00:07:19.075 --> 00:07:20.625
+David: And the second strategy?
+
+00:07:21.350 --> 00:07:23.225
+Alex: Substrate-based, called folding.
+
+00:07:23.950 --> 00:07:28.800
+The skeletal information is pre-encoded in
+appendages called sigma elements.
+
+00:07:29.650 --> 00:07:35.950
+The analogy is protein folding: one
+buffer, many sequences, many folded
+shapes.
+
+00:07:35.950 --> 00:07:38.800
+The example is the furan ring.
+
+00:07:39.950 --> 00:07:45.725
+Furan is quiet, but a mild oxidant, N B S,
+turns it into a reactive cis enedione.
+
+00:07:47.375 --> 00:07:58.600
+Three furan substrates, differing only in
+the hydroxy groups on a two-carbon side
+chain, go through the same conditions and
+come out as three different skeletons.
+
+00:07:59.625 --> 00:08:02.375
+Two hydroxy groups give a bicyclic ketal.
+
+00:08:03.575 --> 00:08:04.500
+One gives a pyranone.
+
+00:08:05.900 --> 00:08:07.200
+Zero gives a trans enedione.
+
+00:08:08.100 --> 00:08:20.075
+In Scheme nine, a three by two matrix of
+sigma elements pre-encodes six different
+skeletons, all formed in one pot under
+common conditions.
+
+00:08:20.600 --> 00:08:24.525
+David: Can you get complexity and
+diversity at the same time?
+
+00:08:25.200 --> 00:08:27.150
+That sounds like the real challenge.
+
+00:08:28.125 --> 00:08:38.350
+Alex: That is section five, integrated
+forward-synthetic analysis: fold
+complexity-generating reactions into
+diversity-generating processes.
+
+00:08:40.125 --> 00:08:52.450
+Scheme eleven is the proof: a single
+stereocenter in otherwise similar
+substrates pre-encodes two very different,
+highly complex skeletons, under the same
+conditions.
+
+00:08:53.300 --> 00:08:56.475
+One small change, two complex outcomes.
+
+00:08:58.325 --> 00:09:07.075
+Scheme ten shows a five-step split-pool
+synthesis combining all three kinds of
+diversity at once, in both mirror image
+forms.
+
+00:09:07.450 --> 00:09:10.325
+David: What does the paper ask chemists to
+do next?
+
+00:09:10.325 --> 00:09:11.675
+Alex: Two things.
+
+00:09:12.200 --> 00:09:19.250
+First, keep it short, three to five steps,
+and keep the molecules three-dimensional
+and globular, not flat.
+
+00:09:20.000 --> 00:09:23.675
+Second, leave untapped appending potential
+in the products.
+
+00:09:24.425 --> 00:09:34.150
+Save some reactive sites, so that after a
+screen finds a hit, you can attach new
+groups site-selectively and
+stereoselectively to optimize it.
+
+00:09:34.750 --> 00:09:37.375
+That is the post-screening maturation
+stage.
+
+00:09:38.125 --> 00:09:46.575
+The paper also says to use computation and
+a database called ChemBank to pick subsets
+and filter out poor solubility.
+
+00:09:48.025 --> 00:09:56.325
+Scheme twelve draws the whole pipeline: D
+O S makes the diverse collection,
+screening finds hits, maturation optimizes
+them.
+
+00:09:57.275 --> 00:09:59.000
+David: So where does this leave the
+series?
+
+00:10:01.150 --> 00:10:02.550
+Episode eighteen was the manifesto.
+
+00:10:04.075 --> 00:10:05.150
+Episode twenty was the experiment.
+
+00:10:05.900 --> 00:10:08.075
+Alex: And episode twenty-one is the
+method.
+
+00:10:08.900 --> 00:10:11.175
+Eighteen said what D O S should be.
+
+00:10:11.825 --> 00:10:18.425
+Twenty showed one working example, the
+furan folding chemistry that made more
+than a thousand compounds.
+
+00:10:19.725 --> 00:10:27.850
+Twenty-one turns it into a teachable
+planning strategy, the paper you hand a
+student before they design their own D O S
+pathway.
+
+00:10:28.250 --> 00:10:30.050
+David: And the question from the start?
+
+00:10:30.625 --> 00:10:34.550
+Are the familiar regions of chemistry
+space the most fertile?
+
+00:10:35.275 --> 00:10:38.100
+Alex: The authors end with a bet: probably
+not.
+
+00:10:38.775 --> 00:10:44.200
+The vast unexplored regions likely hold
+molecules with extraordinary properties.
+
+00:10:44.925 --> 00:10:49.550
+But that is only a belief until someone
+makes the molecules and tests them.
+
+00:10:50.325 --> 00:10:52.400
+D O S is the tool to test it.
+
+00:10:52.400 --> 00:11:08.925
+For our series, that bet is the thread to
+the end: the next episodes build on it,
+from the central dogma manifesto to thirty
+years of molecular glues to a DNA-encoded
+library that searches for them at scale.
+
+00:11:10.025 --> 00:11:10.725
+David: Thanks, Alex.
+
+00:11:11.400 --> 00:11:11.700
+That was Episode twenty-one.
+
+00:11:13.675 --> 00:11:16.050
+Planning diversity oriented synthesis.
+
+00:11:17.800 --> 00:11:19.325
+Burke and Schreiber wrote this review.
+
+00:11:19.925 --> 00:11:23.375
+It appeared in Angewandte Chemie
+International Edition in two thousand
+four.
+
+00:11:25.875 --> 00:11:28.500
+It is a review, not a new experiment.
+
+00:11:29.225 --> 00:11:31.325
+It is the method paper of the series.
+
+00:11:32.550 --> 00:11:37.375
+Alex: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+00:11:37.900 --> 00:11:38.775
+See you next time.

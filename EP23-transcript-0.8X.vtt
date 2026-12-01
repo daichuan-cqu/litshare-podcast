@@ -1,0 +1,466 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.650
+David: Welcome to LitShare.
+
+00:00:02.300 --> 00:00:05.050
+This is Protein Degradation English
+Corner.
+
+00:00:05.112 --> 00:00:06.362
+Episode twenty-three.
+
+00:00:07.325 --> 00:00:09.575
+Cell, Stuart L. Schreiber.
+
+00:00:10.500 --> 00:00:12.675
+The Rise of Molecular Glues.
+
+00:00:13.700 --> 00:00:23.350
+Thirty years ago, three natural products
+taught chemists a new trick: they do not
+block a protein, they glue two proteins
+together.
+
+00:00:25.000 --> 00:00:30.800
+How did that discovery grow into the field
+we now call targeted protein degradation?
+
+00:00:30.800 --> 00:00:34.375
+Alex: This episode is different from most
+of ours.
+
+00:00:34.875 --> 00:00:36.375
+It is not one experiment.
+
+00:00:36.875 --> 00:00:38.975
+It is a review, a look back.
+
+00:00:39.750 --> 00:00:45.875
+Schreiber wrote it in twenty twenty-one,
+thirty years after his lab found the first
+molecular glue.
+
+00:00:46.575 --> 00:00:51.725
+He tells the whole arc, from a soil sample
+in Norway to drugs in the clinic today.
+
+00:00:52.925 --> 00:00:54.025
+David: Start at the beginning.
+
+00:00:54.900 --> 00:00:57.125
+Three drugs, three stories.
+
+00:00:58.025 --> 00:00:59.250
+Where did they come from?
+
+00:01:00.325 --> 00:01:01.925
+Alex: Cyclosporin A came first.
+
+00:01:02.475 --> 00:01:08.150
+In nineteen seventy-one, a Sandoz
+biologist picked up a soil sample on
+vacation in Norway.
+
+00:01:08.825 --> 00:01:16.725
+The fungus in it made cyclosporin A. It
+was an antifungal at first, but its real
+value was immunosuppression.
+
+00:01:19.175 --> 00:01:23.625
+By nineteen seventy-nine it was used in
+transplant patients, and the F D A
+approved it in nineteen eighty-three.
+
+00:01:27.300 --> 00:01:30.750
+By twenty eighteen, doctors prescribed it
+over two million times a year.
+
+00:01:31.150 --> 00:01:31.700
+David: And the other two?
+
+00:01:34.600 --> 00:01:37.800
+Alex: F K five zero six came from the
+Japanese company Fujisawa in the nineteen
+eighties.
+
+00:01:39.075 --> 00:01:43.975
+It was a stronger immunosuppressant, a
+twenty-three membered macrolide.
+
+00:01:44.625 --> 00:01:49.650
+Rapamycin came from a soil bacterium on
+Easter Island, first reported in nineteen
+eighty.
+
+00:01:51.950 --> 00:01:57.550
+All three were found by screening nature,
+not by design, and none was discovered by
+Schreiber.
+
+00:01:58.350 --> 00:02:00.325
+His lab discovered how they work.
+
+00:02:00.875 --> 00:02:01.875
+David: Two puzzles, then.
+
+00:02:02.500 --> 00:02:04.425
+Same protein, different effects.
+
+00:02:05.350 --> 00:02:07.500
+Different proteins, same effect.
+
+00:02:09.425 --> 00:02:10.275
+Alex: Exactly.
+
+00:02:10.275 --> 00:02:13.275
+Cyclosporin A binds a small protein called
+cyclophilin.
+
+00:02:16.700 --> 00:02:20.600
+F K five zero six binds a different
+protein, F K B P twelve.
+
+00:02:21.300 --> 00:02:26.900
+Yet both drugs shut down the same immune
+signal, the T cell receptor pathway.
+
+00:02:27.675 --> 00:02:32.700
+How can two drugs, binding two different
+proteins, do the same thing?
+
+00:02:33.350 --> 00:02:36.050
+David: And the third drug made it
+stranger.
+
+00:02:37.288 --> 00:02:37.700
+Alex: Yes.
+
+00:02:38.350 --> 00:02:43.625
+Rapamycin also binds F K B P twelve, the
+same protein as F K five zero six.
+
+00:02:45.900 --> 00:02:53.250
+But it blocks a different pathway, the I L
+two receptor pathway, not the T cell
+receptor pathway.
+
+00:02:54.025 --> 00:02:59.050
+So binding F K B P twelve alone cannot
+explain the result.
+
+00:02:59.725 --> 00:03:01.900
+The drug must be doing something more.
+
+00:03:02.350 --> 00:03:04.050
+David: How did they test that idea?
+
+00:03:04.050 --> 00:03:17.825
+Alex: With a synthetic molecule called
+five zero six B D. It is just the F K B P
+twelve binding part of F K five zero six
+and rapamycin, nothing else.
+
+00:03:18.400 --> 00:03:24.850
+If the drugs work by binding F K B P
+twelve, five zero six B D should block
+them.
+
+00:03:25.225 --> 00:03:25.725
+And it did.
+
+00:03:26.250 --> 00:03:30.675
+It wiped out the effects of F K five zero
+six and rapamycin.
+
+00:03:31.325 --> 00:03:38.425
+But it did nothing to cyclosporin A,
+because cyclosporin A never touches F K B
+P twelve.
+
+00:03:38.950 --> 00:03:40.450
+That was the first proof.
+
+00:03:40.450 --> 00:03:44.550
+These drugs do not work by blocking their
+binding protein.
+
+00:03:45.250 --> 00:03:47.275
+They work by gaining a new function.
+
+00:03:47.850 --> 00:03:49.525
+David: The gain of function idea.
+
+00:03:50.300 --> 00:03:51.650
+So what is the new function?
+
+00:03:52.475 --> 00:03:56.125
+Alex: That came in nineteen ninety-one, in
+the paper we covered in Episode sixteen.
+
+00:03:58.875 --> 00:04:15.750
+Jun Liu, a postdoc in Schreiber's lab,
+used affinity chromatography with three
+baits: cyclophilin with cyclosporin A, F K
+B P twelve with F K five zero six, and F K
+B P twelve with rapamycin.
+
+00:04:16.425 --> 00:04:20.525
+The first two baits both pulled down the
+same protein, the phosphatase calcineurin.
+
+00:04:22.000 --> 00:04:23.350
+The third bait did not.
+
+00:04:23.350 --> 00:04:35.650
+So cyclosporin A and F K five zero six are
+molecular glues: drug plus binding protein
+form a new surface that grabs calcineurin
+and shuts it off.
+
+00:04:36.175 --> 00:04:39.675
+The first molecular glue mechanism ever
+described.
+
+00:04:40.350 --> 00:04:41.175
+David: And rapamycin?
+
+00:04:41.675 --> 00:04:45.175
+Its target stayed a mystery for three more
+years.
+
+00:04:47.775 --> 00:04:58.300
+Alex: Until nineteen ninety-four, when
+David Sabatini, in Sol Snyder's lab, and
+Eric Brown, in Schreiber's lab,
+independently purified the target of the F
+K B P twelve rapamycin complex.
+
+00:04:58.300 --> 00:05:06.425
+It was a previously unknown protein
+kinase, which they called mTOR, the
+mammalian target of rapamycin.
+
+00:05:07.250 --> 00:05:10.400
+Same binding protein, but a completely
+different target.
+
+00:05:11.000 --> 00:05:14.700
+The small molecule decides which third
+protein gets glued.
+
+00:05:15.475 --> 00:05:18.125
+David: So the natural products were the
+proof of concept.
+
+00:05:19.000 --> 00:05:22.500
+Then Schreiber and Crabtree turned the
+idea into a tool.
+
+00:05:23.800 --> 00:05:24.350
+That is F K one zero one two.
+
+00:05:26.725 --> 00:05:27.825
+Alex: Right.
+
+00:05:29.725 --> 00:05:40.050
+In nineteen ninety-three, the Schreiber
+and Crabtree groups made F K one zero one
+two, two F K five zero six molecules
+joined together by olefin metathesis.
+
+00:05:40.725 --> 00:05:44.925
+The product pulls two F K B P twelve
+proteins together.
+
+00:05:45.525 --> 00:05:59.475
+It was the first chemical inducer of
+proximity, a C I P. The lesson was
+general: fuse F K B P twelve to any
+protein, and you can bring any two
+proteins together on command.
+
+00:06:00.400 --> 00:06:02.375
+Proximity itself is enough.
+
+00:06:02.375 --> 00:06:04.475
+David: Did that ever reach patients?
+
+00:06:05.300 --> 00:06:07.600
+Alex: Yes, through a molecule called
+rimiducid.
+
+00:06:09.200 --> 00:06:14.525
+It is a synthetic C I P that dimerizes a
+death receptor fusion protein.
+
+00:06:15.400 --> 00:06:23.850
+In bone marrow transplant patients, it
+eliminated graft versus host disease by
+killing the transplanted T cells on
+demand.
+
+00:06:24.625 --> 00:06:29.750
+It was the first purposefully synthesized
+molecular glue tested in humans.
+
+00:06:29.750 --> 00:06:43.300
+The same idea later gave us the d TAG
+system from Jay Bradner's lab: tag a
+protein with F K B P twelve, add a glue,
+and a native E three ligase destroys it.
+
+00:06:43.700 --> 00:06:47.425
+David: But all of those still used F K B P
+twelve as the anchor.
+
+00:06:48.425 --> 00:06:51.100
+When did the field move beyond natural
+products?
+
+00:06:52.400 --> 00:06:52.700
+Alex: In two steps.
+
+00:06:53.375 --> 00:06:54.400
+First, the clamps.
+
+00:06:57.700 --> 00:07:06.950
+Taxol, discodermolide, and a synthetic
+compound called synstab A, discovered in
+two thousand, all stabilize the
+association of tubulin subunits.
+
+00:07:07.275 --> 00:07:09.600
+They do not create a new association.
+
+00:07:10.175 --> 00:07:12.650
+They stabilize one that already exists.
+
+00:07:13.300 --> 00:07:27.625
+Then, in twenty twenty, a molecule called
+W D B zero zero two showed that F K B P
+twelve can be glued to almost any surface,
+even the featureless coiled coil of the
+centromeric protein C E P two five zero.
+
+00:07:29.600 --> 00:07:34.750
+A related glue, rapadocin, targets the
+adenosine transporter S L C two nine A
+one.
+
+00:07:37.350 --> 00:07:41.225
+David: Then came the modern molecular glue
+drugs, the I M i Ds.
+
+00:07:41.287 --> 00:07:42.537
+Alex: Thalidomide and lenalidomide.
+
+00:07:47.025 --> 00:07:49.625
+For decades nobody knew how they worked.
+
+00:07:50.275 --> 00:08:01.825
+Mechanism studies showed they glue the
+transcription factor Ikaros to the E three
+ligase cereblon, C R B N, so Ikaros gets
+ubiquitinated and destroyed.
+
+00:08:01.825 --> 00:08:12.375
+A related drug, indisulam, glues the
+splicing factor R B M three nine to a
+different E three ligase, D C A F fifteen.
+
+00:08:12.850 --> 00:08:20.675
+Small synthetic molecules, not natural
+products, working on native proteins with
+no genetic engineering.
+
+00:08:27.300 --> 00:08:28.250
+David: And PROTACs?
+
+00:08:33.800 --> 00:08:36.000
+Where do they fit in this story?
+
+00:08:37.725 --> 00:08:42.550
+Alex: PROTACs are bifunctional molecular
+glues with a linker between two binding
+parts.
+
+00:08:43.000 --> 00:08:47.375
+They were invented by Craig Crews, who was
+a postdoc in Schreiber's lab.
+
+00:08:48.100 --> 00:08:53.375
+The idea is the same: bring an E three
+ligase next to a target protein.
+
+00:08:54.075 --> 00:08:59.600
+But a PROTAC carries its own linker, while
+a molecular glue has no linker at all.
+
+00:09:00.225 --> 00:09:10.475
+Both are now in the clinic, and
+publications on molecular glues have
+roughly doubled every year since twenty
+fifteen, when Ray Deshaies said the gold
+rush is on.
+
+00:09:10.475 --> 00:09:14.450
+David: What is the takeaway for someone
+designing drugs today?
+
+00:09:15.725 --> 00:09:21.600
+Alex: Schreiber's own summary is a method:
+discover a binder first, determine the
+consequence later.
+
+00:09:22.425 --> 00:09:30.700
+A small molecule that binds a protein can
+change that protein's surface, and a
+changed surface can gain a new partner.
+
+00:09:31.350 --> 00:09:38.875
+That is why proteins once called
+undruggable, proteins with no binding
+pocket at all, can now be drugged.
+
+00:09:39.350 --> 00:09:40.200
+David: One more thing.
+
+00:09:40.875 --> 00:09:42.725
+This review is the retrospective.
+
+00:09:43.300 --> 00:09:45.025
+The next episode is the future.
+
+00:09:45.025 --> 00:09:46.400
+Alex: Exactly.
+
+00:09:48.450 --> 00:09:59.525
+Episode twenty-four is a twenty twenty-six
+paper from Schreiber's lab: a D N A
+encoded library platform that searches for
+highly cooperative chemical inducers of
+proximity.
+
+00:10:00.225 --> 00:10:05.450
+From finding one molecular glue by
+accident to searching for them
+systematically.
+
+00:10:06.225 --> 00:10:08.225
+That is the arc of the whole series.
+
+00:10:09.100 --> 00:10:09.750
+David: Thanks, Alex.
+
+00:10:10.425 --> 00:10:15.900
+That was Episode twenty-three, The Rise of
+Molecular Glues, Stuart L. Schreiber,
+Cell, twenty twenty-one.
+
+00:10:19.675 --> 00:10:24.875
+Alex: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+00:10:25.375 --> 00:10:26.250
+See you next time.

@@ -1,0 +1,446 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.175
+David: Welcome to LitShare.
+
+00:00:01.700 --> 00:00:04.300
+This is Protein Degradation English
+Corner.
+
+00:00:04.363 --> 00:00:05.613
+Episode eighteen.
+
+00:00:06.475 --> 00:00:08.075
+Science, Stuart L. Schreiber.
+
+00:00:08.600 --> 00:00:13.000
+Target-Oriented versus Diversity-Oriented
+Synthesis.
+
+00:00:13.525 --> 00:00:15.975
+Today we are not looking at one
+experiment.
+
+00:00:16.450 --> 00:00:24.350
+We are looking at a plan, a review from
+the year two thousand, about how chemists
+should make molecules for drug discovery.
+
+00:00:24.825 --> 00:00:26.900
+And the plan splits the field in two.
+
+00:00:29.200 --> 00:00:31.000
+Alex: Two ways to find a drug.
+
+00:00:31.600 --> 00:00:33.900
+That is the whole paper, in one sentence.
+
+00:00:33.900 --> 00:00:36.825
+The first way is the one most people know.
+
+00:00:37.500 --> 00:00:39.325
+You pick a protein target first.
+
+00:00:39.800 --> 00:00:42.575
+Then you design a molecule to bind it.
+
+00:00:43.600 --> 00:00:47.750
+Schreiber calls this target-oriented
+synthesis, T O S.
+
+00:00:48.400 --> 00:00:52.425
+David: And the tool for that first way is
+retrosynthetic analysis.
+
+00:00:53.300 --> 00:01:00.425
+You start from the molecule you want, and
+you work backwards, step by step, to
+simple starting materials.
+
+00:01:01.950 --> 00:01:04.050
+E J Corey made this way of thinking
+famous.
+
+00:01:04.800 --> 00:01:05.650
+It is precise.
+
+00:01:06.300 --> 00:01:07.075
+It is efficient.
+
+00:01:07.600 --> 00:01:11.975
+And it works best when you already know
+exactly what you want to build.
+
+00:01:13.275 --> 00:01:13.525
+Alex: Right.
+
+00:01:13.950 --> 00:01:17.200
+In T O S, you usually make a focused
+library.
+
+00:01:17.700 --> 00:01:22.725
+That means many small variations on one
+scaffold, one core structure.
+
+00:01:23.425 --> 00:01:28.500
+You change one group at a time, and you
+test which version binds your target best.
+
+00:01:29.150 --> 00:01:32.100
+It is like tuning one key to fit one lock.
+
+00:01:32.775 --> 00:01:34.950
+David: The second way turns the order
+around.
+
+00:01:35.675 --> 00:01:37.500
+You do not pick a target first.
+
+00:01:38.325 --> 00:01:47.500
+You screen molecules in cells, or in whole
+organisms, and you look for a change in
+behaviour, a pathway switched on or off.
+
+00:01:48.250 --> 00:01:53.450
+Only after you find a molecule that works
+do you ask which protein it hit.
+
+00:01:55.000 --> 00:01:57.675
+Schreiber calls this the pathway-first
+approach.
+
+00:01:58.200 --> 00:02:02.525
+And the molecules for it come from
+diversity-oriented synthesis, D O S.
+
+00:02:04.775 --> 00:02:08.350
+Alex: A good example is already in the
+review's own references.
+
+00:02:09.025 --> 00:02:09.550
+Monastrol.
+
+00:02:10.350 --> 00:02:15.975
+In nineteen ninety-nine, a team screened
+small molecules for cells that could not
+finish dividing.
+
+00:02:16.550 --> 00:02:18.225
+They found monastrol.
+
+00:02:18.825 --> 00:02:25.850
+Only later did they show it blocks E G
+five, a motor protein that builds the
+mitotic spindle.
+
+00:02:26.475 --> 00:02:27.900
+The target came second.
+
+00:02:28.425 --> 00:02:29.875
+The effect came first.
+
+00:02:30.875 --> 00:02:32.775
+David: So why do we need a second way at
+all?
+
+00:02:33.875 --> 00:02:35.950
+Because the first way has a blind spot.
+
+00:02:36.650 --> 00:02:38.150
+It needs a known target.
+
+00:02:38.850 --> 00:02:48.225
+And in the year two thousand, biology was
+producing new genes and new pathways
+faster than chemistry could supply tools
+for them.
+
+00:02:49.225 --> 00:02:53.725
+Many proteins had no known small-molecule
+binder at all.
+
+00:02:54.525 --> 00:03:01.525
+If you only build keys for locks you
+already know, you never find the locks you
+do not know yet.
+
+00:03:02.400 --> 00:03:05.000
+Alex: That is the gap D O S is meant to
+fill.
+
+00:03:05.625 --> 00:03:15.175
+The goal, in Schreiber's own words from
+the abstract, is a collection of small
+molecules able to perturb any disease-
+related biological pathway.
+
+00:03:15.800 --> 00:03:23.850
+And that collection should eventually
+reveal new therapeutic protein targets,
+proteins that small molecules can
+modulate.
+
+00:03:24.525 --> 00:03:26.750
+So the screen does two jobs at once.
+
+00:03:27.300 --> 00:03:30.300
+It finds the molecule, and it finds the
+target.
+
+00:03:31.125 --> 00:03:32.650
+David: How do you plan such a collection?
+
+00:03:33.775 --> 00:03:35.225
+That is the heart of the review.
+
+00:03:37.025 --> 00:03:42.250
+Retrosynthesis cannot help you here,
+because there is no single target molecule
+to work backwards from.
+
+00:03:43.200 --> 00:03:46.125
+So Schreiber proposes the opposite
+direction.
+
+00:03:47.125 --> 00:03:48.975
+Forward synthetic analysis.
+
+00:03:49.850 --> 00:03:53.625
+You start from simple building blocks, and
+you plan forward.
+
+00:03:54.275 --> 00:04:00.525
+At each step, the route branches, so one
+starting point leads to many different
+products.
+
+00:04:01.550 --> 00:04:02.975
+Alex: Think of it this way.
+
+00:04:04.200 --> 00:04:06.400
+Retrosynthesis is a road map to one
+address.
+
+00:04:07.050 --> 00:04:08.725
+Forward analysis is a tree.
+
+00:04:09.575 --> 00:04:12.625
+You start at the trunk, and every reaction
+is a fork.
+
+00:04:13.450 --> 00:04:17.800
+By the end, you have many branches, and
+each branch is a different molecule.
+
+00:04:18.475 --> 00:04:25.250
+David: And the engine of that tree is what
+Schreiber calls complexity-generating
+reactions, used in pairs.
+
+00:04:26.400 --> 00:04:36.800
+A complexity-generating reaction builds a
+lot of structure in one step, a new ring,
+a new stereocenter, a new network of
+bonds.
+
+00:04:38.325 --> 00:04:42.675
+Use two of them in a row, and the number
+of shapes you can reach multiplies.
+
+00:04:43.600 --> 00:04:52.025
+A companion paper from the same year, by
+Lee, Sello and Schreiber, is entirely
+about this pairwise use.
+
+00:04:53.100 --> 00:04:56.725
+Alex: Then comes the question of what
+diverse actually means.
+
+00:04:57.425 --> 00:05:00.050
+In this programme, diversity has three
+dimensions.
+
+00:05:00.825 --> 00:05:04.275
+First, the skeleton, the core framework of
+the molecule.
+
+00:05:04.950 --> 00:05:12.350
+Second, the stereochemistry, the three-
+dimensional arrangement, the same atoms
+placed differently in space.
+
+00:05:13.200 --> 00:05:20.400
+Third, the appendages, the groups attached
+around the outside, which can be added
+later, once a hit is found.
+
+00:05:21.200 --> 00:05:25.800
+A good D O S route varies all three, in a
+few efficient steps.
+
+00:05:26.650 --> 00:05:31.375
+David: So a D O S library is not a bigger
+version of a focused library.
+
+00:05:31.875 --> 00:05:33.775
+It is a different kind of collection.
+
+00:05:34.900 --> 00:05:37.725
+A focused library is dense and narrow.
+
+00:05:38.575 --> 00:05:40.825
+Many close cousins of one structure.
+
+00:05:42.475 --> 00:05:44.975
+A D O S library is broad and sparse.
+
+00:05:45.625 --> 00:05:55.250
+Fewer cousins, more strangers, spread
+across chemical space, so that a screen of
+it can reach pathways nobody has a drug
+for yet.
+
+00:05:56.300 --> 00:05:58.875
+Alex: And there is a personal thread here
+too.
+
+00:05:59.850 --> 00:06:08.375
+Schreiber trained in total synthesis,
+first with Woodward, then with Kishi,
+building single complex molecules, one at
+a time.
+
+00:06:08.375 --> 00:06:12.475
+This review is the moment he turns that
+training around.
+
+00:06:13.000 --> 00:06:18.550
+The same skill, synthesis, is now aimed at
+building many molecules at once, not one.
+
+00:06:20.100 --> 00:06:24.025
+David: He had already shown that small
+molecules can do more than block a
+protein.
+
+00:06:25.100 --> 00:06:35.125
+Back in nineteen ninety-three, with Gerald
+Crabtree, he showed that a small molecule
+can force two proteins together, chemical-
+induced proximity.
+
+00:06:35.600 --> 00:06:44.075
+And one of his postdocs, Craig Crews,
+would go on to invent PROTACs, molecules
+that force a protein to be destroyed.
+
+00:06:44.600 --> 00:06:47.700
+So this review sits in the middle of that
+story.
+
+00:06:48.475 --> 00:06:49.450
+The tools change.
+
+00:06:50.125 --> 00:06:51.825
+The idea stays the same.
+
+00:06:52.850 --> 00:06:56.900
+A small molecule can rewire what proteins
+do.
+
+00:06:57.900 --> 00:07:00.375
+Alex: But let us be honest about the
+limits.
+
+00:07:01.150 --> 00:07:03.700
+This is a review, not a research paper.
+
+00:07:04.425 --> 00:07:08.825
+There is no new experiment here, no new
+molecule, no new data.
+
+00:07:09.575 --> 00:07:13.225
+In the year two thousand, D O S was mostly
+a proposal.
+
+00:07:13.875 --> 00:07:28.600
+The proof came later, in two thousand and
+three, when Martin Burke and Schreiber
+made more than a thousand diverse
+skeletons in one campaign, and in two
+thousand and four, when they turned the
+idea into a planning method.
+
+00:07:29.275 --> 00:07:31.900
+Those are the next episodes in this
+series.
+
+00:07:32.550 --> 00:07:33.975
+David: And there is a second limit.
+
+00:07:34.700 --> 00:07:40.475
+A screen without a target gives you a
+molecule, but then you still have to find
+the protein it hits.
+
+00:07:41.350 --> 00:07:43.700
+Target identification can take years.
+
+00:07:45.375 --> 00:07:46.975
+And a screening hit is not a drug.
+
+00:07:47.525 --> 00:07:52.475
+It still needs to be optimised, for
+potency, for selectivity, for safety.
+
+00:07:54.025 --> 00:07:55.675
+D O S finds starting points.
+
+00:07:56.175 --> 00:07:57.775
+It does not finish the job.
+
+00:07:59.150 --> 00:08:00.575
+Alex: So where does this leave us?
+
+00:08:01.050 --> 00:08:04.950
+Two ways to find drugs, and modern drug
+discovery uses both.
+
+00:08:05.725 --> 00:08:10.200
+Target-oriented synthesis is precise, and
+it works when the target is known.
+
+00:08:10.975 --> 00:08:16.000
+Diversity-oriented synthesis is broad, and
+it works when the target is not known yet.
+
+00:08:16.625 --> 00:08:26.650
+The review's argument is that chemistry
+should serve both, and that planning a
+synthesis forward, not just backwards, is
+what makes the second way possible.
+
+00:08:27.825 --> 00:08:28.100
+David: That is Episode eighteen.
+
+00:08:29.875 --> 00:08:34.000
+Target-Oriented versus Diversity-Oriented
+Synthesis.
+
+00:08:34.475 --> 00:08:37.700
+From Stuart L. Schreiber, published in
+Science in the year two thousand.
+
+00:08:39.075 --> 00:08:41.450
+Next time, the idea meets a national plan.
+
+00:08:41.950 --> 00:08:44.525
+How do you turn chemical genetics into a
+programme?
+
+00:08:46.550 --> 00:08:51.412
+Alex: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+00:08:51.788 --> 00:08:52.788
+See you next time.

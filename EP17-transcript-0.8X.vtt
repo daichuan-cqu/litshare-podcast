@@ -1,0 +1,517 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.050
+David: Welcome to LitShare.
+
+00:00:02.700 --> 00:00:05.375
+This is Protein Degradation English
+Corner.
+
+00:00:05.438 --> 00:00:06.688
+Episode seventeen.
+
+00:00:07.975 --> 00:00:10.925
+Bioorg Med Chem, Stuart L. Schreiber.
+
+00:00:11.375 --> 00:00:13.775
+Chemical Genetics, Born from Synthesis.
+
+00:00:14.675 --> 00:00:16.600
+This episode is different.
+
+00:00:17.200 --> 00:00:19.200
+It is not a report of one experiment.
+
+00:00:19.650 --> 00:00:26.900
+It is a personal story, the essay that
+came with the Tetrahedron Prize for
+Creativity in Organic Chemistry.
+
+00:00:27.675 --> 00:00:35.725
+A synthetic chemist tells how he ended up
+doing biology and gave a name to a whole
+field: chemical genetics.
+
+00:00:36.525 --> 00:00:39.625
+Alex: The author is Stuart Schreiber, at
+Harvard.
+
+00:00:40.225 --> 00:00:42.125
+He trained as an organic chemist.
+
+00:00:42.650 --> 00:00:44.975
+His Ph D adviser was Robert Woodward.
+
+00:00:45.475 --> 00:00:51.800
+Woodward died in nineteen seventy-nine,
+and Schreiber finished his Ph D with
+Yoshito Kishi.
+
+00:00:54.050 --> 00:00:55.775
+In nineteen eighty-one, he started his own
+lab at Yale.
+
+00:00:56.475 --> 00:00:58.075
+He knew nothing about biology.
+
+00:00:58.700 --> 00:01:01.325
+He had never taken a modern biology
+course.
+
+00:01:01.975 --> 00:01:06.050
+His passion was building complex
+molecules, atom by atom.
+
+00:01:06.650 --> 00:01:09.075
+David: So what pulled him out of pure
+synthesis?
+
+00:01:10.038 --> 00:01:11.925
+Alex: A cockroach pheromone.
+
+00:01:12.375 --> 00:01:22.725
+His first student, Conrad Santini,
+finished the total synthesis of
+periplanone-B, the sex pheromone of the
+American cockroach, on Christmas Eve,
+nineteen eighty-two.
+
+00:01:25.225 --> 00:01:31.850
+When they puffed it onto a dissected
+cockroach antenna, an oscilloscope showed
+an electrical signal.
+
+00:01:32.575 --> 00:01:38.075
+A molecule from a flask could talk to a
+living receptor, and that was the seed.
+
+00:01:38.825 --> 00:01:43.375
+Schreiber started to wonder about the
+proteins that small molecules bind.
+
+00:01:43.375 --> 00:01:48.225
+David: And the natural products that
+became drugs gave him the next push.
+
+00:01:48.975 --> 00:01:49.200
+Alex: Yes.
+
+00:01:49.600 --> 00:01:50.350
+Three of them.
+
+00:01:51.050 --> 00:01:58.100
+First, cyclosporin A, called C S A. It
+binds a protein called cyclophilin.
+
+00:01:58.900 --> 00:01:59.200
+Second, F K five zero six.
+
+00:02:02.425 --> 00:02:06.000
+It binds a protein called F K B P twelve.
+
+00:02:06.750 --> 00:02:09.650
+Both complexes block the same enzyme,
+calcineurin.
+
+00:02:12.125 --> 00:02:13.775
+Third, rapamycin.
+
+00:02:16.850 --> 00:02:20.150
+It also binds F K B P twelve.
+
+00:02:20.800 --> 00:02:23.325
+But its complex does not touch
+calcineurin.
+
+00:02:24.900 --> 00:02:30.975
+It blocks a different protein, called
+FRAP, now known as em TOR.
+
+00:02:31.650 --> 00:02:42.175
+Again: C S A binds cyclophilin, F K five
+zero six binds F K B P twelve, and both
+shut down calcineurin.
+
+00:02:44.000 --> 00:02:50.500
+Rapamycin binds F K B P twelve too, but it
+shuts down em TOR.
+
+00:02:50.500 --> 00:02:55.175
+David: And Schreiber did not discover any
+of these three drugs, right?
+
+00:02:56.475 --> 00:02:56.750
+Alex: Right.
+
+00:02:57.150 --> 00:02:59.250
+C S A was found by Sandoz in nineteen
+seventy-one.
+
+00:03:03.025 --> 00:03:04.825
+F K five zero six was found by Fujisawa in
+nineteen eighty-four.
+
+00:03:07.325 --> 00:03:11.150
+Rapamycin came from a soil bacterium on
+Easter Island in nineteen seventy-five.
+
+00:03:13.450 --> 00:03:17.450
+He built them, made probe versions, and
+worked out how they work.
+
+00:03:18.050 --> 00:03:24.200
+His lab co-discovered the F K B P twelve
+receptor, with scientists at Merck.
+
+00:03:24.200 --> 00:03:38.075
+With a designed molecule called five zero
+six B D, they showed that binding gives F
+K B P twelve a new job: it gains the
+ability to grab calcineurin, or FRAP.
+
+00:03:38.550 --> 00:03:41.700
+The small molecule does not just block a
+protein.
+
+00:03:42.225 --> 00:03:43.825
+It gives it a new function.
+
+00:03:44.400 --> 00:03:46.525
+David: The second big story in the paper
+is trapoxin.
+
+00:03:47.800 --> 00:03:48.525
+What is that?
+
+00:03:50.475 --> 00:03:54.400
+Alex: Trapoxin is a natural product that
+changes the shape of mammalian cells.
+
+00:03:54.400 --> 00:03:56.475
+Nobody knew its target.
+
+00:03:57.150 --> 00:04:04.675
+A student in the lab, Jack Taunton, chose
+to make it instead of finishing a race to
+synthesize a different molecule,
+dynemicin.
+
+00:04:06.650 --> 00:04:10.325
+He built trapoxin and a probe version
+called K trap.
+
+00:04:10.950 --> 00:04:13.400
+The probe fished out the target protein.
+
+00:04:14.150 --> 00:04:16.575
+It was a new enzyme, histone deacetylase
+one, H D A C one.
+
+00:04:20.900 --> 00:04:26.375
+That opened a whole family of enzymes, and
+a new way to think about gene regulation.
+
+00:04:26.950 --> 00:04:30.375
+David: So what is chemical genetics,
+exactly?
+
+00:04:30.375 --> 00:04:35.775
+Alex: It is the idea of using small
+molecules the way geneticists use
+mutations.
+
+00:04:36.625 --> 00:04:41.125
+In classical genetics, you delete or
+mutate a gene, and watch what breaks.
+
+00:04:41.875 --> 00:04:47.775
+In chemical genetics, you add a small
+molecule that turns a protein off or on.
+
+00:04:49.350 --> 00:04:50.625
+Colchicine turns off tubulin.
+
+00:04:51.750 --> 00:04:54.175
+Steroid hormones turn on nuclear
+receptors.
+
+00:04:55.000 --> 00:04:58.375
+Same logic, but with a chemical instead of
+a mutation.
+
+00:04:59.125 --> 00:05:00.425
+David: Why give it a new name?
+
+00:05:01.100 --> 00:05:03.300
+Why not just call it pharmacology?
+
+00:05:05.175 --> 00:05:05.625
+Alex: Schreiber gives three reasons.
+
+00:05:06.225 --> 00:05:07.850
+First, specificity.
+
+00:05:08.425 --> 00:05:11.725
+Biologists often say small molecules are
+sloppy.
+
+00:05:12.925 --> 00:05:22.075
+Schreiber answers with data from DNA
+chips: for some natural products, the
+small molecule was nearly as specific as
+deleting the gene.
+
+00:05:23.250 --> 00:05:24.900
+Second, generality.
+
+00:05:25.750 --> 00:05:28.825
+Genetics works on any gene, but it is
+slow.
+
+00:05:29.625 --> 00:05:39.325
+Chemistry is fast, but it needs a ligand
+for each protein, and in nineteen ninety-
+eight, good ligands existed for only a few
+proteins.
+
+00:05:39.325 --> 00:05:51.625
+Third, the name points to a goal: get both
+specificity and generality by building
+libraries of natural product-like
+molecules and screening them.
+
+00:05:52.075 --> 00:05:55.225
+David: The dimerizers are the most
+striking tool in the paper.
+
+00:05:56.050 --> 00:05:56.525
+What are they?
+
+00:05:57.275 --> 00:06:01.975
+Alex: A dimerizer is a small molecule that
+pulls two proteins together.
+
+00:06:03.050 --> 00:06:05.700
+Schreiber built them with Gerald Crabtree
+at Stanford.
+
+00:06:05.700 --> 00:06:13.900
+The first one was F K ten twelve, two F K
+five zero six molecules joined together.
+
+00:06:14.650 --> 00:06:16.200
+It was published in Science in nineteen
+ninety-three.
+
+00:06:18.750 --> 00:06:28.925
+You fuse your protein of interest to a
+dimerization domain, add the dimerizer,
+and the two copies come together,
+switching the protein on.
+
+00:06:29.825 --> 00:06:34.425
+It can switch on the Fas receptor, which
+tells a cell to kill itself.
+
+00:06:34.425 --> 00:06:48.650
+It can dimerize insulin, erythropoietin,
+and T cell receptors, drag a signaling
+protein to the membrane, turn on a gene,
+or move a protein into or out of the
+nucleus.
+
+00:06:51.525 --> 00:06:56.450
+By nineteen ninety-eight, these reagents
+had gone out to more than one hundred and
+twenty-five laboratories.
+
+00:06:57.025 --> 00:07:01.075
+David: Why does bringing two proteins
+together do anything at all?
+
+00:07:01.775 --> 00:07:03.450
+Alex: Because of effective molarity.
+
+00:07:11.950 --> 00:08:46.200
+Held close, the reaction between two
+partners becomes almost intramolecular, so
+it runs much faster.
+
+00:08:47.000 --> 00:08:48.900
+But proximity is not enough.
+
+00:08:49.650 --> 00:08:51.350
+Orientation matters too.
+
+00:08:52.100 --> 00:09:01.325
+The insulin receptor is already a dimer
+without insulin, but it does not fire,
+because the kinase domains point the wrong
+way.
+
+00:09:02.050 --> 00:09:05.525
+Insulin reorients them, and then they
+fire.
+
+00:09:06.175 --> 00:09:12.975
+So a dimerizer has to bring partners
+together in the right geometry, not just
+close together.
+
+00:09:13.975 --> 00:09:15.700
+David: There is also a trick called bump-
+hole.
+
+00:09:16.275 --> 00:09:17.925
+What problem does it solve?
+
+00:09:19.825 --> 00:09:20.950
+Alex: Toxicity and specificity.
+
+00:09:21.550 --> 00:09:25.775
+Rapamycin itself is a drug, so you cannot
+use it as a clean switch.
+
+00:09:26.550 --> 00:09:30.075
+It would hit every F K B P twelve in the
+body.
+
+00:09:30.075 --> 00:09:32.700
+The bump-hole fix is elegant.
+
+00:09:33.300 --> 00:09:36.600
+Put a bump on rapamycin, a bigger group at
+carbon sixteen.
+
+00:09:38.500 --> 00:09:42.150
+The bumped rapamycin no longer fits the
+natural protein.
+
+00:09:42.975 --> 00:09:47.900
+Then mutate the protein, F R B, to carve a
+hole that fits the bump.
+
+00:09:48.700 --> 00:09:54.175
+Now the bumped rapamycin only works on the
+engineered protein, and nothing else.
+
+00:09:55.525 --> 00:10:02.675
+Belshaw used the same idea for cell-
+specific phosphatase inhibitors, and
+Shokat later used it for kinases.
+
+00:10:02.675 --> 00:10:05.925
+David: Then the paper moves to the third
+phase.
+
+00:10:06.650 --> 00:10:09.700
+Synthesis as an engine for making ligands.
+
+00:10:10.600 --> 00:10:11.250
+Alex: Yes.
+
+00:10:11.750 --> 00:10:13.625
+This is the future-looking part.
+
+00:10:14.325 --> 00:10:19.925
+If chemical genetics needs a ligand for
+every protein, then chemists have to make
+them.
+
+00:10:20.725 --> 00:10:24.850
+Nature makes ligands by shuffling
+polyketide synthase modules.
+
+00:10:26.225 --> 00:10:35.725
+Schreiber wants to copy that logic with
+split-and-pool synthesis, making large
+libraries of natural product-like
+molecules and screening them in cells.
+
+00:10:35.725 --> 00:10:39.925
+His group had already made over two
+million compounds.
+
+00:10:40.525 --> 00:10:53.950
+The bottleneck was the screen, so they
+built miniaturized assays: tiny droplets
+of fifty to two hundred nanoliters that
+report whether a molecule binds a protein
+in a living cell.
+
+00:10:54.725 --> 00:11:00.725
+He also founded the Harvard Institute of
+Chemistry and Cell Biology, the I C C B.
+
+00:11:01.600 --> 00:11:02.875
+David: What is the closing line?
+
+00:11:03.575 --> 00:11:05.325
+It sounds like a manifesto.
+
+00:11:05.325 --> 00:11:06.325
+Alex: It is.
+
+00:11:07.075 --> 00:11:10.850
+The Human Genome Project aimed to sequence
+every gene.
+
+00:11:11.875 --> 00:11:20.925
+Schreiber proposes a new goal for it, one
+only chemistry can deliver: to identify a
+small molecule partner for every gene
+product.
+
+00:11:21.575 --> 00:11:23.925
+That is the promise of chemical genetics.
+
+00:11:24.725 --> 00:11:29.350
+Fast, reversible, and specific, like
+genetics, but with chemistry.
+
+00:11:30.250 --> 00:11:32.850
+David: Let me put this episode in the
+series.
+
+00:11:35.050 --> 00:11:40.350
+Episode sixteen gave us the discovery, two
+molecular glues blocking one enzyme.
+
+00:11:42.675 --> 00:11:47.700
+Episode seventeen turns that discovery
+into a method, and sets up the next
+episode.
+
+00:11:48.475 --> 00:11:48.900
+Alex: Exactly.
+
+00:11:49.900 --> 00:11:50.700
+And one caution.
+
+00:11:51.450 --> 00:11:56.350
+This paper is a review and a personal
+essay, not a single experiment.
+
+00:11:57.075 --> 00:12:04.175
+The specificity claims rest on early chip
+experiments, and the compound library was
+still a work in progress.
+
+00:12:04.175 --> 00:12:08.900
+The vision was bigger than the data, but
+the vision is what mattered.
+
+00:12:09.600 --> 00:12:15.200
+And the molecular glue story that started
+in nineteen ninety-one is still running
+today.
+
+00:12:15.200 --> 00:12:16.250
+David: That is Episode seventeen.
+
+00:12:18.400 --> 00:12:21.100
+Chemical genetics, born from synthesis.
+
+00:12:22.050 --> 00:12:27.150
+You have been listening to Protein
+Degradation English Corner, from Litshare.

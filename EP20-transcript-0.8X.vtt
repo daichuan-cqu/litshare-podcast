@@ -1,0 +1,495 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.125
+David: Welcome to LitShare.
+
+00:00:02.575 --> 00:00:05.325
+This is Protein Degradation English
+Corner.
+
+00:00:05.387 --> 00:00:06.637
+Episode twenty.
+
+00:00:07.275 --> 00:00:09.950
+Science, Stuart L. Schreiber.
+
+00:00:18.225 --> 00:00:20.175
+Generating Diverse Skeletons,
+Combinatorially.
+
+00:01:46.925 --> 00:01:52.250
+The first author is Martin Burke, a
+graduate student in Schreiber's lab at
+Harvard.
+
+00:01:53.200 --> 00:01:54.325
+Here is the problem.
+
+00:01:55.325 --> 00:01:58.825
+Chemists can already make thousands of
+molecules at once.
+
+00:01:59.675 --> 00:02:02.425
+But almost all of them share the same
+skeleton.
+
+00:02:03.375 --> 00:02:04.725
+Why is that a problem?
+
+00:02:05.425 --> 00:02:08.175
+Alex: Because a skeleton is the shape of
+the molecule.
+
+00:02:08.875 --> 00:02:13.375
+A protein recognises a small molecule by
+its three dimensional shape.
+
+00:02:14.050 --> 00:02:21.375
+If every molecule in your collection has
+the same skeleton, they can only fit
+proteins that match that one shape.
+
+00:02:22.125 --> 00:02:25.400
+You need many skeletons, not just many
+decorations on one.
+
+00:02:26.850 --> 00:02:37.125
+David: That was the idea of diversity
+oriented synthesis, D O S. Schreiber
+proposed it in Science in two thousand,
+the paper we covered in Episode eighteen.
+
+00:02:38.850 --> 00:02:42.275
+But there was a gap between the idea and
+the practice.
+
+00:02:42.850 --> 00:02:43.875
+What was missing?
+
+00:02:44.625 --> 00:02:46.650
+Alex: A way to make skeletal diversity
+combinatorially.
+
+00:02:48.400 --> 00:02:51.550
+The standard method is one synthesis, one
+skeleton.
+
+00:02:52.225 --> 00:02:59.050
+You take one skeleton, attach different
+building blocks, and split pool synthesis
+multiplies the combinations.
+
+00:03:00.125 --> 00:03:02.850
+Thousands of compounds in three to five
+steps.
+
+00:03:03.475 --> 00:03:05.225
+But the skeleton never changes.
+
+00:03:05.225 --> 00:03:09.525
+Making different skeletons was slow, one
+at a time.
+
+00:03:10.150 --> 00:03:11.925
+This paper closes that gap.
+
+00:03:12.375 --> 00:03:13.625
+David: So what is the new trick?
+
+00:03:14.200 --> 00:03:16.375
+Alex: The authors call it a sigma element.
+
+00:03:17.100 --> 00:03:21.925
+A sigma element is a small appendage that
+pre encodes skeletal information.
+
+00:03:22.725 --> 00:03:29.025
+You build several starting molecules that
+share one common core but carry different
+sigma elements.
+
+00:03:29.800 --> 00:03:33.750
+Then you treat them all with the same
+reagents, under the same conditions.
+
+00:03:34.650 --> 00:03:38.350
+Each sigma element steers the reaction
+down a different path.
+
+00:03:39.000 --> 00:03:42.425
+Same conditions in, different skeletons
+out.
+
+00:03:42.800 --> 00:03:44.500
+David: Give me the concrete example.
+
+00:03:45.350 --> 00:03:46.100
+What is the core?
+
+00:03:46.925 --> 00:03:50.225
+Alex: The core is furan, a simple aromatic
+ring.
+
+00:03:51.000 --> 00:03:56.050
+Under mild oxidation with N B S, it opens
+into a reactive cis ene-dione.
+
+00:03:57.975 --> 00:04:00.250
+That intermediate is the fork in the road.
+
+00:04:00.925 --> 00:04:04.575
+What happens next depends on the sigma
+element next to it.
+
+00:04:05.175 --> 00:04:09.200
+David: And the first sigma element is a
+side chain with hydroxyl groups.
+
+00:04:10.250 --> 00:04:11.000
+How many versions?
+
+00:04:12.150 --> 00:04:13.050
+Alex: Three.
+
+00:04:14.125 --> 00:04:19.200
+A two carbon side chain carrying two, one,
+or zero hydroxyl groups.
+
+00:04:20.725 --> 00:04:31.925
+All three were built from the same furan
+aldehyde, then exposed to the same two
+reagents: N B S for oxidation, and P P T
+S, an acid catalyst.
+
+00:04:32.975 --> 00:04:36.475
+Three starting molecules, three different
+skeletons.
+
+00:04:37.400 --> 00:04:43.675
+The diol closed into a bridged bicycle,
+compound eight, thirty-three percent
+yield.
+
+00:04:44.288 --> 00:04:53.250
+The aldol adduct became a pyranone ring,
+compound nine, thirty-five percent, as a
+single geometric isomer.
+
+00:04:54.125 --> 00:04:57.075
+The acetylated version opened into a trans
+ene-dione, compound ten, eighty-one
+percent.
+
+00:05:01.550 --> 00:05:03.875
+David: Same reagents, three skeletons.
+
+00:05:04.550 --> 00:05:06.775
+But that is only one sigma element.
+
+00:05:07.500 --> 00:05:08.675
+How do you multiply it?
+
+00:05:09.250 --> 00:05:12.300
+Alex: With a second sigma element, at a
+different position.
+
+00:05:13.050 --> 00:05:20.750
+The team varied the substituent at the
+four position of the furan ring: hydrogen,
+bromine, or an aryl group.
+
+00:05:21.388 --> 00:05:32.650
+The bromo hydroxy version gave a cyclic
+hemiketal, compound seventeen, in eighty-
+two percent yield, as a greater than nine
+to one mixture of epimers.
+
+00:05:33.500 --> 00:05:38.125
+The aryl hydroxy version rearranged to an
+alpha keto furan, compound eighteen.
+
+00:05:40.200 --> 00:05:43.625
+And the aryl acetoxy version gave a cis
+ene-dione, compound nineteen.
+
+00:05:46.675 --> 00:05:49.050
+David: Was every combination well behaved?
+
+00:05:49.050 --> 00:05:50.525
+Or did some fail?
+
+00:05:51.100 --> 00:05:54.025
+Alex: One failed, and the failure is
+informative.
+
+00:05:54.850 --> 00:06:01.250
+The bromo acetoxy furan, compound
+fourteen, was completely resistant to
+oxidation.
+
+00:06:01.900 --> 00:06:02.825
+It just sat there.
+
+00:06:03.675 --> 00:06:07.150
+Two electron withdrawing groups shut the
+reaction down.
+
+00:06:07.825 --> 00:06:11.150
+So the method has rules, and the paper
+maps them.
+
+00:06:11.775 --> 00:06:12.925
+David: Now the key test.
+
+00:06:13.525 --> 00:06:17.375
+Can the two sigma elements work together,
+in one flask?
+
+00:06:19.450 --> 00:06:21.025
+Alex: Yes, and that is the heart of the
+paper.
+
+00:06:21.025 --> 00:06:32.700
+Six substrates, covering the full three by
+two matrix of sigma elements, one
+substrate per macrobead, all six beads in
+the same reaction vessel.
+
+00:06:33.625 --> 00:06:36.625
+Same N B S and P P T S conditions.
+
+00:06:37.400 --> 00:06:39.400
+Out came six different skeletons:
+compounds nine, ten, fourteen prime,
+seventeen, eighteen, and nineteen.
+
+00:06:46.850 --> 00:06:51.450
+A complete combinatorial matrix of
+skeletons, made in one pot.
+
+00:06:52.425 --> 00:06:57.650
+David: Are those six skeletons really
+different in shape, or just different on
+paper?
+
+00:06:58.550 --> 00:06:59.325
+Alex: They measured it.
+
+00:07:00.000 --> 00:07:03.925
+The six products share seven carbons, C
+one to C seven.
+
+00:07:04.650 --> 00:07:08.500
+From those atoms the team computed
+distance, angle, and twist.
+
+00:07:09.825 --> 00:07:12.625
+The six starting molecules form one tight
+cluster.
+
+00:07:13.875 --> 00:07:15.325
+The six products spread out widely.
+
+00:07:16.175 --> 00:07:18.475
+Same atoms, very different shapes.
+
+00:07:19.100 --> 00:07:21.250
+David: Skeletons are one kind of
+diversity.
+
+00:07:21.850 --> 00:07:23.025
+What about the building blocks?
+
+00:07:23.950 --> 00:07:24.450
+Alex: They stack.
+
+00:07:24.450 --> 00:07:32.300
+Two sets of building blocks went on top of
+the sigma elements: seven alcohols and
+fifteen acyl partners.
+
+00:07:33.050 --> 00:07:35.000
+Thirty-six compounds in total.
+
+00:07:36.475 --> 00:07:45.700
+All thirty-six predicted structures were
+confirmed by N M R and high resolution
+mass spectrometry, and thirty-five were at
+least seventy percent pure.
+
+00:07:46.725 --> 00:07:54.900
+After the same oxidation, all thirty-six
+gave the predicted skeleton, and twenty-
+six were at least seventy percent pure.
+
+00:07:54.900 --> 00:07:58.250
+David: So the method survives real
+building blocks.
+
+00:07:59.000 --> 00:08:02.775
+Then the finale: the big split pool run.
+
+00:08:03.275 --> 00:08:04.750
+How big, and did it work?
+
+00:08:07.975 --> 00:08:08.575
+Alex: About one thousand two hundred and
+sixty compounds.
+
+00:08:09.025 --> 00:08:10.650
+Four split pool steps.
+
+00:08:11.300 --> 00:08:18.000
+Six skeletons, times a hundred and five
+building block combinations, times two
+mirror image forms.
+
+00:08:18.700 --> 00:08:26.475
+Each macrobead carries one compound, plus
+a chemical tag, a barcode recording what
+was built on that bead.
+
+00:08:26.475 --> 00:08:29.475
+The team decoded sixty beads first.
+
+00:08:30.225 --> 00:08:36.850
+Sixty out of sixty matched their tags, and
+fifty-five of sixty were at least seventy
+percent pure.
+
+00:08:37.600 --> 00:08:46.900
+Then they pooled about four thousand four
+hundred and ten beads into a single flask
+and ran the same oxidation on all of them
+at once.
+
+00:08:47.575 --> 00:08:53.225
+As a final check, they cleaved compounds
+off a hundred and twenty beads at random.
+
+00:08:53.800 --> 00:08:59.375
+A hundred and twenty out of a hundred and
+twenty matched the skeleton encoded by
+their tag.
+
+00:08:59.700 --> 00:09:04.625
+Eighty-four of a hundred and twenty were
+at least seventy percent pure.
+
+00:09:05.300 --> 00:09:08.650
+The whole matrix works in one pot, at
+scale.
+
+00:09:09.200 --> 00:09:13.050
+David: Why does it matter that the
+skeleton forms late in the synthesis?
+
+00:09:14.350 --> 00:09:15.125
+Alex: Two reasons.
+
+00:09:15.775 --> 00:09:29.625
+First, it builds skeletons that are hard
+to reach any other way — compound
+seventeen, for example, joins building
+blocks at a quaternary stereocentre, a
+crowded carbon with four carbons attached.
+
+00:09:30.375 --> 00:09:40.325
+Second, unstable pieces like the ene-
+diones in compounds ten and nineteen only
+appear at the last step, so they never
+fall apart.
+
+00:09:40.900 --> 00:09:47.375
+And because everything stays similar until
+late, one set of conditions works for the
+whole collection.
+
+00:09:47.925 --> 00:09:48.825
+David: What are the limits?
+
+00:09:49.350 --> 00:09:52.050
+This is a chemistry paper, not a biology
+paper.
+
+00:09:53.000 --> 00:09:53.375
+Alex: Right.
+
+00:09:53.775 --> 00:09:56.575
+There is no biological screening in this
+paper.
+
+00:09:57.025 --> 00:09:59.150
+No target, no assay, no hit.
+
+00:09:59.825 --> 00:10:02.350
+The collection is a tool, not a result.
+
+00:10:02.350 --> 00:10:13.950
+The claim is that screening it should
+teach us how the three kinds of diversity
+— building block, stereochemical, and
+skeletal — each contribute to protein
+binding.
+
+00:10:15.450 --> 00:10:20.025
+No one had combined all three in non
+oligomeric small molecules before.
+
+00:10:20.600 --> 00:10:22.500
+But the biology is still to come.
+
+00:10:23.225 --> 00:10:25.125
+David: Let me put this in the series arc.
+
+00:10:28.150 --> 00:10:29.275
+Episode eighteen, in two thousand, was the
+idea.
+
+00:10:30.150 --> 00:10:33.325
+This paper, in two thousand and three, is
+the proof.
+
+00:10:35.600 --> 00:10:40.700
+And Episode twenty-one is the planning
+strategy, the method turned into a
+teachable framework.
+
+00:10:41.775 --> 00:10:42.675
+One more thing.
+
+00:10:43.575 --> 00:10:48.275
+The first author, Martin Burke, was a
+graduate student when he did this work.
+
+00:10:48.950 --> 00:10:52.575
+The second author, Eric Berger, was an
+undergraduate.
+
+00:10:53.500 --> 00:10:54.500
+Alex: It is.
+
+00:10:55.075 --> 00:11:01.525
+The paper is short, six pages, but it
+changed how people think about making
+compound collections.
+
+00:11:02.350 --> 00:11:13.425
+Instead of one skeleton with many
+decorations, you can now plan a matrix of
+skeletons, each with a matrix of
+decorations, and make them all at once.
+
+00:11:14.075 --> 00:11:16.975
+That is the step from an idea to a method.
+
+00:11:17.700 --> 00:11:21.525
+David: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+00:11:22.775 --> 00:11:26.825
+Next time, the planning strategy for
+diversity oriented synthesis.
+
+00:11:27.700 --> 00:11:28.325
+See you then.
