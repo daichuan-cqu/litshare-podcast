@@ -1,0 +1,419 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.100
+David: Welcome to LitShare.
+
+00:00:02.700 --> 00:00:05.725
+This is Protein Degradation English
+Corner.
+
+00:00:05.788 --> 00:00:07.038
+Episode twelve.
+
+00:00:08.175 --> 00:00:09.975
+Cell, Peng R. Chen.
+
+00:00:11.050 --> 00:00:15.500
+Multi-TAC: One Molecule, Three Immune
+Signals.
+
+00:00:17.450 --> 00:00:21.950
+For four episodes we have switched
+proteins on with palladium, tetrazines,
+and light.
+
+00:00:22.925 --> 00:00:31.575
+Today the same chemistry turns toward
+therapy: one molecule that grabs a tumour
+and two immune cells at once.
+
+00:00:32.500 --> 00:00:36.875
+Alex: And the problem it attacks is the
+biggest one in immunotherapy.
+
+00:00:37.375 --> 00:00:42.325
+These drugs have transformed cancer
+treatment, but mostly in blood cancers.
+
+00:00:43.075 --> 00:00:51.500
+In solid tumours they often fail, because
+the tumour immune microenvironment, TIME,
+is crowded and complicated.
+
+00:00:52.300 --> 00:00:56.050
+Many immune cells are there, but they do
+not work together.
+
+00:00:56.775 --> 00:00:59.175
+David: So the usual answer is to combine
+drugs.
+
+00:00:59.950 --> 00:01:01.075
+Why not just do that?
+
+00:01:01.975 --> 00:01:07.300
+Alex: Combinations help, but they bring
+more toxicity, and the drugs act on their
+own.
+
+00:01:08.075 --> 00:01:16.250
+What if one molecule physically holds the
+tumour, a T cell, and a second immune cell
+together, so they have to cooperate?
+
+00:01:17.075 --> 00:01:18.450
+David: That is the Multi-TAC.
+
+00:01:18.450 --> 00:01:19.800
+What holds it together?
+
+00:01:20.525 --> 00:01:34.650
+Alex: A triple orthogonal linker, the
+T-Linker: a small, three-branched scaffold
+with three different chemical handles,
+each reacting with only one partner, so
+you can bolt on three modules in a set
+order, without cross-talk.
+
+00:01:35.400 --> 00:01:36.975
+David: Three handles.
+
+00:01:37.400 --> 00:01:38.550
+Which reactions?
+
+00:01:39.525 --> 00:01:47.400
+Alex: First, sortase A, an enzyme that
+stitches a short tag, L P E T G, onto a
+glycine.
+
+00:01:48.100 --> 00:01:53.525
+Second, an azide with D B C O, a strain-
+promoted click reaction.
+
+00:01:54.350 --> 00:02:01.325
+Third, a tetrazine with B C N, an inverse
+electron-demand Diels-Alder reaction.
+
+00:02:02.200 --> 00:02:10.825
+The team screened cross-reactivity first,
+and these three won: fast, clean, and
+mutually orthogonal in sequence.
+
+00:02:10.825 --> 00:02:18.175
+The tetrazine arm is the same reaction
+family as episode nine, but here it builds
+instead of cutting.
+
+00:02:18.925 --> 00:02:30.275
+The linker itself is safe: fifty
+milligrams per kilogram in mice, no weight
+loss, normal blood tests, cytokines no
+worse than approved A D C linkers.
+
+00:02:30.650 --> 00:02:32.600
+David: So the linker is a blank chassis.
+
+00:02:33.325 --> 00:02:34.525
+What do you bolt onto it?
+
+00:02:35.675 --> 00:02:42.050
+Alex: Nanobodies, mostly: much smaller
+than antibodies, so they penetrate solid
+tumours better.
+
+00:02:42.050 --> 00:03:02.975
+The menu is long: an anti-E G F R nanobody
+to find the tumour, an anti-C D three
+nanobody to grab T cells, an anti-P D L
+one nanobody to grab dendritic cells, plus
+N K cell engagers and payloads like T L R
+and STING agonists.
+
+00:03:03.250 --> 00:03:06.075
+David: Why P D L one for dendritic cells?
+
+00:03:06.800 --> 00:03:08.725
+I thought of it as a checkpoint on
+tumours.
+
+00:03:09.125 --> 00:03:17.825
+Alex: That is the clever part: inside the
+tumour, dendritic cells carry more P D L
+one than the tumour cells do.
+
+00:03:18.450 --> 00:03:24.250
+So the arm grabs the dendritic cell, and
+as a bonus blocks the checkpoint signal.
+
+00:03:25.000 --> 00:03:26.625
+One arm, two jobs.
+
+00:03:27.275 --> 00:03:28.750
+David: The lead molecule is E G F R, C D
+three, P D L one.
+
+00:03:30.375 --> 00:03:35.200
+Three arms, three targets.
+
+00:03:36.200 --> 00:03:37.800
+What does it do in a dish?
+
+00:03:37.800 --> 00:03:48.425
+Alex: They built a three-cell co-culture:
+E G F R positive A five forty-nine lung
+tumour cells, human T cells, and dendritic
+cells.
+
+00:03:49.025 --> 00:04:01.800
+The Multi-TAC turned both immune cells on
+at once: more C D sixty-nine positive T
+cells, more interferon gamma and granzyme
+B, and the tumour cells died.
+
+00:04:02.725 --> 00:04:12.550
+The dendritic cells matured too, more C D
+eighty-three and C D eighty-six, pouring
+out I L twelve and I L one beta.
+
+00:04:12.550 --> 00:04:17.975
+David: How much better than a bispecific
+antibody, which only grabs two things?
+
+00:04:19.000 --> 00:04:19.525
+Alex: A lot.
+
+00:04:20.025 --> 00:04:26.950
+Against the three bispecific controls, it
+was stronger by one, two, and more than
+four orders of magnitude.
+
+00:04:27.775 --> 00:04:31.850
+For dendritic cell activation, more than
+thirty-nine fold stronger.
+
+00:04:32.450 --> 00:04:35.250
+Three arms beat two by a wide margin.
+
+00:04:36.200 --> 00:04:38.450
+David: But is it really the co-engagement
+doing the work?
+
+00:04:39.225 --> 00:04:41.900
+Maybe it is just three drugs in one
+molecule.
+
+00:04:41.900 --> 00:04:45.075
+Alex: They tested that with two-cell
+cultures.
+
+00:04:45.875 --> 00:04:51.125
+T cells got activated when bridged to
+dendritic cells or to tumour cells.
+
+00:04:51.500 --> 00:04:57.100
+But dendritic cells only matured when
+bridged to T cells, not to tumour cells.
+
+00:04:57.625 --> 00:05:03.925
+So the T cell to dendritic cell contact is
+what switches the dendritic cell on.
+
+00:05:04.650 --> 00:05:20.750
+Then they blocked the three signals at
+that interface, T C R to H L A, C D
+twenty-eight, and C D forty L. All three
+cut the activation, and the C D forty L
+blockade cut it most.
+
+00:05:21.300 --> 00:05:25.350
+David: So it is a real three-way
+conversation, not just a mixture.
+
+00:05:26.225 --> 00:05:27.475
+Does it lead anywhere?
+
+00:05:29.125 --> 00:05:32.725
+Dendritic cells are supposed to teach T
+cells what to attack.
+
+00:05:33.550 --> 00:05:36.325
+Alex: That is the most important
+experiment in the paper.
+
+00:05:36.850 --> 00:05:48.075
+They took the dendritic cells from the
+treated co-culture, loaded them with a
+tumour antigen, N Y E S O one, and mixed
+them with antigen-specific T cells.
+
+00:05:48.075 --> 00:05:59.450
+The dendritic cells presented more
+antigen, the T cells turned on harder, and
+when those T cells met tumour cells, they
+killed only the ones carrying the antigen.
+
+00:06:00.275 --> 00:06:03.050
+The Multi-TAC does not just inflame the
+tumour.
+
+00:06:03.975 --> 00:06:06.725
+It trains the immune system to recognise
+it.
+
+00:06:07.100 --> 00:06:08.075
+David: That is in a dish.
+
+00:06:08.625 --> 00:06:10.350
+What happens in a living animal?
+
+00:06:11.150 --> 00:06:15.850
+Alex: Three humanised mouse models, each
+more complete than the last.
+
+00:06:16.675 --> 00:06:21.925
+The half-life is about twenty hours, so
+dosing every one to two days works.
+
+00:06:21.925 --> 00:06:36.425
+In mice with human immune cells, six doses
+held A five forty-nine tumours to one
+hundred to two hundred and fifty cubic
+millimetres, while untreated tumours grew
+to eight hundred to a thousand.
+
+00:06:39.350 --> 00:07:19.475
+In stem-cell humanised mice, eight doses
+kept every tumour under two hundred, with
+mature dendritic cells, cytotoxic N K
+cells, and fewer regulatory T cells.
+
+00:08:16.000 --> 00:08:31.000
+In transgenic mice with a fully intact
+immune system, four doses nearly erased
+the tumours: under one hundred cubic
+millimetres, against over six hundred in
+controls.
+
+00:08:31.750 --> 00:08:40.100
+And the response was systemic: O V A
+specific T cells rose in the tumour and
+the spleen.
+
+00:08:40.100 --> 00:08:41.800
+David: Mice are one thing.
+
+00:08:42.100 --> 00:08:43.500
+What about real patient tumours?
+
+00:08:44.725 --> 00:08:53.225
+Alex: They used patient-derived mini-
+tumours, grown from patient samples, which
+keep the original tumour and its immune
+cells.
+
+00:08:53.950 --> 00:08:56.550
+Forty-four samples across six cancers.
+
+00:09:01.125 --> 00:09:03.925
+Overall, seventy-five percent responded,
+and in non-small-cell lung cancer, the
+main target, eighty-seven percent.
+
+00:09:06.425 --> 00:09:16.475
+Against pembrolizumab, Keytruda, the
+standard checkpoint drug, the Multi-TAC
+won in six out of seven lung cancer
+samples.
+
+00:09:17.175 --> 00:09:23.100
+It also worked in some ovarian, bladder,
+colorectal and endometrial samples.
+
+00:09:23.575 --> 00:09:26.750
+David: Is this a one-off molecule, or a
+platform?
+
+00:09:27.600 --> 00:09:30.625
+Alex: A platform, and the paper proves it
+twice.
+
+00:09:30.625 --> 00:09:44.000
+Swap the dendritic cell arm for a C D
+sixteen arm, and you get a T cell plus N K
+cell engager, several to ten fold more
+potent than the bispecific controls.
+
+00:09:44.600 --> 00:10:05.525
+Swap the design for a H E R two molecule
+carrying six copies of I M D Q, a T L R
+seven eight agonist, released by the
+tumour's reducing environment to mature
+dendritic cells, repolarise macrophages
+toward M one, and activate monocytes.
+
+00:10:05.525 --> 00:10:08.550
+David: So the same linker, different
+modules.
+
+00:10:09.275 --> 00:10:10.125
+What are the limits?
+
+00:10:11.525 --> 00:10:13.425
+Alex: Three, stated by the authors.
+
+00:10:14.175 --> 00:10:22.250
+First, they have not yet watched the
+three-cell triad form in a living tumour,
+or tracked the reshaped cells afterwards.
+
+00:10:24.625 --> 00:10:31.075
+Second, forty-four patient samples is a
+good start, but still small, and the
+manufacture and half-life need optimising.
+
+00:10:31.825 --> 00:10:37.550
+Third, these Multi-TACs use broad modules
+for most patients.
+
+00:10:38.200 --> 00:10:45.550
+The next step is personalised: read a
+patient's tumour microenvironment, then
+pick the modules for it.
+
+00:10:45.925 --> 00:10:47.700
+David: Where does this leave the series?
+
+00:10:48.350 --> 00:10:49.100
+Alex: Think of the arc.
+
+00:10:51.150 --> 00:11:02.775
+Episodes eight to eleven built tools to
+switch single proteins on: lysine with
+palladium, lysine with a tetrazine,
+tyrosine from the side with light,
+tryptophan with no handle.
+
+00:11:04.525 --> 00:11:08.850
+Episode twelve takes the same
+bioorthogonal chemistry and builds a drug.
+
+00:11:09.500 --> 00:11:14.200
+The reactions that cut cages off now bolt
+immune signals together.
+
+00:11:14.850 --> 00:11:23.950
+The series has moved from tools to
+therapy, and the next paper goes back to
+the chemistry, with a new way to expand
+the genetic code.
+
+00:11:23.950 --> 00:11:26.175
+David: That is a good place to stop.
+
+00:11:27.000 --> 00:11:31.750
+You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+00:11:32.300 --> 00:11:33.250
+See you next time.
+

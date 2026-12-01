@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP12 | Cell | Peng R. Chen: Multi-TAC: One Molecule, Three Immune Signals</title>
+      <description><![CDATA[Most immunotherapies pull one lever: a checkpoint antibody, a T-cell engager, a vaccine. In this 2024 Cell paper, the Chen group built a molecule that pulls three at once. A triple-orthogonal linker, T-Linker, assembles multimodal targeting chimeras — Multi-TACs — one molecule carrying three modules. The lead, EGFR-CD3-PDL1, targets the tumour, engages T cells, and engages dendritic cells, physically bringing both immune cell types together on the tumour. In co-culture it beat all three bispecific controls by one to over four orders of magnitude, and in three humanised mouse models it shrank tumours to under 200 cubic millimetres. In patient-derived tumour clusters from 44 samples across six cancers, it worked in 75% overall and 87% of lung cancers, beating pembrolizumab in six of seven lung samples. The catch: the three-cell complexes have not yet been seen inside a living tumour, and the linker and half-life still need optimisation.
+
+Paper: Lin, F. et al. "Multimodal targeting chimeras enable integrated immunotherapy leveraging tumor-immune microenvironment." Cell (2024). DOI: 10.1016/j.cell.2024.10.016]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP12-0.8X.mp3" length="2775437" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP12-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP12-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 10:30:21 +0800</pubDate>
+      <itunes:duration>11:34</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP11 | Nat Chem | Peng R. Chen: Trp-CAGE: Caging Tryptophan, the Amino Acid with No Handle</title>
       <description><![CDATA[Tryptophan is the amino acid you most want to control — the rarest one, coded by a single codon, its indole ring stacking, grabbing positive charges, holding metals and gripping methylated lysines. It is also the hardest to cage: unlike lysine, cysteine or tyrosine, it has no chemical handle, just one N-H on an indole ring. In this 2024 Nature Chemistry paper, the Chen group solved it with an N1-vinyl cap that blocks both the hydrogen bond and the pi system, removed by a tuned tetrazine through inverse electron-demand Diels-Alder. Getting the cap into proteins took a two-step evolution of the synthetase, via N1-methyl tryptophan. In cells, the switch turned on a luciferase (54% recovery), a kinase, a fluorescent protein, a catalase-peroxidase, a translation factor and an epigenetic reader — five interaction types, one switch. Mining 200,000 structures suggests over 28,000 proteins could be caged this way. The limits: the protein must be engineered in advance, buried sites are slow, rescue is partial — and there is no animal data yet.
 
