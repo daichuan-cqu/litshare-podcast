@@ -1,0 +1,574 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.150
+David: Welcome to LitShare.
+
+2
+00:00:02.725 --> 00:00:05.350
+This is Protein Degradation English
+Corner.
+
+3
+00:00:05.412 --> 00:00:06.662
+Episode eight.
+
+4
+00:00:07.350 --> 00:00:10.100
+Nature Chemistry, Peng R. Chen.
+
+5
+00:00:11.225 --> 00:00:14.975
+Palladium-Triggered Decaging: Switching
+Proteins On.
+
+6
+00:00:17.075 --> 00:00:22.275
+This one is about turning a protein on,
+inside a living cell, with a chemical
+trigger.
+
+7
+00:00:23.200 --> 00:00:24.500
+Here is the question.
+
+8
+00:00:25.525 --> 00:00:27.950
+Inhibitors can switch a protein off.
+
+9
+00:00:28.650 --> 00:00:35.825
+But how do you switch a protein on, on
+demand, when no small molecule activator
+exists?
+
+10
+00:00:37.050 --> 00:00:41.550
+Alex: That is the question a team at
+Peking University set out to answer.
+
+11
+00:00:42.125 --> 00:00:43.500
+The paper is in Nature Chemistry, 2014.
+
+12
+00:00:46.200 --> 00:00:47.025
+First author Jie Li.
+
+13
+00:00:48.425 --> 00:00:50.650
+Corresponding author Peng R. Chen.
+
+14
+00:00:51.575 --> 00:00:57.850
+Their answer is chemical decaging: cage a
+lysine, then cut the cage off with
+palladium.
+
+15
+00:00:58.450 --> 00:00:59.800
+David: Start with the problem.
+
+16
+00:01:00.575 --> 00:01:03.075
+Why is turning a protein on so hard?
+
+17
+00:01:03.800 --> 00:01:06.625
+Alex: Because most of our tools turn
+proteins off.
+
+18
+00:01:06.950 --> 00:01:10.675
+An inhibitor blocks a protein, a PROTAC
+destroys it.
+
+19
+00:01:10.675 --> 00:01:13.175
+Those are loss-of-function tools.
+
+20
+00:01:13.775 --> 00:01:16.200
+They tell you whether a protein is
+necessary.
+
+21
+00:01:16.850 --> 00:01:21.650
+But they cannot tell you whether that
+protein alone is sufficient to trigger a
+signal.
+
+22
+00:01:22.375 --> 00:01:27.950
+For that, you need a gain-of-function
+tool, something that switches the protein
+on.
+
+23
+00:01:28.650 --> 00:01:31.375
+And small molecule activators are rare.
+
+24
+00:01:32.125 --> 00:01:39.625
+They are usually found by high-throughput
+screening, or by luck, and they almost
+never transfer to another protein.
+
+25
+00:01:40.150 --> 00:01:43.975
+David: So the idea is to build the switch
+into the protein itself.
+
+26
+00:01:43.975 --> 00:01:45.175
+Alex: Exactly.
+
+27
+00:01:46.075 --> 00:01:48.100
+Take a lysine the protein depends on.
+
+28
+00:01:48.550 --> 00:01:52.975
+Cover its amino group with a chemical cap,
+a propargyl carbamate group.
+
+29
+00:01:53.375 --> 00:01:54.925
+The protein is now off.
+
+30
+00:01:55.475 --> 00:01:57.250
+Then add a palladium catalyst.
+
+31
+00:01:58.000 --> 00:02:03.725
+The catalyst cuts the cap off, the free
+lysine comes back, and the protein turns
+on.
+
+32
+00:02:04.225 --> 00:02:05.300
+David: Why lysine?
+
+33
+00:02:06.025 --> 00:02:08.450
+Alex: Lysine is everywhere in protein
+function.
+
+34
+00:02:08.950 --> 00:02:10.925
+It sits in enzyme active sites.
+
+35
+00:02:11.475 --> 00:02:13.800
+It carries post-translational
+modifications.
+
+36
+00:02:14.400 --> 00:02:15.325
+It drives signaling.
+
+37
+00:02:15.325 --> 00:02:19.000
+Many proteins depend on one key lysine.
+
+38
+00:02:19.600 --> 00:02:24.450
+If you can cage that one lysine and
+release it on command, you control the
+protein.
+
+39
+00:02:24.900 --> 00:02:30.275
+David: How do you put the caged lysine
+into the protein, at exactly the right
+spot?
+
+40
+00:02:31.425 --> 00:02:33.100
+Alex: By genetic code expansion.
+
+41
+00:02:33.800 --> 00:02:44.675
+The team used the pyrrolysine system, an
+engineered transfer RNA and synthetase
+that read a stop codon as the caged
+lysine, called Proc-Lys.
+
+42
+00:02:44.675 --> 00:02:51.875
+So the protein is built with the cage
+already in place, at one chosen position,
+and nowhere else.
+
+43
+00:02:52.550 --> 00:02:53.575
+David: And the palladium?
+
+44
+00:02:54.350 --> 00:02:55.925
+Is it safe for living cells?
+
+45
+00:02:57.250 --> 00:02:58.700
+Alex: That was the first thing to check.
+
+46
+00:02:59.175 --> 00:03:07.325
+They screened several palladium catalysts:
+palladium acetate, sodium
+tetrachloropalladate, an allyl palladium
+chloride dimer, and Pd dba two.
+
+47
+00:03:10.775 --> 00:03:13.200
+The best were the allyl palladium chloride
+dimer and Pd dba two.
+
+48
+00:03:16.300 --> 00:03:25.225
+And the catalysts barely touched green
+fluorescent protein or firefly luciferase,
+so they do not obviously damage the cell's
+own proteins.
+
+49
+00:03:26.075 --> 00:03:27.375
+David: So the chemistry works.
+
+50
+00:03:28.075 --> 00:03:31.625
+But does it work on a real protein, in a
+real cell?
+
+51
+00:03:31.625 --> 00:03:34.825
+Alex: That is where OspF comes in.
+
+52
+00:03:35.275 --> 00:03:40.500
+OspF is a weapon from Shigella, the
+bacterium that causes dysentery.
+
+53
+00:03:41.825 --> 00:03:46.825
+Shigella injects OspF into host cells
+through a type three secretion system.
+
+54
+00:03:47.550 --> 00:03:48.775
+OspF is a phosphothreonine lyase.
+
+55
+00:03:51.225 --> 00:03:58.700
+It strips phosphate groups off MAP kinases
+like Erk, shutting down the host's
+inflammatory response.
+
+56
+00:03:59.100 --> 00:04:02.450
+David: And OspF needs a lysine to do that.
+
+57
+00:04:02.450 --> 00:04:03.525
+Alex: Exactly.
+
+58
+00:04:04.325 --> 00:04:08.675
+Two lysines are essential, and lysine one
+thirty-four is the catalytic one.
+
+59
+00:04:10.375 --> 00:04:18.200
+It pulls a hydrogen off the phosphorylated
+threonine, triggering a beta-elimination
+that removes the phosphate for good.
+
+60
+00:04:18.925 --> 00:04:22.150
+Without that lysine, OspF is dead.
+
+61
+00:04:22.625 --> 00:04:23.775
+David: So they caged lysine one thirty-
+four.
+
+62
+00:04:26.375 --> 00:04:26.675
+Alex: Yes.
+
+63
+00:04:27.125 --> 00:04:34.225
+OspF with Proc-Lys at position one thirty-
+four had no activity at all, in the test
+tube or in cells.
+
+64
+00:04:34.225 --> 00:04:45.200
+Then they added the palladium catalyst,
+ten millimolar allyl palladium chloride
+dimer, to HeLa cells carrying the caged
+OspF.
+
+65
+00:04:45.450 --> 00:04:46.250
+David: What happened?
+
+66
+00:04:46.875 --> 00:04:48.350
+Alex: The activity came back.
+
+67
+00:04:48.850 --> 00:04:54.150
+They measured it with a luciferase
+reporter that tracks Erk phosphorylation.
+
+68
+00:04:55.550 --> 00:04:58.750
+Wild-type OspF cut the signal about
+twenty-fold.
+
+69
+00:04:59.525 --> 00:05:01.250
+The caged version did nothing.
+
+70
+00:05:02.200 --> 00:05:06.400
+After palladium, the signal dropped about
+seven and a half-fold.
+
+71
+00:05:07.000 --> 00:05:10.225
+The recovered activity was over eighty
+percent of the wild type.
+
+72
+00:05:10.287 --> 00:05:11.537
+David: Over eighty percent.
+
+73
+00:05:13.150 --> 00:05:16.025
+That is a real rescue, not a partial one.
+
+74
+00:05:18.025 --> 00:05:18.300
+Alex: Right.
+
+75
+00:05:18.675 --> 00:05:20.625
+And the controls were clean.
+
+76
+00:05:21.250 --> 00:05:24.775
+Without the caged lysine in the medium,
+nothing happened.
+
+77
+00:05:25.525 --> 00:05:27.375
+Other metal ions did nothing.
+
+78
+00:05:28.125 --> 00:05:32.400
+Only the palladium catalyst plus the caged
+lysine gave the rescue.
+
+79
+00:05:32.950 --> 00:05:35.650
+David: What does this prove about OspF
+itself?
+
+80
+00:05:36.375 --> 00:05:38.350
+Alex: It settles a mechanistic question.
+
+81
+00:05:39.050 --> 00:05:47.175
+Earlier work had suggested lysine one
+thirty-four is the catalytic residue, but
+this is direct proof inside a living cell.
+
+82
+00:05:48.925 --> 00:05:51.050
+Switch that one lysine off, the enzyme
+dies.
+
+83
+00:05:51.850 --> 00:05:54.050
+Switch it back on, the enzyme works.
+
+84
+00:05:55.075 --> 00:06:03.075
+The team also used the same trick to watch
+where the damaged Erk goes inside the cell
+after OspF acts on it.
+
+85
+00:06:03.625 --> 00:06:05.150
+David: So the method works.
+
+86
+00:06:05.800 --> 00:06:07.350
+But how general is it?
+
+87
+00:06:08.400 --> 00:06:10.175
+OspF is one protein.
+
+88
+00:06:10.825 --> 00:06:15.500
+Alex: The paper shows it on several
+proteins and cell lines, and the principle
+is general.
+
+89
+00:06:16.225 --> 00:06:21.400
+Any protein that depends on a single key
+lysine can be caged and released this way.
+
+90
+00:06:21.400 --> 00:06:22.325
+That is the point.
+
+91
+00:06:23.300 --> 00:06:26.750
+A general gain-of-function tool, not a
+one-off trick.
+
+92
+00:06:27.225 --> 00:06:29.575
+David: Let us be honest about the limits,
+though.
+
+93
+00:06:30.175 --> 00:06:32.500
+How fast is it, and how complete?
+
+94
+00:06:33.400 --> 00:06:34.475
+Alex: That is the weak spot.
+
+95
+00:06:35.225 --> 00:06:39.800
+The deprotection is slow, about three
+hours, and the efficiency is only fifteen
+to thirty percent.
+
+96
+00:06:42.000 --> 00:06:46.325
+For a fast signaling event, three hours is
+too slow.
+
+97
+00:06:46.925 --> 00:06:49.750
+The chemistry works, but it needs to be
+faster.
+
+98
+00:06:50.500 --> 00:06:52.200
+David: And that is a cliffhanger.
+
+99
+00:06:52.200 --> 00:06:53.375
+Alex: It is.
+
+100
+00:06:53.925 --> 00:07:01.200
+The very same year, the same group
+published a faster version, a tetrazine-
+triggered decaging that works in minutes.
+
+101
+00:07:01.925 --> 00:07:03.225
+That is the next episode.
+
+102
+00:07:03.900 --> 00:07:05.175
+David: Let us step back.
+
+103
+00:07:05.800 --> 00:07:10.950
+Why does this paper matter for our series,
+which is about protein degradation?
+
+104
+00:07:11.800 --> 00:07:13.825
+Alex: Because it is the mirror image.
+
+105
+00:07:15.500 --> 00:07:18.275
+PROTACs and molecular glues are loss-of-
+function tools.
+
+106
+00:07:18.975 --> 00:07:21.050
+They destroy a protein to see what breaks.
+
+107
+00:07:21.975 --> 00:07:23.675
+Decaging is gain-of-function.
+
+108
+00:07:23.675 --> 00:07:28.600
+It switches a protein on to see what that
+protein alone can do.
+
+109
+00:07:29.400 --> 00:07:31.275
+Necessity versus sufficiency.
+
+110
+00:07:31.750 --> 00:07:34.350
+You need both sides to understand a
+protein.
+
+111
+00:07:34.750 --> 00:07:38.225
+David: And this is the first paper in the
+decaging story.
+
+112
+00:07:38.950 --> 00:07:39.125
+Alex: Yes.
+
+113
+00:07:39.850 --> 00:07:46.975
+The first time a bioorthogonal bond-
+cleavage reaction was used to switch on a
+protein inside a living cell.
+
+114
+00:07:46.975 --> 00:08:00.900
+Everything that follows, the faster
+tetrazine version, the general proximal
+method, tryptophan, phenylalanine, starts
+here, with a palladium catalyst and a
+caged lysine.
+
+115
+00:08:01.475 --> 00:08:03.075
+David: One sentence to remember?
+
+116
+00:08:04.075 --> 00:08:09.675
+Alex: Cage the lysine, add palladium, and
+the protein wakes up, on your schedule,
+not the cell's.
+
+117
+00:08:10.200 --> 00:08:11.100
+David: Thanks, Alex.
+
+118
+00:08:11.950 --> 00:08:19.000
+That was Episode eight, Palladium-
+Triggered Decaging, from the Chen lab at
+Peking University.
+
+119
+00:08:19.000 --> 00:08:24.200
+Alex: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+120
+00:08:24.700 --> 00:08:25.525
+See you next time.

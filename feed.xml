@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP8 | Nat Chem | Peng R. Chen: Palladium-Triggered Decaging: Switching Proteins On</title>
+      <description><![CDATA[Most tools in chemical biology turn proteins off. Inhibitors block them; PROTACs destroy them. But switching a protein on, inside a living cell, on your schedule, is much harder — and small-molecule activators are rare. In 2014, Peng R. Chen's group at Peking University showed how: cage a key lysine with a propargyl carbamate cap, install it site-specifically by genetic code expansion, then cut the cap off with a palladium catalyst. They proved it on OspF, a Shigella phosphothreonine lyase, restoring over 80% of wild-type activity in HeLa cells. The catch: three hours, 15–30% efficiency — the problem the next episode's faster tetrazine chemistry solves. The gain-of-function mirror image of PROTACs, and the starting point of the decaging series.
+
+Paper: Li, J. et al. "Palladium-triggered deprotection chemistry for protein activation in living cells." Nature Chemistry (2014). DOI: 10.1038/nchem.1887]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP8-0.8X.mp3" length="2025005" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP8-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP8-0.8X.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 21:18:47 +0800</pubDate>
+      <itunes:duration>8:26</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP7 | Protein Sci | Ronald T. Raines: A Designer KRAS Binder Delivers Degradation from Outside</title>
       <description><![CDATA[KRAS is a classic undruggable target: a small GTPase whose mutants drive cancer, with no deep pocket for a small molecule. Protein-based degraders (bioPROTACs) can bind it, but they must be expressed inside the cell from DNA. A team at MIT built a chimera instead: the designer KRAS binder R11 (Sso7d-derived, 7 kDa, 4 nM affinity for KRAS G12D), chemically conjugated to a small-molecule VHL ligand and delivered from outside the cell. In HPAF-II cells, the esterified conjugate lowered pan-RAS by about 40% at 10 μM in 24 hours, fully blocked by excess free VHL ligand — but KRAS G12D itself only trended down, and the conjugate was inactive in two other KRAS G12D lines. A proof of concept with honest limitations, and design rules for exogenously delivered biodegraders.
 
