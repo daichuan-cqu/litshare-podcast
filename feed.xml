@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP10 | Nature | Peng R. Chen: CAGE-prox: Switching Proteins On from the Side</title>
+      <description><![CDATA[Direct decaging needs a catalytic residue to cage — but most proteins don't have a convenient one. In this 2019 Nature paper, the Chen group generalised the trick: install a photo-caged tyrosine (ONBY) near the functional site as a steric "bump", then remove it with 365-nm light. No catalytic residue is required, so in principle the method works on any protein. A computational screen picked candidate sites from 3,500 tyrosines in 127 protein–ligand complexes; in cells it switched on luciferases, KRAS (turning on MEK/ERK while keeping JNK quiet), the RNA demethylase FTO, and caspase-3, which triggered apoptosis within 30 minutes and revealed 239 new substrates. As a prodrug, a caged anthrax lethal factor shrank tumours in mice only where light was applied. The paper calls PROTAC a loss-of-function tool — CAGE-prox is its gain-of-function complement. The limitation: UV light barely penetrates tissue, so deep-tissue use remains a challenge.
+
+Paper: Wang, J. et al. "Time-resolved protein activation by proximal decaging in living systems." Nature (2019). DOI: 10.1038/s41586-019-1188-1]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP10-0.8X.mp3" length="2506061" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP10-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP10-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 10:04:26 +0800</pubDate>
+      <itunes:duration>10:26</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP9 | Nat Chem Biol | Peng R. Chen: Diels-Alder Decaging: A Five-Minute Protein Switch</title>
       <description><![CDATA[Palladium can switch a protein on, but it takes three hours. The Chen group wanted a faster switch. In this 2014 follow-up, they replaced the metal with a purely organic reaction: the inverse electron-demand Diels-Alder reaction between a trans-cyclooctene-caged lysine and a dimethyl tetrazine. The axial isomer of the TCO cage reacts in minutes — over 95% uncaged in five minutes — while the equatorial isomer needs three hours, a stereochemical detail that confirms the mechanism. In living cells, a caged firefly luciferase recovered over 80% of its activity within 15 minutes, and the tetrazine showed little toxicity even at five times the working dose. The limitation: only two proteins were demonstrated, so generality was still open — the motivation for the universal CAGE-prox approach in the next episode.
 

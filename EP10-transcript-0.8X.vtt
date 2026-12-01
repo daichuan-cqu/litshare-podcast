@@ -1,0 +1,672 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.075
+David: Welcome to LitShare.
+
+2
+00:00:02.525 --> 00:00:05.250
+This is Protein Degradation English
+Corner.
+
+3
+00:00:05.312 --> 00:00:06.562
+Episode ten.
+
+4
+00:00:07.475 --> 00:00:09.550
+Nature, Peng R. Chen.
+
+5
+00:00:10.475 --> 00:00:14.675
+CAGE-prox: Switching Proteins On from the
+Side.
+
+6
+00:00:15.500 --> 00:00:25.875
+In the last two episodes, we saw how to
+switch a protein on by caging its
+catalytic lysine, first with palladium,
+then with a tetrazine.
+
+7
+00:00:26.650 --> 00:00:27.850
+But here is the problem.
+
+8
+00:00:28.600 --> 00:00:33.000
+Most proteins do not have a convenient
+catalytic lysine to cage.
+
+9
+00:00:33.000 --> 00:00:36.975
+So how do you switch on any protein you
+want?
+
+10
+00:00:38.125 --> 00:00:40.000
+Alex: That is the question behind this
+paper.
+
+11
+00:00:40.550 --> 00:00:40.950
+It is in Nature, 2019.
+
+12
+00:00:43.450 --> 00:00:45.075
+First authors Jie Wang, Yuan Liu and
+Yanjun Liu.
+
+13
+00:00:48.150 --> 00:00:53.100
+Corresponding authors Chu Wang and Peng R.
+Chen, at Peking University.
+
+14
+00:00:53.950 --> 00:01:00.925
+Their answer is to stop caging the key
+residue altogether, and cage the space
+next to it instead.
+
+15
+00:01:01.475 --> 00:01:03.175
+David: Cage the space next to it?
+
+16
+00:01:03.700 --> 00:01:04.525
+What does that mean?
+
+17
+00:01:04.525 --> 00:01:06.625
+Alex: Think of it as a doorstop.
+
+18
+00:01:06.950 --> 00:01:13.975
+Instead of locking the key itself, you
+wedge a bulky group right next to the
+functional site, so the protein cannot
+work.
+
+19
+00:01:14.550 --> 00:01:17.975
+Shine a light, the wedge falls off, and
+the protein wakes up.
+
+20
+00:01:18.700 --> 00:01:25.150
+They call it CAGE-prox, computationally
+aided and genetically encoded proximal
+decaging.
+
+21
+00:01:25.850 --> 00:01:28.150
+David: And the wedge is what, exactly?
+
+22
+00:01:29.075 --> 00:01:35.550
+Alex: A photo-caged tyrosine, called O N B
+Y, short for ortho-nitrobenzyl tyrosine.
+
+23
+00:01:36.125 --> 00:01:39.175
+It is a tyrosine with a light-sensitive
+cap on it.
+
+24
+00:01:39.175 --> 00:01:45.700
+You install it at one chosen spot by
+genetic code expansion, the same trick as
+before.
+
+25
+00:01:46.400 --> 00:01:58.425
+Then a short flash of three hundred sixty-
+five nanometre ultraviolet light, about
+five minutes at a low dose, cuts the cap
+off, and a normal tyrosine comes back.
+
+26
+00:01:58.800 --> 00:02:00.050
+David: Why tyrosine?
+
+27
+00:02:00.625 --> 00:02:03.350
+Why not lysine, like in the earlier
+papers?
+
+28
+00:02:04.100 --> 00:02:06.175
+Alex: They asked that question
+systematically.
+
+29
+00:02:06.950 --> 00:02:20.425
+They looked at thirty-five hundred residue
+sites inside the ligand-binding pockets of
+a hundred twenty-seven protein-ligand
+complexes, and asked which amino acid
+makes the best anchor.
+
+30
+00:02:21.400 --> 00:02:21.925
+Tyrosine won.
+
+31
+00:02:22.725 --> 00:02:30.350
+It is common in binding pockets, it
+tolerates mutation well, and it is easy to
+photo-decage.
+
+32
+00:02:31.025 --> 00:02:34.050
+Lysine, the old favourite, ranked poorly.
+
+33
+00:02:34.625 --> 00:02:37.400
+David: So you pick a tyrosine near the
+active site.
+
+34
+00:02:38.225 --> 00:02:39.925
+But how near is near enough?
+
+35
+00:02:40.650 --> 00:02:42.050
+And how do you choose the spot?
+
+36
+00:02:42.775 --> 00:02:45.325
+Alex: That is where the computation comes
+in.
+
+37
+00:02:45.900 --> 00:02:49.325
+They built a Rosetta-based algorithm with
+four cut-offs.
+
+38
+00:02:49.325 --> 00:02:57.075
+The anchor site has to sit within six
+angstroms of the functional site, at the
+right angle, under sixty degrees.
+
+39
+00:02:57.875 --> 00:03:01.900
+The mutation must barely disturb folding
+or substrate binding.
+
+40
+00:03:02.800 --> 00:03:08.150
+Sites that pass all four get recommended,
+then tested one by one in the lab.
+
+41
+00:03:08.550 --> 00:03:10.875
+David: And does the algorithm actually
+work?
+
+42
+00:03:11.575 --> 00:03:12.700
+What was the first test?
+
+43
+00:03:13.500 --> 00:03:17.400
+Alex: Firefly luciferase, the same model
+enzyme as before.
+
+44
+00:03:18.125 --> 00:03:23.800
+They picked sixty sites at random,
+installed the caged tyrosine, and flashed
+the light.
+
+45
+00:03:23.800 --> 00:03:34.850
+Four gave exactly what they wanted: the
+enzyme was blocked before the flash, and
+jumped back to life after it, with more
+than ten-fold activation.
+
+46
+00:03:35.325 --> 00:03:36.125
+David: Four out of sixty.
+
+47
+00:03:37.000 --> 00:03:38.450
+That is a low hit rate.
+
+48
+00:03:39.100 --> 00:03:40.075
+Is that good enough?
+
+49
+00:03:40.950 --> 00:03:42.900
+Alex: For random sites, yes, that is the
+point.
+
+50
+00:03:43.850 --> 00:03:45.900
+The algorithm is what lifts the hit rate.
+
+51
+00:03:46.500 --> 00:03:49.900
+Once they used the recommended sites, the
+numbers got much better.
+
+52
+00:03:50.300 --> 00:03:56.125
+And the real test was whether it works on
+proteins with no convenient catalytic
+residue at all.
+
+53
+00:03:56.125 --> 00:03:57.700
+David: Give me an example.
+
+54
+00:03:59.125 --> 00:04:00.150
+Alex: KRAS, the famous cancer GTPase.
+
+55
+00:04:01.525 --> 00:04:04.775
+They tested eight recommended sites, and
+five worked.
+
+56
+00:04:05.200 --> 00:04:15.475
+The best one, at tyrosine thirty-two,
+switched KRAS on with light, and the
+signal flowed down to MEK and ERK, exactly
+as it should.
+
+57
+00:04:16.200 --> 00:04:19.025
+The parallel JNK pathway stayed quiet.
+
+58
+00:04:19.700 --> 00:04:22.800
+The switch was selective, not a general
+alarm.
+
+59
+00:04:23.475 --> 00:04:24.550
+David: What else did they try?
+
+60
+00:04:25.200 --> 00:04:31.025
+Alex: FTO, an RNA demethylase that erases
+the m-six-A mark on RNA.
+
+61
+00:04:31.825 --> 00:04:34.200
+Four out of nine recommended sites worked.
+
+62
+00:04:35.000 --> 00:04:41.150
+Then nano-luciferase, a newer luciferase
+whose active site is not even well
+defined.
+
+63
+00:04:42.050 --> 00:04:44.250
+Three out of fifteen sites worked.
+
+64
+00:04:44.900 --> 00:04:45.500
+That is the key point.
+
+65
+00:04:46.800 --> 00:04:49.275
+You do not need to know where the active
+site is.
+
+66
+00:04:49.900 --> 00:04:52.425
+You only need a structure and the
+algorithm.
+
+67
+00:04:53.150 --> 00:04:54.550
+David: So the method is general.
+
+68
+00:04:55.075 --> 00:04:56.825
+But the paper goes further, right?
+
+69
+00:04:57.450 --> 00:04:58.625
+They built something with MEK1.
+
+70
+00:05:00.825 --> 00:05:02.375
+Alex: Yes, and this is the cleverest part.
+
+71
+00:05:03.000 --> 00:05:09.725
+They engineered a version of the kinase
+MEK1 that is both light-activatable and
+drug-resistant.
+
+72
+00:05:11.075 --> 00:05:20.575
+Of nine recommended sites, three worked,
+and the best one, at asparagine two
+twenty-one, could be switched on by light
+in Jurkat T cells.
+
+73
+00:05:20.975 --> 00:05:22.150
+David: Drug-resistant?
+
+74
+00:05:22.775 --> 00:05:24.025
+Why does that matter?
+
+75
+00:05:24.625 --> 00:05:26.375
+Alex: Because of a classic problem.
+
+76
+00:05:26.925 --> 00:05:33.275
+If you switch on your engineered kinase,
+the cell's own copy is still there, doing
+its own thing.
+
+77
+00:05:33.275 --> 00:05:45.200
+But the anchor mutation also changes the
+drug-binding pocket, so your copy resists
+MEK inhibitors while the cell's own copy
+is shut down by the drug.
+
+78
+00:05:46.000 --> 00:05:54.250
+Then your light-controlled copy is the
+only one running, an orthogonal pathway,
+mutually exclusive with the cell's own.
+
+79
+00:05:54.750 --> 00:05:58.375
+David: And they showed it actually drives
+a biological response?
+
+80
+00:05:59.175 --> 00:05:59.600
+Alex: Yes.
+
+81
+00:06:00.400 --> 00:06:11.250
+With the cell's own MEK1 blocked by an
+inhibitor, flashing the light on their
+MEK1 raised the secretion of interleukin
+eight, a chemokine involved in immune
+responses.
+
+82
+00:06:11.925 --> 00:06:15.200
+The engineered pathway is not just a
+signal on a blot.
+
+83
+00:06:16.075 --> 00:06:17.775
+It changes what the cell does.
+
+84
+00:06:18.400 --> 00:06:19.325
+David: That is kinase signalling.
+
+85
+00:06:20.425 --> 00:06:22.950
+What about the caspase experiment?
+
+86
+00:06:24.300 --> 00:06:25.225
+That one sounded dramatic.
+
+87
+00:06:26.075 --> 00:06:26.550
+Alex: It was.
+
+88
+00:06:27.050 --> 00:06:34.925
+They applied CAGE-prox to caspase-3, the
+executioner protease of apoptosis, with
+the anchor at methionine sixty-one.
+
+89
+00:06:36.125 --> 00:06:42.750
+Flash the light, and the cells showed
+apoptosis-like shape changes within thirty
+minutes.
+
+90
+00:06:43.400 --> 00:06:45.875
+Chemical inducers usually take hours.
+
+91
+00:06:46.450 --> 00:06:49.250
+So this gives you a clean, fast start
+time.
+
+92
+00:06:49.900 --> 00:06:53.650
+David: And then they used that clean start
+to map the substrates?
+
+93
+00:06:54.350 --> 00:06:55.050
+Alex: Exactly.
+
+94
+00:06:55.775 --> 00:07:03.800
+Because they could start caspase-3 at a
+precise moment, they caught the earliest
+substrates before the chaos of apoptosis
+set in.
+
+95
+00:07:03.800 --> 00:07:07.400
+Other caspases stayed quiet for a full
+hour.
+
+96
+00:07:08.075 --> 00:07:16.650
+With quantitative proteomics, they
+identified five hundred forty-four protein
+substrates, of which two hundred thirty-
+nine were new.
+
+97
+00:07:17.275 --> 00:07:27.025
+They validated twelve by immunoblotting,
+including HMGB1, MSH6 and ATP6V1A.
+
+98
+00:07:27.400 --> 00:07:30.675
+David: That is a lot of new biology from
+one switch.
+
+99
+00:07:31.725 --> 00:07:35.400
+Then the paper ends with a therapy
+experiment, in mice.
+
+100
+00:07:36.475 --> 00:07:38.500
+Alex: Yes, the prodrug idea.
+
+101
+00:07:39.150 --> 00:07:45.200
+They took the anthrax lethal factor, a
+toxin that cuts MEK kinases, and caged it
+at tyrosine six fifty-nine.
+
+102
+00:07:47.500 --> 00:07:52.400
+The protective antigen, the anthrax
+delivery protein, carries it into cells.
+
+103
+00:07:53.050 --> 00:07:54.750
+Without light, nothing happens.
+
+104
+00:07:55.425 --> 00:08:02.800
+With light, the toxin wakes up and kills
+only MAPK-dependent melanoma cells, not
+other cell types.
+
+105
+00:08:02.800 --> 00:08:04.775
+David: And in the mice?
+
+106
+00:08:05.725 --> 00:08:09.400
+Alex: They used human melanoma xenografts,
+eight mice per group.
+
+107
+00:08:10.925 --> 00:08:15.400
+Every forty-eight hours, they injected the
+caged toxin and shone ultraviolet light on
+the tumour.
+
+108
+00:08:16.375 --> 00:08:22.675
+The tumours shrank significantly, while
+the mice kept their body weight and showed
+no systemic toxicity.
+
+109
+00:08:23.375 --> 00:08:29.575
+A proof of concept, not a drug, but it
+shows a protein can be a light-activated
+prodrug.
+
+110
+00:08:29.875 --> 00:08:32.575
+David: Before we finish, let me step back.
+
+111
+00:08:33.175 --> 00:08:37.375
+This whole series started with PROTACs,
+which remove proteins.
+
+112
+00:08:38.250 --> 00:08:39.225
+Where does this fit?
+
+113
+00:08:39.225 --> 00:08:41.425
+Alex: The paper says it directly.
+
+114
+00:08:43.050 --> 00:08:46.400
+PROTACs, and most of the tools before
+them, work by loss of function.
+
+115
+00:08:47.100 --> 00:08:48.375
+They take something away.
+
+116
+00:08:50.200 --> 00:08:53.175
+CAGE-prox is the mirror image, a gain-of-
+function tool.
+
+117
+00:08:53.750 --> 00:08:57.950
+It adds activity back, at a chosen time,
+in a chosen place.
+
+118
+00:08:58.775 --> 00:09:05.500
+For fast, dynamic processes, that positive
+control is something a degrader cannot
+give you.
+
+119
+00:09:05.850 --> 00:09:06.775
+David: What are the limits?
+
+120
+00:09:07.600 --> 00:09:08.975
+It cannot be perfect.
+
+121
+00:09:10.100 --> 00:09:11.150
+Alex: Three, mainly.
+
+122
+00:09:12.000 --> 00:09:15.425
+First, ultraviolet light does not reach
+deep tissue.
+
+123
+00:09:15.975 --> 00:09:23.050
+They tested penetration through mouse
+skin, and it works for shallow targets,
+but deep organs are out of reach.
+
+124
+00:09:23.950 --> 00:09:31.225
+Second, every protein still needs its own
+computational prediction and experimental
+validation.
+
+125
+00:09:31.900 --> 00:09:33.850
+The hit rate is good, but not one hundred
+percent.
+
+126
+00:09:35.450 --> 00:09:44.525
+Third, you need genetic code expansion to
+install the caged tyrosine, so the protein
+has to be engineered in advance.
+
+127
+00:09:45.525 --> 00:09:48.075
+David: So the arc of the three papers is
+clear.
+
+128
+00:09:48.625 --> 00:09:51.100
+Palladium was slow, three hours.
+
+129
+00:09:51.950 --> 00:09:57.450
+Tetrazine was fast, five minutes, but
+still needed a catalytic lysine.
+
+130
+00:09:59.200 --> 00:10:03.600
+CAGE-prox drops that requirement and
+works, in principle, on any protein.
+
+131
+00:10:04.325 --> 00:10:05.550
+Alex: That is the story.
+
+132
+00:10:06.050 --> 00:10:10.600
+From a single switchable residue, to a
+fast switch, to a general method.
+
+133
+00:10:11.225 --> 00:10:15.525
+The next paper pushes the chemistry
+further, to a new amino acid.
+
+134
+00:10:16.075 --> 00:10:17.975
+But that is the next episode.
+
+135
+00:10:18.925 --> 00:10:23.475
+David: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+136
+00:10:24.700 --> 00:10:25.850
+See you next time.
