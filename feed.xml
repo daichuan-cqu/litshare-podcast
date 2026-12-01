@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP14 | ChemRxiv | Peng R. Chen: Halo-Decaging: Switching On Phenylalanine</title>
+      <description><![CDATA[Phenylalanine is the amino acid with nothing to grab onto — no heteroatom, just a bare phenyl ring. Lysine, tyrosine and tryptophan all got decaging methods; phenylalanine resisted them all. In this 2026 ChemRxiv preprint, the Chen group solved it by installing a handle: iodine on the phenyl ring, which blocks the ring's hydrophobic and π interactions by sheer size and by draining its electron density. Palladium then cleaves the carbon–iodine bond tracelessly, restoring native phenylalanine. In a test peptide the iodine made it gel; palladium dissolved the gel in minutes. In a HER2-targeting affibody, iodination cut binding four- to six-fold and palladium brought it back; in a tumour antigen, caging silenced T-cell activation and uncaging restored it to three-quarters of normal. One caveat: the palladium system works on cell surfaces but stalls inside cells, where glutathione chelates the metal — a different catalyst restores only 48%. And a reminder: this is a preprint, not yet peer-reviewed.
+
+Paper: Zhu, Y. et al. "Palladium-triggered Bioorthogonal Phenylalanine Decaging." ChemRxiv (2026). DOI: 10.26434/chemrxiv.15002585/v1]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP14-0.8X.mp3" length="2731661" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP14-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP14-0.8X.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 10:51:06 +0800</pubDate>
+      <itunes:duration>11:23</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP13 | Nature | Peng R. Chen: RNA Codon Expansion: New Words for the Genetic Code</title>
       <description><![CDATA[Every decaging switch in this series depended on genetic code expansion — hijacking a stop codon to install a caged amino acid. But stop codons are not blank: the cell's release factors compete for them, and the machinery leaks into other proteins. In this 2025 Nature paper, the Chen group, with Chengqi Yi, rewrote the foundation. A programmable guide RNA installs pseudouridine at a chosen spot on a specific mRNA, creating new codons — ΨGA, ΨAA, ΨAG — that do not exist in nature. Engineered tRNAs read them and insert non-canonical amino acids, with only nine off-target edits across the whole transcriptome and four-fold less off-target readthrough than classic code expansion. They proved it by caging and uncaging SRC kinase and by controlling p53's nuclear localisation. The three Ψ codon systems are mutually orthogonal, and they can combine with classic code expansion to install two different non-canonical amino acids in one protein. The limits: readthrough is partial, around 15–21%, and only stop codons have been rewritten so far.
 
