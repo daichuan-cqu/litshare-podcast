@@ -1,0 +1,775 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.950
+David: Welcome to LitShare.
+
+2
+00:00:02.950 --> 00:00:05.900
+This is Protein Degradation English
+Corner.
+
+3
+00:00:05.962 --> 00:00:07.212
+Episode thirty.
+
+4
+00:00:08.975 --> 00:00:10.925
+Chemistry and Biology, Craig M. Crews.
+
+5
+00:00:12.725 --> 00:00:14.300
+Our story today is A R V eight two five.
+
+6
+00:00:18.050 --> 00:00:21.925
+Hijacking cereblon to degrade B R D four.
+
+7
+00:00:22.950 --> 00:00:24.500
+Alex: And first, a correction.
+
+8
+00:00:25.450 --> 00:00:30.800
+Last time we said the next episode would
+be about a molecule called d B E T one.
+
+9
+00:00:31.425 --> 00:00:32.150
+That was wrong.
+
+10
+00:00:32.150 --> 00:00:34.775
+The molecule in this paper is A R V eight
+two five.
+
+11
+00:00:37.375 --> 00:00:45.075
+The other molecule, d B E T one, comes
+from a parallel paper that appeared while
+this one was in production.
+
+12
+00:00:45.975 --> 00:00:46.650
+Same idea.
+
+13
+00:00:47.100 --> 00:00:48.000
+Different molecule.
+
+14
+00:00:48.750 --> 00:00:50.500
+We will keep the two straight today.
+
+15
+00:00:51.175 --> 00:00:51.625
+David: Good.
+
+16
+00:00:52.125 --> 00:00:53.075
+So what is the idea?
+
+17
+00:00:53.725 --> 00:00:54.900
+Alex: The idea is simple.
+
+18
+00:00:55.450 --> 00:00:56.975
+Take a B R D four binder.
+
+19
+00:00:57.550 --> 00:00:58.800
+Take a cereblon binder.
+
+20
+00:00:59.275 --> 00:01:00.150
+Link them together.
+
+21
+00:01:00.150 --> 00:01:09.000
+The result is a P R O T A C that drags B R
+D four to cereblon, and cereblon tags it
+for destruction.
+
+22
+00:01:09.750 --> 00:01:17.975
+Until this paper, every P R O T A C in our
+series used V H L. This is the first one
+to use cereblon.
+
+23
+00:01:17.975 --> 00:01:21.900
+And cereblon is the ligase that later took
+over the field.
+
+24
+00:01:22.325 --> 00:01:23.675
+David: Start with the problem.
+
+25
+00:01:24.450 --> 00:01:27.275
+Why was B R D four hard to drug?
+
+26
+00:01:28.275 --> 00:01:30.450
+Alex: B R D four is a reader protein.
+
+27
+00:01:31.250 --> 00:01:34.375
+It reads acetylated lysines on histones.
+
+28
+00:01:34.375 --> 00:01:40.000
+It sits at super enhancers, the control
+regions that drive cancer genes.
+
+29
+00:01:40.750 --> 00:01:50.150
+The most important of those genes is C M Y
+C. C M Y C drives most human cancers, and
+it has no pocket for a drug.
+
+30
+00:01:50.750 --> 00:01:54.100
+So the field tried to drug B R D four
+instead.
+
+31
+00:01:54.900 --> 00:01:56.325
+The inhibitors worked.
+
+32
+00:01:57.025 --> 00:01:57.900
+J Q one.
+
+33
+00:01:57.962 --> 00:01:59.212
+O T X zero one five.
+
+34
+00:02:01.050 --> 00:02:04.575
+They blocked B R D four from reading its
+histone marks.
+
+35
+00:02:04.575 --> 00:02:07.125
+And C M Y C went down.
+
+36
+00:02:07.725 --> 00:02:08.900
+But not far enough.
+
+37
+00:02:08.900 --> 00:02:10.550
+And not for long.
+
+38
+00:02:10.550 --> 00:02:12.300
+David: What went wrong?
+
+39
+00:02:13.050 --> 00:02:13.600
+Alex: Two things.
+
+40
+00:02:14.225 --> 00:02:18.550
+First, the inhibitors made B R D four pile
+up.
+
+41
+00:02:19.075 --> 00:02:26.450
+In every Burkitt lymphoma cell line
+tested, the protein level rose several
+fold within twenty-four hours.
+
+42
+00:02:27.300 --> 00:02:31.175
+Second, the C M Y C suppression was
+incomplete.
+
+43
+00:02:31.925 --> 00:02:38.275
+Even at ten times the I C fifty, the
+inhibitors could not shut C M Y C off.
+
+44
+00:02:38.800 --> 00:02:44.000
+And when the drug was washed out, C M Y C
+bounced back within four hours.
+
+45
+00:02:44.000 --> 00:02:46.875
+The inhibitor sits on the protein.
+
+46
+00:02:47.500 --> 00:02:49.075
+The protein is still there.
+
+47
+00:02:49.825 --> 00:02:52.725
+Remove the drug, and the machine restarts.
+
+48
+00:02:53.250 --> 00:02:57.650
+David: So the answer is to remove the
+protein instead of blocking it.
+
+49
+00:02:58.150 --> 00:02:58.575
+Alex: Exactly.
+
+50
+00:02:59.500 --> 00:03:02.775
+And that is what A R V eight two five
+does.
+
+51
+00:03:03.300 --> 00:03:04.925
+It is built from two parts.
+
+52
+00:03:06.050 --> 00:03:10.950
+On one side, a B R D four binder from the
+same chemical family as O T X zero one
+five.
+
+53
+00:03:12.775 --> 00:03:18.625
+On the other side, pomalidomide, a drug
+that binds cereblon.
+
+54
+00:03:19.775 --> 00:03:23.925
+The two parts are joined by a flexible
+polyethylene glycol linker.
+
+55
+00:03:24.650 --> 00:03:32.125
+The linker was chosen for flexibility, to
+give the molecule the best chance of
+holding both proteins at once.
+
+56
+00:03:32.500 --> 00:03:33.775
+David: How well does it work?
+
+57
+00:03:35.275 --> 00:03:35.550
+Alex: Strikingly well.
+
+58
+00:03:36.075 --> 00:03:42.325
+In all four Burkitt lymphoma cell lines
+tested, the D C fifty is below one
+nanomolar.
+
+59
+00:03:42.325 --> 00:03:47.725
+That means half the B R D four is gone at
+less than one nanomolar.
+
+60
+00:03:48.325 --> 00:03:51.325
+More than half the protein is lost within
+two hours.
+
+61
+00:03:52.050 --> 00:03:54.175
+The degradation is nearly complete.
+
+62
+00:03:54.700 --> 00:03:56.175
+And it shows the hook effect.
+
+63
+00:03:58.725 --> 00:04:00.700
+At one micromolar, some B R D four comes
+back.
+
+64
+00:04:01.325 --> 00:04:07.700
+Too much P R O T A C makes two separate
+pairs instead of one three way complex.
+
+65
+00:04:08.350 --> 00:04:09.400
+The machine stalls.
+
+66
+00:04:10.275 --> 00:04:10.550
+David: Wait.
+
+67
+00:04:10.975 --> 00:04:14.000
+The binding numbers do not match the
+degradation numbers.
+
+68
+00:04:14.550 --> 00:04:15.375
+How can that be?
+
+69
+00:04:16.550 --> 00:04:19.025
+Alex: That is the most interesting part.
+
+70
+00:04:21.600 --> 00:04:30.650
+A R V eight two five binds B R D four with
+a K d of ninety nanomolar for B D one and
+twenty-eight for B D two.
+
+71
+00:04:32.550 --> 00:04:34.075
+Pomalidomide binds cereblon at about three
+micromolar.
+
+72
+00:04:36.350 --> 00:04:37.350
+Both are weak.
+
+73
+00:04:38.125 --> 00:04:42.950
+Yet the D C fifty for degradation is below
+one nanomolar.
+
+74
+00:04:43.625 --> 00:04:46.675
+That is a hundred times stronger than the
+binding.
+
+75
+00:04:46.675 --> 00:04:50.375
+The only explanation is catalysis.
+
+76
+00:04:51.225 --> 00:04:58.750
+One P R O T A C molecule destroys many B R
+D four molecules, one after another.
+
+77
+00:04:59.525 --> 00:05:00.875
+It is not used up.
+
+78
+00:05:01.575 --> 00:05:04.225
+This is the same catalytic logic as
+episode twenty-nine.
+
+79
+00:05:06.200 --> 00:05:09.200
+But here the numbers are even more
+extreme.
+
+80
+00:05:09.950 --> 00:05:13.925
+David: How do we know it really works
+through cereblon and the proteasome?
+
+81
+00:05:14.675 --> 00:05:15.375
+Alex: Three controls.
+
+82
+00:05:15.950 --> 00:05:21.175
+First, excess pomalidomide competes for
+cereblon and blocks the degradation.
+
+83
+00:05:22.875 --> 00:05:25.525
+Pomalidomide alone does nothing to B R D
+four.
+
+84
+00:05:26.200 --> 00:05:34.750
+Second, the proteasome blockers M G one
+three two and carfilzomib stop the
+degradation completely.
+
+85
+00:05:35.575 --> 00:05:38.200
+Third, the team made a broken version.
+
+86
+00:05:38.925 --> 00:05:42.500
+They methylated one nitrogen in the
+pomalidomide part.
+
+87
+00:05:43.125 --> 00:05:46.225
+That nitrogen is the key contact with
+cereblon.
+
+88
+00:05:46.950 --> 00:05:50.550
+The methylated version binds nothing and
+degrades nothing.
+
+89
+00:05:51.125 --> 00:05:52.450
+So the chain is complete.
+
+90
+00:05:53.325 --> 00:05:53.975
+Cereblon.
+
+91
+00:05:54.400 --> 00:05:55.225
+Proteasome.
+
+92
+00:05:55.650 --> 00:05:56.000
+Degradation.
+
+93
+00:05:56.000 --> 00:05:59.850
+David: Is it selective for B R D four?
+
+94
+00:06:00.500 --> 00:06:00.875
+Alex: No.
+
+95
+00:06:01.450 --> 00:06:03.750
+And the paper is honest about that.
+
+96
+00:06:04.475 --> 00:06:07.350
+B R D two and B R D three go down too.
+
+97
+00:06:08.525 --> 00:06:09.550
+That is expected.
+
+98
+00:06:12.575 --> 00:06:16.800
+O T X zero one five binds all B E T family
+members about equally.
+
+99
+00:06:17.575 --> 00:06:21.200
+And all of them have similar surface
+lysines for the tag.
+
+100
+00:06:22.075 --> 00:06:26.600
+The paper argues that selectivity could
+come later, through the linker.
+
+101
+00:06:26.600 --> 00:06:33.000
+A different linker could position cereblon
+to favor one family member over another.
+
+102
+00:06:33.700 --> 00:06:38.600
+But in this paper, the whole B E T family
+goes down together.
+
+103
+00:06:38.950 --> 00:06:40.850
+David: Does that matter for the biology?
+
+104
+00:06:41.650 --> 00:06:44.275
+Alex: For the cancer cells in this paper,
+no.
+
+105
+00:06:45.375 --> 00:06:59.400
+The point is C M Y C. A R V eight two five
+suppresses C M Y C far more deeply than J
+Q one or O T X zero one five, even at
+higher doses of the inhibitors.
+
+106
+00:06:59.400 --> 00:07:01.275
+And the effect lasts.
+
+107
+00:07:02.125 --> 00:07:07.150
+After the drug is washed out, C M Y C
+stays down for twenty-four hours.
+
+108
+00:07:07.875 --> 00:07:10.775
+The inhibitors lose their effect in four
+hours.
+
+109
+00:07:11.475 --> 00:07:14.875
+The same pattern holds for a downstream
+gene called S L C nineteen A one.
+
+110
+00:07:18.075 --> 00:07:22.100
+It recovers within six hours after the
+inhibitors are removed.
+
+111
+00:07:22.800 --> 00:07:27.775
+With the P R O T A C it is still
+suppressed at twenty-four hours.
+
+112
+00:07:28.575 --> 00:07:29.525
+David: And the cells?
+
+113
+00:07:30.025 --> 00:07:33.275
+Do they just stop growing, or do they die?
+
+114
+00:07:33.275 --> 00:07:34.425
+Alex: Both.
+
+115
+00:07:35.075 --> 00:07:37.575
+And the difference from the inhibitors is
+stark.
+
+116
+00:07:39.800 --> 00:07:46.075
+A R V eight two five suppresses
+proliferation more strongly than either
+inhibitor, in all four cell lines.
+
+117
+00:07:46.800 --> 00:07:49.225
+The effect also lasts longer after
+washout.
+
+118
+00:07:50.575 --> 00:07:52.975
+But the real difference is apoptosis.
+
+119
+00:07:54.625 --> 00:08:03.150
+After twenty-four hours, the P R O T A C
+turns on caspase three seven, the
+executioner of cell death, in all four
+lines.
+
+120
+00:08:03.150 --> 00:08:08.825
+High doses of J Q one and O T X zero one
+five do not.
+
+121
+00:08:10.800 --> 00:08:17.175
+After forty-eight hours, Ramos cells show
+P A R P cleavage, the classic sign of
+apoptosis.
+
+122
+00:08:17.900 --> 00:08:21.825
+The inhibitors need much higher doses to
+get the same effect.
+
+123
+00:08:22.750 --> 00:08:25.675
+Blocking B R D four slows the cells.
+
+124
+00:08:26.450 --> 00:08:29.400
+Removing B R D four kills them.
+
+125
+00:08:29.625 --> 00:08:30.950
+David: That sounds like a drug.
+
+126
+00:08:31.775 --> 00:08:32.425
+What are the limits?
+
+127
+00:08:32.425 --> 00:08:33.975
+Alex: Three limits.
+
+128
+00:08:34.575 --> 00:08:37.500
+First, there is no animal data in this
+paper.
+
+129
+00:08:38.050 --> 00:08:39.675
+Everything is in cell culture.
+
+130
+00:08:40.500 --> 00:08:45.750
+Second, the whole B E T family is
+degraded, not just B R D four.
+
+131
+00:08:46.675 --> 00:08:50.125
+B R D four controls many genes in normal
+cells too.
+
+132
+00:08:51.200 --> 00:08:52.675
+Sustained loss could be toxic.
+
+133
+00:08:53.475 --> 00:09:01.350
+The paper cites a mouse study where
+switching B R D four off caused skin
+thickening, hair loss, and damage to the
+gut.
+
+134
+00:09:01.350 --> 00:09:03.925
+Those effects were reversible.
+
+135
+00:09:04.475 --> 00:09:05.650
+But they are a warning.
+
+136
+00:09:06.400 --> 00:09:08.600
+Third, the dose window matters.
+
+137
+00:09:09.275 --> 00:09:12.675
+The hook effect means more drug is not
+always better.
+
+138
+00:09:13.300 --> 00:09:16.725
+David: And the other molecule, d B E T
+one?
+
+139
+00:09:17.300 --> 00:09:18.225
+Where does it fit?
+
+140
+00:09:19.425 --> 00:09:21.525
+Alex: It appeared while this paper was in
+production.
+
+141
+00:09:22.100 --> 00:09:26.475
+A different team built it from J Q one and
+a thalidomide type ligand.
+
+142
+00:09:27.025 --> 00:09:27.825
+Same mechanism.
+
+143
+00:09:28.250 --> 00:09:28.850
+Same target.
+
+144
+00:09:29.875 --> 00:09:31.400
+The two papers validate each other.
+
+145
+00:09:31.400 --> 00:09:34.950
+The authors of this paper note that the
+linker matters.
+
+146
+00:09:35.600 --> 00:09:37.600
+Different linkers give different potency.
+
+147
+00:09:38.350 --> 00:09:41.050
+That observation became a whole field of
+study.
+
+148
+00:09:41.775 --> 00:09:45.300
+Linker design is now half the science of P
+R O T A C design.
+
+149
+00:09:45.700 --> 00:09:47.900
+David: Put this in the arc of the series.
+
+150
+00:09:49.775 --> 00:09:51.275
+Alex: Episode twenty-five stopped the
+proteasome.
+
+151
+00:09:52.800 --> 00:09:54.375
+Episode twenty-six aimed it with a
+peptide.
+
+152
+00:09:56.275 --> 00:10:03.325
+Episode twenty-seven gave it a small
+molecule handle on V H L. Episode twenty-
+eight made that handle universal.
+
+153
+00:10:05.200 --> 00:10:09.500
+Episode twenty-nine proved it works in a
+living animal and proved it is catalytic.
+
+154
+00:10:10.125 --> 00:10:12.150
+This episode adds the second ligase.
+
+155
+00:10:12.212 --> 00:10:13.462
+Cereblon.
+
+156
+00:10:15.600 --> 00:10:17.200
+David: And cereblon is the one that
+changed everything.
+
+157
+00:10:17.262 --> 00:10:18.512
+Why?
+
+158
+00:10:18.538 --> 00:10:22.050
+Alex: Because cereblon connects this
+series to the rest of the story.
+
+159
+00:10:22.750 --> 00:10:24.025
+Thalidomide works through cereblon.
+
+160
+00:10:25.150 --> 00:10:30.625
+The molecular glues from episodes one,
+two, three and six work through cereblon.
+
+161
+00:10:31.400 --> 00:10:34.025
+And most P R O T A C medicines today use
+cereblon too.
+
+162
+00:10:36.225 --> 00:10:40.025
+The field started with V H L. It grew up
+with cereblon.
+
+163
+00:10:41.550 --> 00:10:42.500
+David: Next time?
+
+164
+00:10:43.050 --> 00:10:44.750
+Alex: Next time we step back.
+
+165
+00:10:45.025 --> 00:10:45.750
+A review.
+
+166
+00:10:46.500 --> 00:10:50.450
+Two years of progress, from a laboratory
+trick to a drug platform.
+
+167
+00:10:51.350 --> 00:10:55.900
+You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+168
+00:10:56.525 --> 00:10:57.425
+See you next time.

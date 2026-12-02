@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP30 | Chem Biol | Craig M. Crews: ARV-825: Hijacking Cereblon to Degrade BRD4</title>
+      <description><![CDATA[Until this paper, every PROTAC in this series used the VHL ligase. In 2015, Jing Lu at Arvinas and Craig M. Crews at Yale built ARV-825, the first cereblon-based PROTAC, and aimed it at BRD4, the transcriptional regulator that drives c-MYC in Burkitt lymphoma. The problem it solves is real: BRD4 inhibitors make BRD4 pile up several-fold, suppress c-MYC incompletely even at ten times the IC50, and lose their effect within four hours of washout. ARV-825 — an OTX015-derived binder linked to pomalidomide by a flexible PEG linker — degrades BRD4 with a DC50 below one nanomolar, more than half gone within two hours, even though it binds BRD4 at 28 to 90 nanomolar and cereblon at about three micromolar: the gap is catalysis, one molecule destroying many targets. Excess pomalidomide, proteasome blockers and a broken N-methylated analogue confirm the cereblon mechanism. The payoff is functional: c-MYC stays down for twenty-four hours after washout, and the PROTAC triggers apoptosis where high-dose inhibitors do not. A correction: this paper's molecule is ARV-825, not dBET1, which was a parallel paper from another team. And a limit, stated plainly: BRD2 and BRD3 go down too, and there is no animal data yet. The second engine of the PROTAC field: cereblon, the ligase that later took over.
+
+Paper: Lu, J. et al. "Hijacking the E3 Ubiquitin Ligase Cereblon to Efficiently Target BRD4." Chemistry & Biology 22, 1–9 (2015). DOI: 10.1016/j.chembiol.2015.05.009]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP30-0.8X.mp3" length="2632397" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP30-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP30-0.8X.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 17:11:26 +0800</pubDate>
+      <itunes:duration>10:58</itunes:duration>
+      <itunes:episode>30</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP29 | Nat Chem Biol | Craig M. Crews: Catalytic Knockdown: The First PROTAC in a Living Animal</title>
       <description><![CDATA[Episode twenty-six was called in vivo targeted degradation, but its in vivo meant living cells. This 2015 Nature Chemical Biology paper is the real thing: the first PROTAC shown to work in a living animal, and the paper that proved PROTACs are catalytic. Bondeson, Mares, Smith and colleagues, a Yale-GSK team, built two VHL-based PROTACs. PROTAC_ERRalpha degraded its target ERRalpha in breast cancer cells with a DC50 of about 100 nanomolar and a maximum of 86 percent; PROTAC_RIPK2 degraded the kinase RIPK2 in monocytes with a DC50 of 1.4 nanomolar and more than 95 percent knockdown. The mechanism was nailed down piece by piece: a ternary complex that recruits RIPK2 sixteen-fold at 30 nanomolar, a hook effect above 3 micromolar, mirror-image epimers that bind nothing and degrade nothing, and epoxomicin blocking the effect. Then the catalytic proof: in a reconstituted ubiquitination cascade, half a picomole of PROTAC tagged 1.7 picomoles of RIPK2, a stoichiometry of about three to one. In mice with human breast tumours, 100 milligrams per kilogram injected three times a day cut ERRalpha by 44 percent in heart, 44 percent in kidney and 39 percent in the tumours. The dose was high and the knockdown partial, and the authors call the mouse study preliminary — but the two proofs stand. Under an event-driven paradigm, a small molecule can act with the efficiency of an enzyme.
 
