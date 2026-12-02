@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP27 | JACS | Craig M. Crews: A Small Molecule for VHL: The Ligand That Made PROTACs Drug-Like</title>
+      <description><![CDATA[EP26's PROTACs worked in living cells, but their E3 end was a peptide: seven amino acids from HIF-1-alpha that the cell first had to hydroxylate, plus an eight-arginine tail to drag it through the membrane. This 2012 JACS paper replaces that peptide with a small molecule. Starting from hydroxyproline, the single amino acid VHL recognizes on HIF-1-alpha, Crews's group and Alessio Ciulli at Cambridge designed a ligand with an isoxazole ring reaching a pocket water and a benzyl group stacked on tyrosine 98. A solid-phase synthesis walked the structure-activity relationship: para substitution wins, electron-poor rings beat electron-rich ones, and compound 15 lands at 4.1 micromolar, about thirty times better than the first hit. A 2.9-angstrom crystal structure shows it sitting exactly where HIF-1-alpha sits, repeating the peptide's interactions atom for atom. The paper's own goal was a hypoxia mimic to raise erythropoietin for anemia and ischemia, and it never mentions PROTACs — the PROTAC connection came three years later, when this hydroxyproline scaffold became the VHL ligand in the first all-small-molecule VHL PROTACs. One honest limit: there is no cell data here at all. EP25 stopped the machine, EP26 aimed it with a peptide, EP27 replaces the peptide with a small molecule.
+
+Paper: Buckley, D. L. et al. "Targeting the von Hippel–Lindau E3 Ubiquitin Ligase Using Small Molecules To Disrupt the VHL/HIF-1α Interaction." Journal of the American Chemical Society 134, 4465–4468 (2012). DOI: 10.1021/ja209924v]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP27-0.8X.mp3" length="2526701" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP27-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP27-0.8X.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 16:29:43 +0800</pubDate>
+      <itunes:duration>10:32</itunes:duration>
+      <itunes:episode>27</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP26 | JACS | Craig M. Crews: Chemical Knockouts: PROTACs That Work in Living Cells</title>
       <description><![CDATA[In 2001, the PROTAC degraded a protein in a test tube. This 2004 JACS paper makes it work in living cells. Two new molecules, PROTAC-4 and PROTAC-5, carry a VHL-binding peptide from HIF-1-alpha, a poly-D-arginine tag that smuggles them across the membrane, and a bump-hole ligand that binds only a mutant FKBP12 or the androgen receptor. In HeLa cells, 25 micromolar PROTAC-4 erases a glowing FKBP12 fusion in two and a half hours; in HEK293 cells, PROTAC-5 erases the androgen receptor within one hour. Controls prove every link: unlinked pieces do nothing, VHL-null cells do nothing, and epoxomicin blocks it, so the proteasome does the cutting. One honest note: the paper's "in vivo" means living cells, not animals — the mouse work came eleven years later. The authors call the result a chemical knockout: remove a protein without touching its gene, with dose and timing control. EP25 stopped the machine; EP26 aims it.
 

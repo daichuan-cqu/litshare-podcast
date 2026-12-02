@@ -1,0 +1,619 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.700
+David: Welcome to LitShare.
+
+2
+00:00:02.300 --> 00:00:05.150
+This is Protein Degradation English
+Corner.
+
+3
+00:00:05.212 --> 00:00:06.462
+Episode twenty-seven.
+
+4
+00:00:08.125 --> 00:00:09.475
+J A C S, Craig M. Crews.
+
+5
+00:00:10.975 --> 00:00:18.125
+Our story today is a small molecule for V
+H L. The ligand that made PROTACs drug
+like.
+
+6
+00:00:19.000 --> 00:00:22.575
+Alex: Last time, the PROTAC worked in
+living cells.
+
+7
+00:00:25.675 --> 00:00:28.550
+PROTAC four and PROTAC five walked into
+cells and deleted their targets.
+
+8
+00:00:29.325 --> 00:00:30.775
+But look at how they were built.
+
+9
+00:00:30.775 --> 00:00:54.025
+The E3 end was a peptide, seven amino
+acids copied from H I F one alpha, A L A P
+Y I P, which needed the cell to add an
+oxygen to its central proline before V H L
+would recognize it, plus an eight arginine
+tail to drag it through the membrane.
+
+10
+00:00:54.750 --> 00:00:55.425
+It worked.
+
+11
+00:00:55.875 --> 00:00:57.925
+But no one would call that a drug.
+
+12
+00:00:58.750 --> 00:01:01.425
+David: So the question for this paper is
+simple.
+
+13
+00:01:02.150 --> 00:01:05.000
+Can you replace that peptide with a small
+molecule?
+
+14
+00:01:05.000 --> 00:01:07.700
+Alex: That is exactly the question.
+
+15
+00:01:08.125 --> 00:01:09.475
+And the answer is yes.
+
+16
+00:01:12.300 --> 00:01:23.900
+In two thousand twelve, Crews's group,
+working with Alessio Ciulli at Cambridge,
+made the first small molecule that binds V
+H L, the substrate recognition part of an
+E3 ligase.
+
+17
+00:01:24.525 --> 00:01:27.100
+A molecule you could actually build on.
+
+18
+00:01:27.425 --> 00:01:28.850
+David: Start with the biology.
+
+19
+00:01:29.625 --> 00:01:33.100
+Why does V H L matter, and what does it
+normally grab?
+
+20
+00:01:34.000 --> 00:01:45.750
+Alex: V H L is the von Hippel-Lindau tumor
+suppressor protein, part of an E3 ligase
+complex with elongins B and C, cullin two,
+and a ring box protein.
+
+21
+00:01:46.600 --> 00:01:57.400
+Its main job is to catch H I F one alpha,
+the hypoxia factor, which turns on genes
+for new blood vessels and red blood cells
+when oxygen is low.
+
+22
+00:01:57.850 --> 00:02:00.825
+David: And how does V H L know when to
+catch it?
+
+23
+00:02:01.350 --> 00:02:10.600
+Alex: Under normal oxygen, enzymes called
+prolyl hydroxylases add an oxygen atom to
+one proline in H I F one alpha, proline
+five six four.
+
+24
+00:02:12.575 --> 00:02:16.050
+That single hydroxyl group is the signal.
+
+25
+00:02:17.025 --> 00:02:22.900
+V H L recognizes it, grabs H I F one
+alpha, and marks it for destruction.
+
+26
+00:02:23.875 --> 00:02:27.250
+The whole recognition comes down to one
+amino acid, hydroxyproline five six four.
+
+27
+00:02:30.525 --> 00:02:32.050
+David: That sounds like a design starting
+point.
+
+28
+00:02:33.775 --> 00:02:39.600
+If the whole signal is one hydroxyproline,
+can you build a small molecule around it?
+
+29
+00:02:40.150 --> 00:02:41.500
+Alex: That was the hypothesis.
+
+30
+00:02:42.050 --> 00:02:49.950
+The team used a computer design program
+called B O M B to search for
+hydroxyproline analogues that could fit
+the V H L pocket.
+
+31
+00:02:50.600 --> 00:02:52.225
+The design had two ideas.
+
+32
+00:02:53.000 --> 00:03:00.075
+First, an isoxazole ring, placed to reach
+a water molecule sitting in the pocket of
+the V H L structure.
+
+33
+00:03:00.800 --> 00:03:05.550
+Second, a benzyl group, placed to stack
+against the side chain of tyrosine ninety-
+eight.
+
+34
+00:03:07.275 --> 00:03:09.125
+David: Did the first molecules work?
+
+35
+00:03:10.350 --> 00:03:11.475
+Alex: They bound, but weakly.
+
+36
+00:03:12.675 --> 00:03:14.950
+The team tested binding by competition.
+
+37
+00:03:15.700 --> 00:03:30.200
+They took a fluorescent piece of H I F one
+alpha, labeled with a dye called F A M,
+bound it to the V B C complex, then added
+their compounds and measured how much of
+the glowing peptide got pushed off.
+
+38
+00:03:30.825 --> 00:03:35.625
+The first two compounds did displace it,
+but only at high concentrations.
+
+39
+00:03:37.925 --> 00:03:45.750
+Compound one, with a chlorine on the
+benzyl ring, needed about one hundred
+seventeen micromolar to push off half the
+peptide.
+
+40
+00:03:47.100 --> 00:03:49.200
+David: One hundred seventeen micromolar is
+weak.
+
+41
+00:03:50.200 --> 00:03:52.975
+How do you know the design is even on the
+right track?
+
+42
+00:03:52.975 --> 00:03:54.800
+Alex: A smaller test.
+
+43
+00:03:55.200 --> 00:03:59.950
+They made compound three, just the core
+fragment, and asked a simpler question.
+
+44
+00:04:00.525 --> 00:04:01.625
+Does it bind at all?
+
+45
+00:04:02.325 --> 00:04:08.625
+They used an N M R method that detects
+binding through water, and compound three
+gave a clear signal.
+
+46
+00:04:09.975 --> 00:04:12.050
+Plain hydroxyproline did not bind.
+
+47
+00:04:12.800 --> 00:04:14.675
+Neither did a capped version of it.
+
+48
+00:04:15.325 --> 00:04:21.200
+They had found the minimal pharmacophore,
+the smallest chemical unit V H L
+recognizes.
+
+49
+00:04:21.900 --> 00:04:23.050
+David: So now they had a starting point.
+
+50
+00:04:24.425 --> 00:04:25.525
+How did they improve it?
+
+51
+00:04:25.525 --> 00:04:28.450
+Alex: By making many analogues fast.
+
+52
+00:04:28.975 --> 00:04:41.250
+They built a solid phase synthesis:
+hydroxyproline on a resin, the isoxazole
+piece added, then a different amine each
+time, then the product cut off the resin.
+
+53
+00:04:42.225 --> 00:04:47.350
+That let them walk through the structure
+activity relationship, one change at a
+time.
+
+54
+00:04:47.750 --> 00:04:51.125
+David: What did the structure activity
+relationship show?
+
+55
+00:04:51.725 --> 00:04:53.175
+Alex: Position matters first.
+
+56
+00:04:53.725 --> 00:04:59.000
+On the benzyl ring, the para position,
+opposite the attachment point, was clearly
+best.
+
+57
+00:04:59.000 --> 00:05:00.550
+Four chloro gave twenty point five
+micromolar, three chloro one hundred
+seventeen, two chloro one hundred forty-
+nine.
+
+58
+00:05:09.425 --> 00:05:12.425
+The group has to sit in exactly the right
+spot.
+
+59
+00:05:12.750 --> 00:05:14.375
+David: And the chemistry of the group?
+
+60
+00:05:14.950 --> 00:05:18.125
+Alex: Electron poor groups beat electron
+rich ones.
+
+61
+00:05:18.675 --> 00:05:19.425
+Four nitro gave sixteen micromolar, four
+acetyl twenty-two point six, four ester
+thirty-nine point four.
+
+62
+00:05:28.375 --> 00:05:31.200
+But four methoxy, an electron donating
+group, was one hundred six.
+
+63
+00:05:33.750 --> 00:05:35.450
+And four tert-butyl was over two hundred
+fifty.
+
+64
+00:05:37.700 --> 00:05:40.525
+Fluoride was worse than chloride or
+bromide.
+
+65
+00:05:41.125 --> 00:05:42.600
+The pattern was consistent.
+
+66
+00:05:43.225 --> 00:05:45.900
+The pocket wants an electron poor ring.
+
+67
+00:05:46.650 --> 00:05:48.100
+David: And the best molecule?
+
+68
+00:05:50.300 --> 00:05:52.450
+Alex: Compound fifteen, which carries an
+oxazole ring at the para position.
+
+69
+00:05:53.875 --> 00:06:02.775
+Its I C fifty was four point one
+micromolar, and its K D, measured by
+calorimetry, was five point four
+micromolar.
+
+70
+00:06:05.025 --> 00:06:08.425
+From one hundred seventeen down to four
+point one, about thirty times better.
+
+71
+00:06:09.000 --> 00:06:14.500
+Single digit micromolar, for the first
+small molecule ever to bind V H L.
+
+72
+00:06:14.900 --> 00:06:17.350
+David: But binding in a test tube is one
+thing.
+
+73
+00:06:18.250 --> 00:06:22.100
+How do you know it binds the same way H I
+F one alpha does?
+
+74
+00:06:23.375 --> 00:06:25.150
+Alex: They solved the crystal structure.
+
+75
+00:06:26.425 --> 00:06:28.925
+Two point nine angstroms, of V H L bound
+to compound fifteen.
+
+76
+00:06:30.550 --> 00:06:33.975
+And it sits exactly where H I F one alpha
+sits.
+
+77
+00:06:33.975 --> 00:06:39.125
+The hydroxyproline ring repeats the
+peptide's interactions, atom for atom.
+
+78
+00:06:40.025 --> 00:06:41.450
+The hydroxyl group contacts histidine one
+fifteen and serine one eleven.
+
+79
+00:06:45.250 --> 00:06:48.550
+The amide N H contacts the carbonyl of
+histidine one ten.
+
+80
+00:06:50.575 --> 00:06:54.000
+The aryl ring lies side on against the
+phenol of tyrosine ninety-eight.
+
+81
+00:06:55.975 --> 00:07:01.175
+The oxazole C H forms a hydrogen bond to
+the carbonyl oxygen of proline ninety-
+nine.
+
+82
+00:07:03.150 --> 00:07:08.200
+And arginine one oh seven swings slightly
+and bonds to the oxazole nitrogen.
+
+83
+00:07:08.200 --> 00:07:09.525
+Alex: Exactly.
+
+84
+00:07:10.525 --> 00:07:15.750
+The structure confirmed the design, and it
+also showed the team where to go next.
+
+85
+00:07:16.650 --> 00:07:22.700
+Every interaction is now visible, so
+future molecules can be built to fit even
+tighter.
+
+86
+00:07:23.700 --> 00:07:25.900
+David: Let me ask about the point of all
+this.
+
+87
+00:07:26.525 --> 00:07:29.175
+Why would anyone want to block V H L?
+
+88
+00:07:29.975 --> 00:07:33.625
+Alex: Two reasons, and the paper's own
+reason comes first.
+
+89
+00:07:34.425 --> 00:07:37.150
+Blocking V H L mimics low oxygen.
+
+90
+00:07:38.050 --> 00:07:45.975
+H I F one alpha builds up, and the cell
+turns on erythropoietin, the hormone that
+drives red blood cell production.
+
+91
+00:07:46.950 --> 00:07:56.050
+That could treat chronic anemia, in kidney
+disease or after chemotherapy, and help in
+ischemia, without injecting recombinant
+erythropoietin.
+
+92
+00:07:57.900 --> 00:08:05.275
+Blocking V H L directly could be cleaner
+than blocking the hydroxylase enzymes,
+which have other targets too.
+
+93
+00:08:05.700 --> 00:08:09.625
+David: And the second reason is the one
+this series cares about.
+
+94
+00:08:10.775 --> 00:08:14.025
+Alex: Yes, but it is important to say this
+clearly.
+
+95
+00:08:14.800 --> 00:08:17.050
+This paper never mentions PROTACs.
+
+96
+00:08:18.600 --> 00:08:21.150
+It is about a V H L inhibitor.
+
+97
+00:08:22.025 --> 00:08:25.050
+The PROTAC connection came later.
+
+98
+00:08:26.000 --> 00:08:36.150
+This hydroxyproline scaffold became the V
+H L ligand in the first all small molecule
+V H L PROTACs, three years later, in two
+thousand fifteen.
+
+99
+00:08:38.825 --> 00:08:49.625
+That is when the peptide from EP26 finally
+got replaced, and the PROTAC became
+something a medicinal chemist could
+actually work with.
+
+100
+00:08:49.900 --> 00:08:52.800
+David: That is a good place to be honest
+about the limits.
+
+101
+00:08:53.975 --> 00:08:55.750
+What does this paper not show?
+
+102
+00:08:56.525 --> 00:08:57.075
+Alex: Three things.
+
+103
+00:08:57.650 --> 00:09:00.650
+First, there is no cell data here at all.
+
+104
+00:09:01.275 --> 00:09:07.900
+Everything is in vitro: binding assays, N
+M R, calorimetry, and the crystal
+structure.
+
+105
+00:09:07.900 --> 00:09:15.150
+The authors say the compounds have the
+potential to become cell penetrant probes,
+but they do not show it yet.
+
+106
+00:09:16.000 --> 00:09:18.575
+Second, the affinity is still modest.
+
+107
+00:09:20.375 --> 00:09:30.900
+Four point one micromolar is about five
+times weaker than the peptide it replaces,
+and about thirty times weaker by K D. It
+is a starting point, not a drug.
+
+108
+00:09:31.750 --> 00:09:37.350
+Third, the paper does not show that
+blocking V H L in a living animal raises
+erythropoietin.
+
+109
+00:09:39.250 --> 00:09:41.700
+That is the promise, not yet the proof.
+
+110
+00:09:41.700 --> 00:09:44.100
+David: So where does this leave the
+series?
+
+111
+00:09:44.925 --> 00:09:45.950
+Alex: The arc is clear.
+
+112
+00:09:47.450 --> 00:09:48.325
+Episode twenty-five stopped the
+proteasome.
+
+113
+00:09:50.475 --> 00:09:52.225
+Episode twenty-six aimed it, with a
+peptide.
+
+114
+00:09:52.900 --> 00:09:59.000
+This episode replaces the peptide with a
+small molecule, the first V H L ligand.
+
+115
+00:09:59.750 --> 00:10:02.500
+The PROTAC is no longer a peptide tool.
+
+116
+00:10:03.025 --> 00:10:04.525
+It is a chemistry program.
+
+117
+00:10:05.475 --> 00:10:06.250
+And one more thing.
+
+118
+00:10:07.275 --> 00:10:11.575
+The co-corresponding author here is
+Alessio Ciulli, at Cambridge.
+
+119
+00:10:12.300 --> 00:10:14.725
+He becomes the next series after Crews.
+
+120
+00:10:14.725 --> 00:10:18.450
+David: Next time, we stay with the small
+molecule idea.
+
+121
+00:10:21.350 --> 00:10:23.600
+HaloPROTACs, a general way to test any
+target.
+
+122
+00:10:24.700 --> 00:10:29.250
+You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+123
+00:10:29.950 --> 00:10:30.900
+See you next time.
