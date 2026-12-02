@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP28 | ACS Chem Biol | Craig M. Crews: HaloPROTACs: Degrading Any Protein You Can Tag</title>
+      <description><![CDATA[EP27 gave the field a small-molecule VHL ligand. This 2015 ACS Chemical Biology paper shows what to build with it: a PROTAC that deletes any protein you can fuse to a HaloTag. HaloTag7, a modified bacterial dehalogenase, grabs hexyl chloride tags covalently and irreversibly, so a chloroalkane linked to the VHL ligand drags any HaloTag fusion to the proteasome. Ten HaloPROTACs were made, testing two linker positions on the VHL ligand. The phenol-linked HaloPROTAC3 was the star: 90% degradation of GFP-HaloTag7 at 625 nanomolar, a DC50 of 19 nanomolar, one of the most potent PROTACs described to date. Linker length mattered — short linkers failed, long linkers hooked, the intermediate length showed almost no hook effect — and so did the VHL grip: the mirror-image ent-HaloPROTAC bound nothing and degraded nothing, while five mirror-image controls, excess VHL ligand VL285, and the proteasome blocker epoxomicin (from EP25) all confirmed the mechanism. HaloPROTAC3 beat the old hydrophobic tag HyT36 on both potency and extent, worked in 4 to 8 hours, reversed on washout, left HIF untouched, and knocked down nearly all of two real kinases, ERK1 and MEK1, at 500 nanomolar. With HaloTag fusions for 20,000 human genes commercially available, the paper turned the PROTAC from a parlor trick into a general tool for biology.
+
+Paper: Buckley, D. L. et al. "HaloPROTACs: Use of Small Molecule PROTACs to Induce Degradation of HaloTag Fusion Proteins." ACS Chemical Biology 10, 1831–1837 (2015). DOI: 10.1021/acschembio.5b00442]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP28-0.8X.mp3" length="2673197" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP28-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP28-0.8X.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 16:37:31 +0800</pubDate>
+      <itunes:duration>11:08</itunes:duration>
+      <itunes:episode>28</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP27 | JACS | Craig M. Crews: A Small Molecule for VHL: The Ligand That Made PROTACs Drug-Like</title>
       <description><![CDATA[EP26's PROTACs worked in living cells, but their E3 end was a peptide: seven amino acids from HIF-1-alpha that the cell first had to hydroxylate, plus an eight-arginine tail to drag it through the membrane. This 2012 JACS paper replaces that peptide with a small molecule. Starting from hydroxyproline, the single amino acid VHL recognizes on HIF-1-alpha, Crews's group and Alessio Ciulli at Cambridge designed a ligand with an isoxazole ring reaching a pocket water and a benzyl group stacked on tyrosine 98. A solid-phase synthesis walked the structure-activity relationship: para substitution wins, electron-poor rings beat electron-rich ones, and compound 15 lands at 4.1 micromolar, about thirty times better than the first hit. A 2.9-angstrom crystal structure shows it sitting exactly where HIF-1-alpha sits, repeating the peptide's interactions atom for atom. The paper's own goal was a hypoxia mimic to raise erythropoietin for anemia and ischemia, and it never mentions PROTACs — the PROTAC connection came three years later, when this hydroxyproline scaffold became the VHL ligand in the first all-small-molecule VHL PROTACs. One honest limit: there is no cell data here at all. EP25 stopped the machine, EP26 aimed it with a peptide, EP27 replaces the peptide with a small molecule.
 

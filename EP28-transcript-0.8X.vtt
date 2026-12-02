@@ -1,0 +1,664 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.700
+David: Welcome to LitShare.
+
+2
+00:00:02.300 --> 00:00:05.175
+This is Protein Degradation English
+Corner.
+
+3
+00:00:05.238 --> 00:00:06.488
+Episode twenty-eight.
+
+4
+00:00:08.650 --> 00:00:12.300
+A C S Chemical Biology, Craig M. Crews.
+
+5
+00:00:13.975 --> 00:00:16.800
+Our story today is halo protacs.
+
+6
+00:00:18.575 --> 00:00:21.250
+Degrading any protein you can tag.
+
+7
+00:00:22.300 --> 00:00:23.800
+Alex: Let us set the scene.
+
+8
+00:00:25.550 --> 00:00:27.100
+Episode twenty-five stopped the
+proteasome.
+
+9
+00:00:28.900 --> 00:00:32.650
+Episode twenty-six aimed it, with a
+peptide, inside living cells.
+
+10
+00:00:34.975 --> 00:00:42.900
+Episode twenty-seven replaced that peptide
+with a small molecule that binds V H L.
+This paper asks the next question.
+
+11
+00:00:43.725 --> 00:00:49.350
+Now that you have a small molecule V H L
+ligand, what do you build with it?
+
+12
+00:00:49.800 --> 00:00:52.150
+David: And the answer is a tool, not a
+drug.
+
+13
+00:00:52.875 --> 00:00:56.350
+A PROTAC that can delete any protein you
+can tag.
+
+14
+00:00:57.100 --> 00:00:57.550
+Alex: Exactly.
+
+15
+00:00:58.200 --> 00:00:59.250
+First, the problem.
+
+16
+00:01:02.075 --> 00:01:04.225
+By two thousand fifteen, PROTACs worked,
+but they were hard to use.
+
+17
+00:01:04.600 --> 00:01:07.800
+The E3 end was usually a large peptide.
+
+18
+00:01:08.500 --> 00:01:11.875
+Small molecule attempts existed, but they
+were weak.
+
+19
+00:01:12.750 --> 00:01:18.950
+A nutlin based PROTAC degraded the
+androgen receptor, but less well than the
+peptide versions.
+
+20
+00:01:19.775 --> 00:01:33.850
+A bestatin based PROTAC recruited a
+different ligase, c I A P one, but
+bestatin also blocks aminopeptidases, and
+I A P ligands often destroy the ligase
+itself.
+
+21
+00:01:34.750 --> 00:01:39.800
+And most PROTACs needed more than ten
+micromolar to reach full knockdown.
+
+22
+00:01:39.800 --> 00:01:41.650
+That is not a tool.
+
+23
+00:01:42.200 --> 00:01:43.150
+That is a chore.
+
+24
+00:01:43.950 --> 00:01:45.775
+David: So the team changed the question.
+
+25
+00:01:46.550 --> 00:01:52.000
+Instead of finding a ligand for every
+target, why not give the target a handle?
+
+26
+00:01:52.725 --> 00:01:53.750
+Alex: That is the idea.
+
+27
+00:01:54.900 --> 00:02:01.525
+The handle is HaloTag seven, a protein tag
+built from a modified bacterial
+dehalogenase.
+
+28
+00:02:02.025 --> 00:02:07.425
+It grabs a hexyl chloride tag and holds on
+covalently, irreversibly.
+
+29
+00:02:08.525 --> 00:02:14.475
+Labs already fuse HaloTag seven to
+proteins to label them and watch them
+under a microscope.
+
+30
+00:02:15.125 --> 00:02:18.000
+So the team built a molecule with two
+ends.
+
+31
+00:02:18.600 --> 00:02:22.375
+One end is a chloroalkane, which the
+HaloTag grabs.
+
+32
+00:02:23.125 --> 00:02:28.250
+The other end is the small molecule V H L
+ligand from the last episode.
+
+33
+00:02:29.125 --> 00:02:34.725
+Link them, and any HaloTag fusion protein
+gets dragged to V H L and the proteasome.
+
+34
+00:02:36.100 --> 00:02:41.050
+David: A universal delete button, as long
+as you can fuse the tag to your protein.
+
+35
+00:02:41.800 --> 00:02:43.500
+What did they build first?
+
+36
+00:02:44.325 --> 00:02:47.700
+Alex: Ten versions, called HaloPROTAC one
+through ten.
+
+37
+00:02:49.100 --> 00:02:54.075
+The first question was where to attach the
+linker on the V H L ligand.
+
+38
+00:02:54.700 --> 00:02:55.450
+Two positions.
+
+39
+00:02:56.175 --> 00:03:00.875
+The amide position, which the old peptide
+PROTACs used, gave HaloPROTAC one and two.
+
+40
+00:03:03.825 --> 00:03:07.150
+The phenol position, off the phenyl ring,
+gave HaloPROTAC three and four.
+
+41
+00:03:09.975 --> 00:03:18.325
+David: And the test protein was G F P
+fused to HaloTag seven, in human kidney
+cells, measured by flow cytometry.
+
+42
+00:03:19.000 --> 00:03:19.875
+What happened?
+
+43
+00:03:21.125 --> 00:03:28.150
+Alex: HaloPROTAC one, the short amide
+version, did almost nothing, less than
+twenty percent degradation in twenty-four
+hours.
+
+44
+00:03:29.275 --> 00:03:35.525
+HaloPROTAC two, the longer amide version,
+reached about seventy percent at two point
+five micromolar.
+
+45
+00:03:36.175 --> 00:03:39.675
+But at higher doses it got worse, the
+classic hook effect.
+
+46
+00:03:40.400 --> 00:03:45.175
+Too much PROTAC makes two separate pairs
+instead of one three way complex.
+
+47
+00:03:45.525 --> 00:03:47.225
+David: Then the phenol versions.
+
+48
+00:03:48.900 --> 00:03:50.375
+Alex: HaloPROTAC three was the star.
+
+49
+00:03:50.775 --> 00:03:54.875
+Ninety percent degradation at six hundred
+twenty-five nanomolar.
+
+50
+00:03:54.875 --> 00:04:01.325
+Its D C fifty, the dose for half maximal
+degradation, was nineteen nanomolar.
+
+51
+00:04:01.775 --> 00:04:05.825
+The paper calls it one of the most potent
+PROTACs described to date.
+
+52
+00:04:06.900 --> 00:04:12.125
+HaloPROTAC four was also good, over
+seventy percent, but three was the best.
+
+53
+00:04:12.188 --> 00:04:13.500
+David: Why did three win?
+
+54
+00:04:13.525 --> 00:04:15.850
+The linker?
+
+55
+00:04:17.400 --> 00:04:18.625
+Alex: The linker, and the V H L grip.
+
+56
+00:04:19.275 --> 00:04:20.775
+The team made shorter versions, HaloPROTAC
+five, six and seven.
+
+57
+00:04:25.250 --> 00:04:26.925
+All three did almost nothing, less than
+twenty percent.
+
+58
+00:04:28.200 --> 00:04:32.450
+A short linker probably cannot reach both
+proteins at once.
+
+59
+00:04:33.200 --> 00:04:38.875
+Longer versions, four and eight, worked,
+but they showed the hook effect at high
+doses.
+
+60
+00:04:39.750 --> 00:04:44.250
+Three had the middle length, and it showed
+almost no hook effect at all.
+
+61
+00:04:45.000 --> 00:04:52.125
+The authors suggest it may bind with
+positive cooperativity, the two proteins
+helping each other hold on.
+
+62
+00:04:52.400 --> 00:04:54.375
+David: And the V H L grip itself.
+
+63
+00:04:55.000 --> 00:04:57.075
+How tight is it, and does it matter?
+
+64
+00:04:58.925 --> 00:05:05.500
+Alex: HaloPROTAC three binds V H L with an
+I C fifty of zero point five four
+micromolar.
+
+65
+00:05:05.975 --> 00:05:17.825
+When the team swapped the valine
+isoindolinone part for a weaker isoxazole,
+in HaloPROTAC nine, V H L binding fell and
+degradation fell to forty-five percent.
+
+66
+00:05:19.525 --> 00:05:29.175
+A smaller change, HaloPROTAC ten, kept
+full degradation but its D C fifty slipped
+to thirty-six nanomolar.
+
+67
+00:05:29.175 --> 00:05:40.400
+And the mirror image, ent HaloPROTAC, with
+D hydroxyproline and D valine, could not
+bind V H L at all, and degraded nothing.
+
+68
+00:05:41.000 --> 00:05:43.475
+David: That mirror image is a beautiful
+control.
+
+69
+00:05:44.025 --> 00:05:48.875
+Same size, same greasiness, same ability
+to cross membranes.
+
+70
+00:05:49.475 --> 00:05:50.975
+Only the shape is flipped.
+
+71
+00:05:51.650 --> 00:05:55.900
+If it does nothing, the effect must come
+from V H L binding.
+
+72
+00:05:56.650 --> 00:06:01.700
+Alex: They made five mirror image
+versions, with both linker positions and
+several lengths.
+
+73
+00:06:02.750 --> 00:06:04.400
+None of them degraded anything.
+
+74
+00:06:04.400 --> 00:06:08.900
+That is strong evidence the mechanism is V
+H L dependent.
+
+75
+00:06:09.250 --> 00:06:10.700
+David: What else did they check?
+
+76
+00:06:11.400 --> 00:06:12.600
+Alex: Three competition tests.
+
+77
+00:06:13.125 --> 00:06:43.075
+First, excess mirror image HaloPROTAC
+three blocked the real one, because it
+still grabs the HaloTag but cannot recruit
+V H L. Second, excess V L two eighty five,
+the bare V H L ligand itself, cut
+degradation in half, because it competes
+for V H L. Third, epoxomicin, the
+proteasome blocker from episode twenty-
+five, at three hundred nanomolar, stopped
+degradation completely.
+
+78
+00:06:43.625 --> 00:06:48.650
+So the protein goes through V H L and the
+proteasome, exactly as designed.
+
+79
+00:06:49.200 --> 00:06:56.500
+David: How does HaloPROTAC three compare
+with the old way of deleting HaloTag
+fusions, the hydrophobic tags?
+
+80
+00:06:57.125 --> 00:07:01.400
+Alex: The best hydrophobic tag was called
+H Y T thirty six.
+
+81
+00:07:02.700 --> 00:07:05.125
+HaloPROTAC three beats it on both numbers.
+
+82
+00:07:05.900 --> 00:07:08.250
+D C fifty of nineteen nanomolar against
+one hundred thirty-four.
+
+83
+00:07:10.875 --> 00:07:12.050
+Maximum degradation of ninety percent
+against fifty-six.
+
+84
+00:07:14.650 --> 00:07:17.075
+And the kinetics are practical.
+
+85
+00:07:17.750 --> 00:07:20.925
+Half the protein is gone between four and
+eight hours.
+
+86
+00:07:21.575 --> 00:07:23.075
+David: Can you undo it?
+
+87
+00:07:23.675 --> 00:07:24.025
+Alex: Yes.
+
+88
+00:07:24.800 --> 00:07:31.575
+Treat for twenty-four hours, wash the
+compound out, wait another twenty-four
+hours, and the protein comes back.
+
+89
+00:07:32.275 --> 00:07:34.975
+That reversibility is what makes it a
+tool.
+
+90
+00:07:35.625 --> 00:07:39.250
+You delete the protein, watch what breaks,
+then let it return.
+
+91
+00:07:40.050 --> 00:07:51.425
+The compound also showed low toxicity, and
+it did not disturb H I F, the natural
+target of V H L. So it does not mess with
+the cell's own oxygen sensing.
+
+92
+00:07:52.150 --> 00:07:53.825
+David: G F P is a model.
+
+93
+00:07:54.500 --> 00:07:56.225
+Does it work on real proteins?
+
+94
+00:07:57.075 --> 00:08:07.300
+Alex: The team tested two kinases from the
+M A P K pathway, E R K one and M E K one,
+each fused to HaloTag seven.
+
+95
+00:08:09.075 --> 00:08:14.100
+At five hundred nanomolar, HaloPROTAC
+three knocked down nearly all of both.
+
+96
+00:08:14.925 --> 00:08:24.525
+That matters, because the M A P K pathway
+drives many cancers, and these are real
+signaling proteins, not just a glowing
+marker.
+
+97
+00:08:25.425 --> 00:08:31.400
+The authors conclude the method looks
+general for HaloTag seven fusions in the
+cytosol.
+
+98
+00:08:31.675 --> 00:08:33.525
+David: And the scale of this.
+
+99
+00:08:33.925 --> 00:08:36.225
+How many proteins could you do this to?
+
+100
+00:08:36.850 --> 00:08:42.800
+Alex: Plasmids with HaloTag seven fused to
+twenty thousand human genes are
+commercially available.
+
+101
+00:08:43.350 --> 00:08:49.175
+So in principle, you could screen
+degradation across a large part of the
+proteome.
+
+102
+00:08:49.750 --> 00:08:56.100
+The paper compares this with the Shield
+one system from the Wandless lab, the
+standard tool at the time.
+
+103
+00:08:57.475 --> 00:09:01.175
+Shield one stabilizes a mutant F K B P
+twelve fusion.
+
+104
+00:09:01.850 --> 00:09:03.900
+Take it away, the protein degrades.
+
+105
+00:09:05.950 --> 00:09:06.950
+HaloPROTAC does the opposite.
+
+106
+00:09:07.600 --> 00:09:09.850
+Add the compound, the protein degrades.
+
+107
+00:09:10.625 --> 00:09:14.975
+Two opposite directions, so the two tools
+complement each other.
+
+108
+00:09:15.400 --> 00:09:16.400
+David: What are the limits?
+
+109
+00:09:17.525 --> 00:09:18.075
+Be honest.
+
+110
+00:09:19.025 --> 00:09:19.400
+Alex: Three.
+
+111
+00:09:20.075 --> 00:09:23.700
+First, a fusion protein is not the natural
+protein.
+
+112
+00:09:24.350 --> 00:09:32.000
+To study the real protein, you would need
+to remove the natural copy, or use a
+mutant that only the fusion can rescue.
+
+113
+00:09:32.950 --> 00:09:36.450
+Second, only cytosolic proteins were
+tested.
+
+114
+00:09:37.250 --> 00:09:39.700
+Third, everything here is in cells.
+
+115
+00:09:40.312 --> 00:09:41.550
+No animal data.
+
+116
+00:09:42.175 --> 00:09:44.900
+This is a tool paper, not a drug paper.
+
+117
+00:09:45.875 --> 00:09:47.775
+David: The paper ends with a line I like.
+
+118
+00:09:48.500 --> 00:09:58.450
+It says these molecules help move the
+field from a parlor trick into the realm
+of useful chemical probes, and possibly
+therapeutics.
+
+119
+00:09:59.100 --> 00:10:00.250
+What does that mean?
+
+120
+00:10:01.450 --> 00:10:06.675
+Alex: A parlor trick is something that
+works once, on stage, under perfect
+conditions.
+
+121
+00:10:07.375 --> 00:10:11.000
+A tool works every day, on any protein, in
+any lab.
+
+122
+00:10:13.475 --> 00:10:15.475
+By two thousand fifteen, the PROTAC had
+proved it could work.
+
+123
+00:10:15.475 --> 00:10:18.050
+This paper proved it could be useful.
+
+124
+00:10:18.600 --> 00:10:20.025
+And the idea lived on.
+
+125
+00:10:20.750 --> 00:10:29.450
+Three years later, a different tag and
+ligand pair, called d tag, used the same
+logic and became a standard tool in its
+own right.
+
+126
+00:10:30.125 --> 00:10:31.650
+But that is a later story.
+
+127
+00:10:32.325 --> 00:10:34.425
+David: So the arc of this series so far.
+
+128
+00:10:36.250 --> 00:10:37.400
+Episode twenty-five stopped the machine.
+
+129
+00:10:39.700 --> 00:10:41.400
+Episode twenty-six aimed it with a
+peptide.
+
+130
+00:10:43.800 --> 00:10:46.000
+Episode twenty-seven gave it a small
+molecule handle.
+
+131
+00:10:48.425 --> 00:10:52.575
+Episode twenty-eight turned that handle
+into a delete button for any tagged
+protein.
+
+132
+00:10:53.475 --> 00:10:58.975
+Next time, the PROTAC goes back into
+animals, and this time it works.
+
+133
+00:11:00.225 --> 00:11:05.300
+You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+134
+00:11:06.125 --> 00:11:07.200
+See you next time.
