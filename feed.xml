@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP34 | ChemMedChem | Alessio Ciulli: Macrocyclic Peptides: Reading Protein Surfaces</title>
+      <description><![CDATA[A change of pace in the Ciulli series, and a step back to first principles. After MZ1, a degrader that removes BRD4 selectively, this 2016 review by Teresa Cardote and Alessio Ciulli asks a more basic question: how do you grab a protein in the first place? Protein–protein interactions happen on broad, flat surfaces with no deep pocket, so small molecules slide off. Peptides can copy the shape of an interface, but linear peptides are fragile — cut up by proteases, unable to cross membranes, cleared fast. The fix is to close the loop. This episode walks the families of cyclic and macrocyclic peptides: head-to-tail rings, including cyclo-CLLFVY, found from a library of 3.2 million rings, which breaks HIF-1 apart while leaving HIF-2 alone; side-chain bridges that lock a peptide into an alpha helix; organopeptide hybrids and display methods that found sub-nanomolar binders for the E3 ligase E6AP; bicyclic peptides, including UK18, a 53-nanomolar uPA inhibitor found from four billion candidates that looks like a small antibody; grafted cyclotides; and photoswitchable peptides that answer to light. The degrader connection runs through the whole episode: the VHL ligand in MZ1 began as a piece of HIF-1alpha, and every PROTAC starts with a binder. The limits are stated plainly: mostly in vitro, few animal data, and in 2016 no macrocyclic peptide PPI inhibitor had reached the clinic. The binder chapter of the Ciulli series: before you can degrade a protein, you have to hold it.
+
+Paper: Cardote, T. A. F. & Ciulli, A. "Cyclic and Macrocyclic Peptides as Chemical Tools To Recognise Protein Surfaces and Probe Protein–Protein Interactions." ChemMedChem 11, 787–794 (2016). DOI: 10.1002/cmdc.201500450]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP34-0.8X.mp3" length="2621357" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP34-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP34-0.8X.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 18:25:26 +0800</pubDate>
+      <itunes:duration>10:55</itunes:duration>
+      <itunes:episode>34</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP33 | ACS Chem Biol | Alessio Ciulli: MZ1: The PROTAC That Degrades BRD4, Not Its Cousins</title>
       <description><![CDATA[The opening episode of the Ciulli series, and the paper that made PROTACs selective. JQ1 blocks all three BET bromodomain proteins — BRD2, BRD3 and BRD4 — with about the same strength, yet MZ1, a PROTAC built from JQ1 plus the VHL ligand VHL-1, degrades BRD4 selectively over its cousins. At one micromolar for twenty-four hours, BRD4 is gone completely while BRD2 and BRD3 are only partly removed, and the preference is clearest at low doses, between 0.1 and 0.5 micromolar. The surprise is that binding cannot explain it: by ITC, MZ1 grips all three bromodomains about equally, at 115 to 382 nanomolar. The selectivity must live downstream, in the ternary complex — an idea the authors state but do not prove, leaving the molecular basis open. The controls are thorough: the inactive epimer cisMZ1 does nothing, the proteasome blocker MG132 stops the degradation, VHL levels stay flat, HIF-1alpha is not stabilised even at ten micromolar, and the effect lasts long after washout. The gene fingerprint confirms the selectivity: MZ1 matches JQ1 on the BRD4-driven genes MYC, P21 and AREG, but barely moves FAS, TYRO3 and FGFR1, because FAS is a BRD2 gene. Crews showed PROTACs work; Ciulli shows they can be picky. The structure that explains it comes later in this series.
 

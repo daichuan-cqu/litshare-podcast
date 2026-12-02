@@ -1,0 +1,757 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.875
+David: Welcome to LitShare.
+
+2
+00:00:01.938 --> 00:00:03.188
+Episode thirty four.
+
+3
+00:00:04.025 --> 00:00:05.450
+Chem Med Chem.
+
+4
+00:00:06.250 --> 00:00:06.700
+Alessio Ciulli.
+
+5
+00:00:08.025 --> 00:00:09.550
+Macrocyclic peptides.
+
+6
+00:00:10.100 --> 00:00:11.550
+Reading protein surfaces.
+
+7
+00:00:12.500 --> 00:00:14.975
+Alex: Last time we met M Z one.
+
+8
+00:00:15.425 --> 00:00:20.350
+It is a P R O T A C. It removes B R D four
+and leaves its cousins alone.
+
+9
+00:00:21.100 --> 00:00:23.150
+This time we step back one level.
+
+10
+00:00:23.900 --> 00:00:27.150
+Before you can degrade a protein, you have
+to grab it.
+
+11
+00:00:27.500 --> 00:00:29.500
+And grabbing a protein is hard.
+
+12
+00:00:30.225 --> 00:00:31.100
+David: Why is it hard?
+
+13
+00:00:31.625 --> 00:00:33.200
+Most drugs fit into a pocket.
+
+14
+00:00:34.050 --> 00:00:35.500
+Enzymes have pockets.
+
+15
+00:00:36.225 --> 00:00:37.500
+Receptors have pockets.
+
+16
+00:00:38.150 --> 00:00:40.925
+But protein protein interactions do not.
+
+17
+00:00:41.900 --> 00:00:45.175
+Two proteins meet on a broad flat surface.
+
+18
+00:00:45.850 --> 00:00:47.750
+There is no pocket to sit in.
+
+19
+00:00:48.925 --> 00:00:51.600
+Alex: That is the problem this review
+starts with.
+
+20
+00:00:52.200 --> 00:00:55.750
+These interactions control almost
+everything in the cell.
+
+21
+00:00:57.075 --> 00:00:58.250
+Each one could be a drug target.
+
+22
+00:00:58.875 --> 00:01:01.175
+But the surface is flat and wide.
+
+23
+00:01:01.900 --> 00:01:03.900
+Small molecules slide off.
+
+24
+00:01:04.450 --> 00:01:06.275
+David: Peptides should be the answer.
+
+25
+00:01:06.875 --> 00:01:08.275
+They are pieces of protein.
+
+26
+00:01:08.975 --> 00:01:11.325
+They can copy the shape of an interface.
+
+27
+00:01:12.100 --> 00:01:12.775
+Alex: They can.
+
+28
+00:01:13.325 --> 00:01:15.650
+But a linear peptide is fragile.
+
+29
+00:01:16.300 --> 00:01:18.175
+Enzymes in the blood cut it up.
+
+30
+00:01:18.800 --> 00:01:20.750
+It cannot cross the cell membrane.
+
+31
+00:01:21.475 --> 00:01:23.600
+The liver and kidneys clear it fast.
+
+32
+00:01:24.250 --> 00:01:25.900
+David: The fix is to close the loop.
+
+33
+00:01:26.550 --> 00:01:27.900
+Tie the two ends together.
+
+34
+00:01:28.500 --> 00:01:29.100
+Make a ring.
+
+35
+00:01:29.775 --> 00:01:30.225
+Alex: Exactly.
+
+36
+00:01:32.000 --> 00:01:34.100
+Cyclisation locks the peptide into one
+shape.
+
+37
+00:01:34.750 --> 00:01:38.050
+A locked shape binds better and hides the
+ends from proteases.
+
+38
+00:01:39.500 --> 00:01:50.275
+This review, from Teresa Cardote and
+Alessio Ciulli at Dundee, walks through
+the families of cyclic peptides built to
+read protein surfaces.
+
+39
+00:01:50.475 --> 00:01:52.425
+David: Start with the simplest ring.
+
+40
+00:01:53.075 --> 00:01:53.775
+Head to tail.
+
+41
+00:01:54.525 --> 00:02:01.525
+Alex: The classic proof is the R G D
+peptide, a three amino acid motif that
+binds integrins.
+
+42
+00:02:02.950 --> 00:02:06.750
+Cyclising it made it more stable and more
+potent than the linear version.
+
+43
+00:02:07.425 --> 00:02:08.900
+A ring beats a string.
+
+44
+00:02:09.725 --> 00:02:11.550
+David: How do you find these rings?
+
+45
+00:02:12.725 --> 00:02:13.675
+Alex: You screen them.
+
+46
+00:02:14.400 --> 00:02:21.150
+Libraries made by phage display and by S I
+C L O P P S let bacteria build the cyclic
+peptide inside the cell.
+
+47
+00:02:21.588 --> 00:02:24.450
+You can screen millions of rings at once.
+
+48
+00:02:24.800 --> 00:02:26.025
+David: Give me an example.
+
+49
+00:02:26.800 --> 00:02:31.100
+Alex: The Tavassoli group screened three
+point two million cyclic peptides.
+
+50
+00:02:31.525 --> 00:02:39.100
+They wanted something that breaks the H I
+F one complex, a transcription factor that
+turns on when oxygen is low.
+
+51
+00:02:39.950 --> 00:02:55.125
+The winner was a six amino acid ring
+called cyclo C L L F V Y. It binds the P A
+S B domain of H I F one alpha, breaks H I
+F one apart, and leaves H I F two alone.
+
+52
+00:02:55.550 --> 00:02:57.100
+David: That name should ring a bell.
+
+53
+00:02:58.850 --> 00:03:01.000
+H I F one alpha is the protein that V H L
+recognises.
+
+54
+00:03:02.500 --> 00:03:08.550
+The V H L ligand in M Z one started life
+as a piece of H I F one alpha.
+
+55
+00:03:09.275 --> 00:03:09.575
+Alex: Right.
+
+56
+00:03:10.025 --> 00:03:13.800
+The binder story and the degrader story
+are the same story.
+
+57
+00:03:14.450 --> 00:03:17.375
+The same group also found C P sixty one.
+
+58
+00:03:18.075 --> 00:03:26.950
+It breaks the dimer of a repressor called
+C t B P, at twenty micromolar in a test
+tube and fifty micromolar in cells.
+
+59
+00:03:27.525 --> 00:03:28.475
+David: What about Ras?
+
+60
+00:03:29.025 --> 00:03:32.200
+Ras is the classic undruggable protein.
+
+61
+00:03:32.750 --> 00:03:36.425
+Alex: A cyclic peptide blocked the Ras
+effector interaction.
+
+62
+00:03:36.925 --> 00:03:42.275
+The first version needed zero point eight
+three micromolar to cut activity in half.
+
+63
+00:03:42.950 --> 00:03:47.300
+The optimised version needed zero point
+one two micromolar.
+
+64
+00:03:47.800 --> 00:03:51.675
+It entered cells and pushed cancer cells
+into apoptosis.
+
+65
+00:03:52.050 --> 00:03:53.350
+David: So head to tail works.
+
+66
+00:03:54.275 --> 00:03:55.600
+What is the second family?
+
+67
+00:03:56.900 --> 00:03:57.175
+Alex: Side chain to side chain.
+
+68
+00:03:58.275 --> 00:04:01.375
+You bridge two side chains instead of
+joining the ends.
+
+69
+00:04:01.925 --> 00:04:04.675
+The most useful version is a lactam
+bridge.
+
+70
+00:04:05.175 --> 00:04:08.225
+It locks a short peptide into an alpha
+helix.
+
+71
+00:04:08.225 --> 00:04:10.325
+David: Why does a helix matter?
+
+72
+00:04:11.075 --> 00:04:13.150
+Alex: Because many protein interfaces are
+helices.
+
+73
+00:04:14.275 --> 00:04:20.275
+Hold a peptide in a helical shape and it
+presents its side chains the way the real
+protein does.
+
+74
+00:04:21.550 --> 00:04:34.450
+Mills and colleagues built lactam bridged
+helices that bind viral R N A. The
+tightest one bound with a K d of forty
+nanomolar, twenty five fold more specific
+than the linear peptide.
+
+75
+00:04:35.100 --> 00:04:36.650
+David: Any examples on proteins?
+
+76
+00:04:37.400 --> 00:04:42.150
+Alex: A disulfide linked cyclic peptide
+was built to bind the C B P bromodomain.
+
+77
+00:04:43.650 --> 00:04:51.700
+The best one bound at eight micromolar,
+twenty four fold better than the linear
+peptide taken from P fifty three.
+
+78
+00:04:52.775 --> 00:04:59.050
+The authors swapped the disulfide for a
+thioether link, worried it would break
+inside cells.
+
+79
+00:04:59.750 --> 00:05:01.300
+The ring kept its affinity.
+
+80
+00:05:02.375 --> 00:05:05.075
+David: There is also an E three ligase in
+this section.
+
+81
+00:05:05.700 --> 00:05:06.000
+Alex: Yes.
+
+82
+00:05:06.450 --> 00:05:11.675
+A cyclic peptide was built from an
+eighteen amino acid piece of P sixty
+three.
+
+83
+00:05:12.600 --> 00:05:20.700
+That piece carries a P P x Y motif, the
+signal that the HECT E three ligase Itch
+recognises.
+
+84
+00:05:23.050 --> 00:05:26.425
+Cyclising it made the peptide more stable
+and a better binder.
+
+85
+00:05:26.825 --> 00:05:30.225
+David: The third family mixes biology and
+chemistry.
+
+86
+00:05:31.000 --> 00:05:35.375
+Alex: Macrocyclic organopeptide hybrids,
+short name morphs.
+
+87
+00:05:36.500 --> 00:05:40.525
+Fasan and colleagues build them with
+inteins and amber stop codon suppression.
+
+88
+00:05:41.250 --> 00:05:47.625
+You get a peptide ring with a synthetic
+piece built in, seven hundred to eighteen
+hundred daltons.
+
+89
+00:05:47.925 --> 00:05:49.700
+David: What did they do with them?
+
+90
+00:05:50.325 --> 00:05:59.375
+Alex: They built morphs based on P M I, a
+twelve amino acid peptide that blocks H D
+M two, the ligase that destroys P fifty
+three.
+
+91
+00:06:00.175 --> 00:06:04.900
+The morphs inhibited that interaction at
+sub micromolar concentrations.
+
+92
+00:06:05.975 --> 00:06:07.650
+David: Display methods show up again here.
+
+93
+00:06:08.275 --> 00:06:08.550
+Alex: Yes.
+
+94
+00:06:09.050 --> 00:06:18.350
+One method is called R A P I D. It uses
+reprogrammed translation to make
+macrocyclic N methyl peptides.
+
+95
+00:06:19.100 --> 00:06:28.525
+Screening against E six A P, an E three
+ligase, gave binders from sub nanomolar to
+single digit nanomolar.
+
+96
+00:06:29.150 --> 00:06:32.825
+One of them blocks poly ubiquitination of
+substrates.
+
+97
+00:06:33.275 --> 00:06:35.675
+David: That is a degrader connection
+again.
+
+98
+00:06:36.550 --> 00:06:37.850
+Now the fourth family.
+
+99
+00:06:39.600 --> 00:06:40.350
+Bicyclic peptides.
+
+100
+00:06:40.925 --> 00:06:42.575
+Two loops, one scaffold.
+
+101
+00:06:43.475 --> 00:06:44.875
+Alex: This is the Heinis work.
+
+102
+00:06:45.225 --> 00:06:53.475
+The laboratory attaches a linear peptide
+to a chemical core called T B M B. Three
+cysteines grab the core.
+
+103
+00:06:54.100 --> 00:06:56.275
+You get two loops on a benzene hub.
+
+104
+00:06:56.675 --> 00:07:02.225
+And because the peptide is fused to a
+phage protein, you can screen billions of
+them.
+
+105
+00:07:02.650 --> 00:07:04.125
+David: How big are these libraries?
+
+106
+00:07:04.900 --> 00:07:09.475
+Alex: One screen tested four billion
+different bicyclic peptides.
+
+107
+00:07:10.025 --> 00:07:18.950
+The winner, called U K eighteen, blocks
+urokinase type plasminogen activator with
+a K i of fifty three nanomolar.
+
+108
+00:07:19.600 --> 00:07:20.650
+The peptide is under two kilodaltons.
+
+109
+00:07:22.975 --> 00:07:29.450
+The crystal structure shows it touching
+the protein over a large surface, with
+contacts from both loops.
+
+110
+00:07:30.225 --> 00:07:32.075
+It looks like a small antibody.
+
+111
+00:07:32.875 --> 00:07:35.725
+David: What else did bicyclic peptides
+reach?
+
+112
+00:07:36.375 --> 00:07:36.775
+Alex: Plasma kallikrein.
+
+113
+00:07:36.838 --> 00:07:38.088
+Coagulation factor twelve.
+
+114
+00:07:38.150 --> 00:07:39.400
+Her two.
+
+115
+00:07:39.462 --> 00:07:40.712
+Notch one.
+
+116
+00:07:42.850 --> 00:07:48.800
+And T N F alpha, where the best binder
+reached zero point four five micromolar.
+
+117
+00:07:49.750 --> 00:07:52.650
+Most of these peptides were stable in
+blood plasma.
+
+118
+00:07:53.550 --> 00:08:01.975
+One u P A inhibitor was linked to an
+albumin binding peptide, and its half life
+in mice stretched to about twenty four
+hours.
+
+119
+00:08:02.475 --> 00:08:05.750
+David: The fifth family uses natural
+scaffolds.
+
+120
+00:08:06.300 --> 00:08:07.575
+Alex: Grafted peptides.
+
+121
+00:08:08.550 --> 00:08:11.675
+Cyclotides are small disulfide rich
+proteins from plants.
+
+122
+00:08:12.175 --> 00:08:13.625
+They are tough and stable.
+
+123
+00:08:13.625 --> 00:08:17.550
+You graft a binding epitope onto the
+cyclotide loop.
+
+124
+00:08:18.325 --> 00:08:23.025
+One grafted cyclotide activated the P
+fifty three pathway in animals.
+
+125
+00:08:23.800 --> 00:08:27.975
+Another used a mini protein called Min
+twenty three as a scaffold.
+
+126
+00:08:28.775 --> 00:08:37.925
+It blocks the D L L four Notch one
+interaction with a K d of twenty two
+nanomolar and accumulates in tumour
+tissue.
+
+127
+00:08:38.750 --> 00:08:42.150
+David: And the last family answers to
+light.
+
+128
+00:08:43.225 --> 00:08:44.875
+Alex: Photoswitchable peptides.
+
+129
+00:08:45.475 --> 00:08:52.075
+An azobenzene cross linker called B S B B
+A changes shape when light hits it.
+
+130
+00:08:55.100 --> 00:08:56.050
+At three hundred eighty nanometres it
+bends one way.
+
+131
+00:08:58.625 --> 00:08:59.575
+At five hundred nanometres it bends back.
+
+132
+00:09:01.225 --> 00:09:07.875
+Nevola and colleagues built peptides that
+block A P two, a complex that pulls cargo
+into the cell.
+
+133
+00:09:08.875 --> 00:09:12.375
+The peptides are called T L one and T L
+two.
+
+134
+00:09:13.125 --> 00:09:16.025
+They switch the pathway on and off with
+light.
+
+135
+00:09:16.425 --> 00:09:18.050
+David: So what is still missing?
+
+136
+00:09:18.725 --> 00:09:20.300
+Alex: The biggest gap is the body.
+
+137
+00:09:20.925 --> 00:09:23.025
+Oral bioavailability is poor.
+
+138
+00:09:25.375 --> 00:09:27.675
+Pharmacokinetics and A D M E T properties
+are poor.
+
+139
+00:09:28.550 --> 00:09:30.250
+Peptides get cleared fast.
+
+140
+00:09:30.825 --> 00:09:32.650
+But the review points to fixes.
+
+141
+00:09:33.400 --> 00:09:36.750
+Replace alpha amino acids with beta
+residues.
+
+142
+00:09:36.750 --> 00:09:40.850
+Or attach a group that binds serum
+proteins reversibly.
+
+143
+00:09:41.525 --> 00:09:43.575
+Both extend lifetime in vivo.
+
+144
+00:09:44.225 --> 00:09:46.250
+David: Let us bring it back to our series.
+
+145
+00:09:47.200 --> 00:09:49.900
+Why does this review matter for degraders?
+
+146
+00:09:50.425 --> 00:09:53.125
+Alex: Because every degrader starts with a
+binder.
+
+147
+00:09:53.800 --> 00:09:56.450
+M Z one needed a V H L ligand.
+
+148
+00:09:56.800 --> 00:10:01.800
+That ligand came from a peptide, the H I F
+one alpha peptide.
+
+149
+00:10:02.450 --> 00:10:13.325
+The ternary complex, the cooperativity,
+the selectivity we will see in the next
+episode, all of it rests on binders that
+can read a flat protein surface.
+
+150
+00:10:13.725 --> 00:10:14.675
+David: And the limits?
+
+151
+00:10:15.600 --> 00:10:18.350
+Alex: Most of the examples here are in
+vitro.
+
+152
+00:10:18.925 --> 00:10:20.650
+Only a few have animal data.
+
+153
+00:10:21.350 --> 00:10:27.175
+And in twenty sixteen, no macrocyclic
+peptide P P I inhibitor had reached the
+clinic.
+
+154
+00:10:27.850 --> 00:10:30.350
+The review ends with cautious optimism.
+
+155
+00:10:31.075 --> 00:10:32.300
+The tools are getting better.
+
+156
+00:10:32.725 --> 00:10:34.525
+The understanding is getting deeper.
+
+157
+00:10:34.525 --> 00:10:36.325
+David: Next time we stay with Ciulli.
+
+158
+00:10:37.300 --> 00:10:38.475
+The ternary structure.
+
+159
+00:10:38.925 --> 00:10:44.700
+The crystal structure that shows M Z one
+holding B R D four and V H L together.
+
+160
+00:10:45.650 --> 00:10:46.550
+That is episode thirty five.
+
+161
+00:10:49.100 --> 00:10:53.475
+Alex: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+162
+00:10:53.900 --> 00:10:54.600
+See you next time.
