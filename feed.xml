@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP38 | JACS | Alessio Ciulli: Fluorinated Hydroxyprolines: Tuning the VHL Ligand</title>
+      <description><![CDATA[The ligand-chemistry chapter of the Ciulli series. Every degrader that works through VHL is built on one amino acid — hydroxyproline — and this 2018 paper asks whether that building block can be tuned, one atom at a time, by putting a fluorine next to the hydroxyl group. Testa and Ciulli at Dundee made all four diastereomers of 3-fluoro-4-hydroxyproline, measured how each one folds, and tested how VHL reads them. Fluorination flips the ring from its natural C4-exo pucker to C4-endo, yet the good epimer, (3R,4S)-F-Hyp, binds VHL as tightly as the natural peptide (12 nM vs 11 nM), because three new fluorine contacts pay back the cost of rearranging the ring — while the (3S,4S) epimer binds four times more weakly in peptides and seventeen times more weakly as a small-molecule ligand. Built into MZ1, both fluorinated degraders still degrade BRD4 selectively, and even the weak-binding epimer works at concentrations roughly a hundred-fold below its binary Kd — because degradation is not binding, it is the ternary complex. The lesson: tune the ligand, keep the complex.
+
+Paper: Testa, A., Lucas, X., Castro, G. V., Chan, K.-H., Wright, J. E., Runcie, A. C., Gadd, M. S., Harrison, W. T. A., Ko, E.-J., Fletcher, D., & Ciulli, A. "3-Fluoro-4-hydroxyprolines: Synthesis, Conformational Analysis, and Stereoselective Recognition by the VHL E3 Ubiquitin Ligase for Targeted Protein Degradation." Journal of the American Chemical Society 140, 9299–9313 (2018). DOI: 10.1021/jacs.8b05807]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP38-0.8X.mp3" length="2753261" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP38-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP38-0.8X.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 19:31:46 +0800</pubDate>
+      <itunes:duration>11:28</itunes:duration>
+      <itunes:episode>38</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP37 | Essays Biochem | Alessio Ciulli: Ternary Complexes: The New Dimension in Degrader Design</title>
       <description><![CDATA[The stock-taking chapter of the Ciulli series. After the MZ1 ternary structure and the Homo-PROTACs, this 2017 review by Scott Hughes and Alessio Ciulli asks what those structures teach us — and how they should change the way degraders are designed. The old way was binary: one drug, one pocket, the model behind the first structure-guided drugs. But many proteins have no pocket, and protein–protein interfaces are wide and flat. The alternative is to build an interaction instead of breaking one. Nature invented molecular glues first: cyclosporin A, rapamycin, and the plant hormone auxin all work by holding two proteins together. Thalidomide and its cousins do the same to cereblon, reshaping its surface so it grabs new proteins — IKZF1, IKZF3 and CK1α — as shown by two ternary crystal structures. PROTACs take the same logic in bivalent form, from the 2001 idea through peptide first-generation molecules to the small-molecule VHL ligands of 2012 and MZ1 in 2015. The review's central argument is that designers thought in binary terms for too long: better binary binding does not mean better degradation, and linker length alone can flip the result. The MZ1 ternary structure shows why — a bowl-shaped interface burying more than 2,600 square angstroms, a buried linker, and cooperativity that tracks selectivity, proven by a three-residue swap that flips cooperativity without touching binary affinity. The lesson is a design principle: design for the ternary complex, not just for binary affinity. A weak ligand can work if the complex is cooperative enough, and a promiscuous ligand can become selective.
 

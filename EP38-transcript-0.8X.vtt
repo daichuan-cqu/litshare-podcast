@@ -1,0 +1,719 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.775
+David: Welcome to LitShare.
+
+2
+00:00:01.838 --> 00:00:03.088
+Episode thirty eight.
+
+3
+00:00:03.150 --> 00:00:04.462
+J A C S, Alessio Ciulli.
+
+4
+00:00:08.000 --> 00:00:08.750
+Fluorinated hydroxyprolines.
+
+5
+00:00:10.275 --> 00:00:12.875
+Tuning the V H L ligand.
+
+6
+00:00:13.375 --> 00:00:18.675
+Alex: Every degrader that works through V
+H L is built on one amino acid.
+
+7
+00:00:20.075 --> 00:00:20.825
+Hydroxyproline.
+
+8
+00:00:22.600 --> 00:00:25.425
+V H L reads its shape the way a lock reads
+a key.
+
+9
+00:00:26.475 --> 00:00:29.100
+Today's paper asks a simple question.
+
+10
+00:00:30.125 --> 00:00:33.425
+Can you tune that key, one atom at a time?
+
+11
+00:00:34.150 --> 00:00:36.175
+David: And the atom is fluorine.
+
+12
+00:00:36.175 --> 00:00:37.275
+Alex: Yes.
+
+13
+00:00:37.875 --> 00:00:42.475
+One fluorine atom, placed next to the
+hydroxyl group on the proline ring.
+
+14
+00:00:43.150 --> 00:00:50.225
+The paper is from Andrea Testa and Alessio
+Ciulli at Dundee, in the Journal of the
+American Chemical Society, two thousand
+eighteen.
+
+15
+00:00:53.075 --> 00:01:01.975
+They made all four versions of the
+fluorinated amino acid, measured how each
+one folds, and tested how V H L reads
+them.
+
+16
+00:01:02.325 --> 00:01:03.225
+David: Start with the lock.
+
+17
+00:01:04.125 --> 00:01:06.550
+What does V H L actually recognise?
+
+18
+00:01:08.150 --> 00:01:09.225
+Alex: The shape of the ring.
+
+19
+00:01:10.150 --> 00:01:19.375
+Hydroxyproline sits in a pocket on V H L,
+and its hydroxyl group forms two hydrogen
+bonds, to a serine and a histidine.
+
+20
+00:01:20.000 --> 00:01:24.975
+But the bonds only line up if the five
+membered ring is puckered the right way.
+
+21
+00:01:25.725 --> 00:01:27.800
+The hydroxyl group points out.
+
+22
+00:01:28.500 --> 00:01:31.625
+Chemists call that the C four exo pucker.
+
+23
+00:01:32.100 --> 00:01:35.575
+The ring also has to hold its amide bond
+in the trans form.
+
+24
+00:01:37.175 --> 00:01:39.200
+Shape first, chemistry second.
+
+25
+00:01:39.700 --> 00:01:41.625
+David: And fluorine changes the shape.
+
+26
+00:01:42.350 --> 00:01:42.775
+Alex: Exactly.
+
+27
+00:01:43.750 --> 00:01:49.575
+Fluorine is the most electronegative
+element, and it is small, barely bigger
+than hydrogen.
+
+28
+00:01:50.375 --> 00:01:56.000
+But it pulls electrons toward itself, and
+that pull changes which pucker the ring
+prefers.
+
+29
+00:01:56.900 --> 00:01:58.250
+This is the gauche effect.
+
+30
+00:01:59.125 --> 00:02:02.400
+Natural hydroxyproline prefers the exo
+pucker.
+
+31
+00:02:03.150 --> 00:02:06.700
+Add a fluorine at the carbon next door,
+and the ring flips.
+
+32
+00:02:07.400 --> 00:02:11.125
+It now prefers the endo pucker, the wrong
+shape for V H L.
+
+33
+00:02:12.275 --> 00:02:16.125
+David: So on paper, fluorination should
+make binding worse.
+
+34
+00:02:16.950 --> 00:02:17.950
+Alex: That was the worry.
+
+35
+00:02:18.450 --> 00:02:20.275
+And the calculations confirmed it.
+
+36
+00:02:20.275 --> 00:02:23.050
+The team modeled all four versions.
+
+37
+00:02:24.050 --> 00:02:28.425
+For two of them, the ring sits in the endo
+pucker over ninety percent of the time.
+
+38
+00:02:28.750 --> 00:02:32.225
+David: So the ring is in the wrong shape
+most of the time.
+
+39
+00:02:33.125 --> 00:02:33.350
+Alex: Right.
+
+40
+00:02:33.825 --> 00:02:40.225
+The good news is that fluorine barely
+changes the hydroxyl group's ability to
+donate a hydrogen bond.
+
+41
+00:02:40.800 --> 00:02:42.750
+So the bonds themselves survive.
+
+42
+00:02:43.500 --> 00:02:44.900
+Only the shape is wrong.
+
+43
+00:02:45.600 --> 00:02:47.850
+David: Before the biology, the chemistry.
+
+44
+00:02:48.825 --> 00:02:50.800
+How do you even make these molecules?
+
+45
+00:02:51.600 --> 00:02:56.375
+Alex: From a simple starting material, a
+proline with a ketone at the four
+position.
+
+46
+00:02:56.375 --> 00:03:02.600
+The plan was to fluorinate next to the
+ketone, then reduce the ketone to the
+alcohol.
+
+47
+00:03:03.550 --> 00:03:05.000
+The first attempts failed.
+
+48
+00:03:05.675 --> 00:03:07.875
+The metal enolates gave nothing at all.
+
+49
+00:03:08.550 --> 00:03:16.075
+The trick that worked was to make a silyl
+enol ether, then treat it with
+Selectfluor, a fluorinating reagent.
+
+50
+00:03:17.200 --> 00:03:21.350
+That gave the fluorinated ketone in about
+fifty percent yield.
+
+51
+00:03:21.775 --> 00:03:23.800
+David: But scaling up was a problem.
+
+52
+00:03:24.425 --> 00:03:24.775
+Alex: Yes.
+
+53
+00:03:25.325 --> 00:03:28.525
+The batch reaction was unreliable at
+larger scale.
+
+54
+00:03:28.950 --> 00:03:30.675
+So the team moved it into flow.
+
+55
+00:03:30.675 --> 00:03:42.450
+Two streams, one with the silyl enol ether
+and one with Selectfluor, pumped through a
+ten milliliter reactor at fifty degrees,
+six and a half minutes inside.
+
+56
+00:03:43.175 --> 00:03:46.750
+That gave a steady fifty five percent
+yield, every time.
+
+57
+00:03:47.575 --> 00:03:56.275
+Then a simple borohydride reduction gave
+three of the four diastereomers, in fifty
+eight, thirty, and eleven percent yield.
+
+58
+00:03:57.050 --> 00:03:59.425
+A Mitsunobu inversion gave the fourth.
+
+59
+00:04:01.550 --> 00:04:02.375
+David: And a stereoselective route too.
+
+60
+00:04:03.125 --> 00:04:03.375
+Alex: Right.
+
+61
+00:04:03.775 --> 00:04:10.450
+With a bulky protecting group on the
+nitrogen, the fluorination gave a single
+diastereomer, fifty percent yield.
+
+62
+00:04:10.950 --> 00:04:18.200
+So the team had all four versions in hand,
+as protected amino acids ready to build
+into peptides and ligands.
+
+63
+00:04:18.650 --> 00:04:19.775
+David: Now the test.
+
+64
+00:04:20.550 --> 00:04:24.325
+Do these fluorinated amino acids still
+bind V H L?
+
+65
+00:04:24.950 --> 00:04:30.875
+Alex: They built them into a piece of H I
+F one alpha, the natural protein that V H
+L recognises.
+
+66
+00:04:32.325 --> 00:04:35.400
+The results were strikingly
+stereoselective.
+
+67
+00:04:35.400 --> 00:04:45.875
+The three R four S version bound with a K
+D of twelve nanomolar, essentially
+identical to the natural peptide at eleven
+nanomolar.
+
+68
+00:04:46.550 --> 00:04:52.625
+The three S four S version bound four
+times more weakly, fifty two nanomolar.
+
+69
+00:04:53.800 --> 00:04:57.950
+David: So one epimer is as good as nature,
+the other is four times worse.
+
+70
+00:04:58.900 --> 00:05:01.150
+Same atoms, different arrangement.
+
+71
+00:05:02.075 --> 00:05:02.925
+Alex: Exactly.
+
+72
+00:05:03.625 --> 00:05:05.800
+And the crystal structure explains why.
+
+73
+00:05:07.450 --> 00:05:13.250
+At one point eight angstrom resolution,
+the fluorinated peptide sits in V H L
+exactly like the natural one.
+
+74
+00:05:14.675 --> 00:05:18.025
+The hydroxyl group makes the same two
+hydrogen bonds.
+
+75
+00:05:18.750 --> 00:05:28.550
+And the fluorine makes three new close
+contacts, to a tryptophan, a serine, and a
+histidine carbonyl, each about three
+angstroms away.
+
+76
+00:05:29.000 --> 00:05:32.000
+David: But the ring prefers the wrong
+pucker in solution.
+
+77
+00:05:32.825 --> 00:05:34.100
+How does it bind at all?
+
+78
+00:05:34.875 --> 00:05:35.625
+Alex: It rearranges.
+
+79
+00:05:36.175 --> 00:05:42.975
+To bind, the ring has to flip from its
+preferred endo pucker to the exo pucker
+that V H L wants.
+
+80
+00:05:42.975 --> 00:05:44.675
+That costs energy.
+
+81
+00:05:47.775 --> 00:05:50.300
+But the new fluorine contacts pay it back.
+
+82
+00:05:50.925 --> 00:05:58.325
+The penalty and the payoff nearly cancel,
+which is why the good epimer binds as
+tightly as the natural peptide.
+
+83
+00:05:58.675 --> 00:06:04.000
+David: What about the small molecule
+ligands, the ones that go into degraders?
+
+84
+00:06:05.000 --> 00:06:06.450
+Alex: Same story, sharper.
+
+85
+00:06:07.225 --> 00:06:12.825
+The team replaced the hydroxyproline in
+the standard V H L ligand with each
+fluorinated version.
+
+86
+00:06:12.825 --> 00:06:23.525
+The three R four S ligand bound with a K D
+of two hundred forty four nanomolar,
+within two fold of the parent at one
+hundred eighty five nanomolar.
+
+87
+00:06:23.950 --> 00:06:30.925
+The three S four S ligand bound at three
+thousand eighty nanomolar, about seventeen
+times weaker.
+
+88
+00:06:31.425 --> 00:06:33.350
+David: Seventeen fold from flipping one
+stereocentre.
+
+89
+00:06:36.050 --> 00:06:36.525
+Alex: Yes.
+
+90
+00:06:37.225 --> 00:06:40.250
+And quantum calculations explain the
+split.
+
+91
+00:06:40.975 --> 00:06:51.575
+In the good epimer, the fluorine raises
+the electrostatic potential around the
+hydroxyl oxygen, which strengthens its
+hydrogen bond to the serine.
+
+92
+00:06:52.500 --> 00:06:59.600
+In the bad epimer, the fluorine creates an
+electron rich bump that clashes with a
+tyrosine in the pocket.
+
+93
+00:07:00.400 --> 00:07:05.000
+Same atom, opposite effects, depending on
+which side it points.
+
+94
+00:07:05.650 --> 00:07:07.975
+David: Did fluorination change anything
+else?
+
+95
+00:07:09.775 --> 00:07:10.350
+Permeability, stability?
+
+96
+00:07:11.050 --> 00:07:13.525
+Alex: A little, and in a useful direction.
+
+97
+00:07:14.325 --> 00:07:17.800
+Both fluorinated ligands are slightly more
+lipophilic.
+
+98
+00:07:18.075 --> 00:07:25.350
+And permeability was stereodependent, even
+though the two epimers have the same
+measured lipophilicity.
+
+99
+00:07:26.050 --> 00:07:31.325
+The good epimer crossed a membrane model
+about twice as fast as the parent ligand.
+
+100
+00:07:31.750 --> 00:07:36.150
+The good epimer was also more stable in
+liver microsomes.
+
+101
+00:07:36.975 --> 00:07:40.825
+Plasma stability stayed high, over three
+hours, for both.
+
+102
+00:07:41.575 --> 00:07:42.875
+David: Now the real test.
+
+103
+00:07:43.500 --> 00:07:46.575
+Put the fluorinated ligand into a
+degrader.
+
+104
+00:07:47.175 --> 00:07:56.450
+Alex: The team built two versions of M Z
+one, the B R D four degrader from episode
+thirty three, each with one fluorinated
+epimer.
+
+105
+00:07:56.450 --> 00:08:02.075
+The good epimer bound V H L at two hundred
+forty nine nanomolar.
+
+106
+00:08:02.625 --> 00:08:08.200
+The bad epimer at six hundred three
+nanomolar, two and a half times weaker.
+
+107
+00:08:09.100 --> 00:08:10.850
+But cooperativity survived.
+
+108
+00:08:11.550 --> 00:08:15.450
+Both degraders still bound the ternary
+complex cooperatively.
+
+109
+00:08:16.175 --> 00:08:22.425
+The alpha values were nine point five and
+fourteen point five, in line with the
+parent.
+
+110
+00:08:22.875 --> 00:08:24.050
+David: And degradation?
+
+111
+00:08:24.550 --> 00:08:37.025
+Alex: In cells, the good epimer degraded B
+R D four with a D C fifty between one and
+three nanomolar, and B R D two and three
+only at about ten nanomolar.
+
+112
+00:08:37.800 --> 00:08:51.275
+The bad epimer was weaker but still
+selective: B R D four at ten to thirty
+nanomolar, and B R D two and three only at
+the highest dose tested, about three
+micromolar.
+
+113
+00:08:51.825 --> 00:08:53.475
+David: That is the striking part.
+
+114
+00:08:54.175 --> 00:09:03.600
+The bad epimer binds V H L seventeen times
+more weakly, yet it still degrades B R D
+four at ten to thirty nanomolar.
+
+115
+00:09:04.125 --> 00:09:05.625
+Alex: That is the paper's headline.
+
+116
+00:09:05.625 --> 00:09:17.575
+Lose more than twenty fold of binding
+affinity at one end of a degrader, and you
+still get effective degradation, at
+concentrations roughly a hundred fold
+below the binding constant.
+
+117
+00:09:18.225 --> 00:09:20.525
+The ternary complex does the work.
+
+118
+00:09:21.125 --> 00:09:22.500
+Binding gets you in the door.
+
+119
+00:09:24.150 --> 00:09:26.075
+Cooperativity and the right geometry do
+the rest.
+
+120
+00:09:26.675 --> 00:09:30.000
+David: Does the weaker degrader still kill
+cancer cells?
+
+121
+00:09:30.725 --> 00:09:31.550
+Alex: Less well.
+
+122
+00:09:32.000 --> 00:09:38.575
+In a leukemia cell line, the good epimer
+was clearly antiproliferative, though
+weaker than the parent M Z one.
+
+123
+00:09:40.325 --> 00:09:42.625
+The bad epimer barely moved the cells.
+
+124
+00:09:43.350 --> 00:09:52.600
+And in a lung cancer colony assay, the
+good epimer and the parent wiped out
+colonies, while the bad epimer only slowed
+growth modestly.
+
+125
+00:09:53.250 --> 00:09:58.500
+So the difference in binding does show up
+in the end, just later than you might
+expect.
+
+126
+00:09:58.900 --> 00:09:59.900
+David: What are the limits?
+
+127
+00:10:00.725 --> 00:10:01.025
+Alex: Three.
+
+128
+00:10:01.625 --> 00:10:04.375
+First, everything here is binding and
+cells.
+
+129
+00:10:04.725 --> 00:10:05.700
+No animal data.
+
+130
+00:10:06.300 --> 00:10:19.150
+Second, the two other diastereomers, the
+ones with the hydroxyl group flipped, were
+never tested in peptides, because that
+hydroxyl stereochemistry is known not to
+fit the V H L pocket at all.
+
+131
+00:10:19.950 --> 00:10:22.325
+Third, fluorination costs binding.
+
+132
+00:10:22.925 --> 00:10:25.025
+It just costs less for the right epimer.
+
+133
+00:10:25.700 --> 00:10:28.525
+The lesson is not that fluorine makes a
+better ligand.
+
+134
+00:10:28.900 --> 00:10:35.775
+It is that you can tune the ligand without
+breaking the degrader, as long as the
+ternary complex still forms.
+
+135
+00:10:36.275 --> 00:10:37.400
+David: So what is the takeaway?
+
+136
+00:10:38.550 --> 00:10:44.800
+Alex: One fluorine atom, four
+stereoisomers, and a clean lesson in
+molecular recognition.
+
+137
+00:10:45.650 --> 00:10:47.325
+V H L reads shape first.
+
+138
+00:10:47.325 --> 00:10:53.775
+The right epimer keeps the shape and adds
+three new contacts, so it binds as well as
+nature.
+
+139
+00:10:54.575 --> 00:10:57.875
+The wrong epimer pays for the same atom
+with a clash.
+
+140
+00:10:58.400 --> 00:11:03.200
+And the degrader tolerates the loss,
+because degradation is not binding.
+
+141
+00:11:03.950 --> 00:11:08.275
+It is the ternary complex, the
+cooperativity, and the geometry.
+
+142
+00:11:09.275 --> 00:11:11.375
+Tune the ligand, keep the complex.
+
+143
+00:11:12.000 --> 00:11:13.400
+David: One sentence to remember.
+
+144
+00:11:13.950 --> 00:11:19.500
+A single fluorine can tune a degrader, but
+only if the stereochemistry is right.
+
+145
+00:11:20.550 --> 00:11:25.825
+You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+146
+00:11:26.500 --> 00:11:27.550
+See you next time.
