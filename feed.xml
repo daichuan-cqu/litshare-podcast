@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP39 | Bioorg Med Chem | Alessio Ciulli: Thioamides: Probing How VHL Reads Hydroxyproline</title>
+      <description><![CDATA[The ligand-chemistry chapter continues. After fluorinating the hydroxyproline ring in EP38, this 2018 paper from Pedro Soares, Xavier Lucas and Alessio Ciulli tunes the same key a different way: by swapping a single oxygen atom for sulfur. A thioamide is an amide bond with the carbonyl oxygen replaced by sulfur — a longer bond, a stronger hydrogen-bond donor, a weaker acceptor, and a better donor for the subtle n to pi star interaction that the crystal structure suggested between the two carbonyls flanking hydroxyproline. The team made four versions of one model ligand: the parent, a left-side swap, a right-side swap, and a double swap. Two assays agree: the left swap costs only about two-fold in affinity, the right swap costs ten- to twenty-fold, and the double swap is weakest of all. The surprise is that the n to pi star story does not explain it — the trans to cis ratios barely move and the small-model calculations get the trend backwards. The crystal structures give the answer: the binding mode is fully conserved, but the hydrogen bond to tyrosine 98 stretches from 2.52 angstroms to about 3.0 angstroms when the acceptor is sulfur, and modelling shows almost all of the lost affinity comes from destabilising that one residue. One atom, one bond, one clear lesson: VHL reads hydroxyproline through a single hydrogen bond to tyrosine 98.
+
+Paper: Soares, P., Lucas, X., & Ciulli, A. "Thioamide substitution to probe the hydroxyproline recognition of VHL ligands." Bioorganic & Medicinal Chemistry 26, 2992–2995 (2018). DOI: 10.1016/j.bmc.2018.03.034]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP39-0.8X.mp3" length="2327117" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP39-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP39-0.8X.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 19:41:15 +0800</pubDate>
+      <itunes:duration>9:42</itunes:duration>
+      <itunes:episode>39</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP38 | JACS | Alessio Ciulli: Fluorinated Hydroxyprolines: Tuning the VHL Ligand</title>
       <description><![CDATA[The ligand-chemistry chapter of the Ciulli series. Every degrader that works through VHL is built on one amino acid — hydroxyproline — and this 2018 paper asks whether that building block can be tuned, one atom at a time, by putting a fluorine next to the hydroxyl group. Testa and Ciulli at Dundee made all four diastereomers of 3-fluoro-4-hydroxyproline, measured how each one folds, and tested how VHL reads them. Fluorination flips the ring from its natural C4-exo pucker to C4-endo, yet the good epimer, (3R,4S)-F-Hyp, binds VHL as tightly as the natural peptide (12 nM vs 11 nM), because three new fluorine contacts pay back the cost of rearranging the ring — while the (3S,4S) epimer binds four times more weakly in peptides and seventeen times more weakly as a small-molecule ligand. Built into MZ1, both fluorinated degraders still degrade BRD4 selectively, and even the weak-binding epimer works at concentrations roughly a hundred-fold below its binary Kd — because degradation is not binding, it is the ternary complex. The lesson: tune the ligand, keep the complex.
 
