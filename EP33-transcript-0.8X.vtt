@@ -1,0 +1,769 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.900
+David: Welcome to LitShare.
+
+2
+00:00:01.963 --> 00:00:03.212
+Episode thirty three.
+
+3
+00:00:04.025 --> 00:00:05.900
+A C S Chemical Biology.
+
+4
+00:00:06.675 --> 00:00:07.525
+Alessio Ciulli.
+
+5
+00:00:08.650 --> 00:00:09.525
+M Z one.
+
+6
+00:00:10.525 --> 00:00:15.750
+The P R O T A C that degrades B R D four,
+not its cousins.
+
+7
+00:00:16.650 --> 00:00:18.850
+Alex: J Q one is a famous inhibitor.
+
+8
+00:00:19.300 --> 00:00:24.275
+It blocks a family of proteins called B E
+T. The problem is simple.
+
+9
+00:00:24.750 --> 00:00:26.725
+It blocks all of them at once.
+
+10
+00:00:27.500 --> 00:00:29.925
+David: And this paper asks a sharper
+question.
+
+11
+00:00:30.575 --> 00:00:32.425
+Can you remove just one of them?
+
+12
+00:00:32.425 --> 00:00:39.875
+Can you take out B R D four and leave B R
+D two and B R D three alone?
+
+13
+00:00:40.750 --> 00:00:42.075
+Alex: That is the question.
+
+14
+00:00:42.750 --> 00:00:43.800
+And the answer is yes.
+
+15
+00:00:44.550 --> 00:00:46.450
+The tool is called M Z one.
+
+16
+00:00:47.200 --> 00:00:54.275
+It is a P R O T A C. P R O T A C stands
+for proteolysis targeting chimera.
+
+17
+00:00:54.925 --> 00:00:56.775
+It is a molecule with two ends.
+
+18
+00:00:57.425 --> 00:00:58.850
+One end grabs the target.
+
+19
+00:00:59.500 --> 00:01:02.150
+The other grabs the cell's disposal
+machine.
+
+20
+00:01:02.975 --> 00:01:04.850
+David: Let us start with the target.
+
+21
+00:01:04.850 --> 00:01:10.550
+What are B E T proteins, and why does B R
+D four matter?
+
+22
+00:01:11.225 --> 00:01:15.200
+Alex: B E T stands for bromo and extra
+terminal.
+
+23
+00:01:15.800 --> 00:01:19.100
+These proteins read acetyl marks on
+histones.
+
+24
+00:01:19.775 --> 00:01:21.200
+They switch genes on.
+
+25
+00:01:22.050 --> 00:01:24.275
+There are three main ones in most cells.
+
+26
+00:01:25.925 --> 00:01:29.525
+B R D two, B R D three, and B R D four.
+
+27
+00:01:30.150 --> 00:01:31.800
+They look almost the same.
+
+28
+00:01:32.500 --> 00:01:35.400
+David: And J Q one cannot tell them apart.
+
+29
+00:01:36.200 --> 00:01:36.550
+Alex: Right.
+
+30
+00:01:37.350 --> 00:01:40.825
+J Q one binds all three with about the
+same strength.
+
+31
+00:01:40.825 --> 00:01:44.500
+Its K d is around one hundred nanomolar.
+
+32
+00:01:45.175 --> 00:01:46.850
+It was a breakthrough probe.
+
+33
+00:01:47.325 --> 00:01:49.025
+But it hits the whole family.
+
+34
+00:01:49.600 --> 00:01:52.875
+And that is a problem if you only want to
+study one member.
+
+35
+00:01:53.350 --> 00:01:56.125
+David: Why study B R D four alone?
+
+36
+00:01:56.900 --> 00:01:59.600
+Alex: Because the evidence points at B R D
+four.
+
+37
+00:02:00.175 --> 00:02:05.525
+R N A interference screens found it as a
+target in acute myeloid leukemia.
+
+38
+00:02:06.175 --> 00:02:10.150
+Knocking down B R D four raises a
+protective protein called Apo A one.
+
+39
+00:02:12.075 --> 00:02:15.775
+Knocking down B R D two or B R D three
+does not.
+
+40
+00:02:15.775 --> 00:02:18.625
+David: So the team built a degrader.
+
+41
+00:02:19.000 --> 00:02:21.475
+How did they design M Z one?
+
+42
+00:02:22.325 --> 00:02:24.750
+Alex: They took J Q one as the warhead.
+
+43
+00:02:25.425 --> 00:02:31.000
+Then they took a ligand for V H L. V H L
+is an E three ligase.
+
+44
+00:02:31.750 --> 00:02:33.700
+It tags proteins for destruction.
+
+45
+00:02:34.625 --> 00:02:36.975
+The ligand is called V H L one.
+
+46
+00:02:37.775 --> 00:02:42.900
+It binds V H L with a K d of one hundred
+eighty five nanomolar.
+
+47
+00:02:43.675 --> 00:02:48.075
+Then they joined the two with a linker of
+three ethylene glycol units.
+
+48
+00:02:48.925 --> 00:02:51.475
+That molecule is M Z one.
+
+49
+00:02:51.475 --> 00:02:53.900
+David: They made more than one version.
+
+50
+00:02:54.575 --> 00:02:54.800
+Alex: Yes.
+
+51
+00:02:55.400 --> 00:02:57.650
+M Z two has a longer linker.
+
+52
+00:02:58.050 --> 00:02:59.150
+Four units instead of three.
+
+53
+00:03:00.525 --> 00:03:06.300
+M Z three has an extra phenylalanine
+between the linker and the V H L ligand.
+
+54
+00:03:06.875 --> 00:03:10.100
+And they made a control called cis M Z
+one.
+
+55
+00:03:10.950 --> 00:03:15.675
+It is identical to M Z one except for one
+flipped stereocenter.
+
+56
+00:03:16.500 --> 00:03:19.750
+That single flip kills its binding to V H
+L.
+
+57
+00:03:20.300 --> 00:03:22.725
+David: Before the cells, they checked the
+binding.
+
+58
+00:03:23.725 --> 00:03:25.375
+What did the calorimetry show?
+
+59
+00:03:25.375 --> 00:03:30.400
+Alex: They used I T C, isothermal
+titration calorimetry.
+
+60
+00:03:31.275 --> 00:03:37.975
+M Z one binds the bromodomains of B R D
+two, B R D three, and B R D four.
+
+61
+00:03:38.725 --> 00:03:45.225
+The K d values run from one hundred
+fifteen to three hundred eighty two
+nanomolar.
+
+62
+00:03:45.875 --> 00:03:48.200
+About the same as J Q one alone.
+
+63
+00:03:49.025 --> 00:03:51.250
+No preference for B R D four.
+
+64
+00:03:51.650 --> 00:03:53.625
+David: And binding to V H L?
+
+65
+00:03:54.275 --> 00:04:01.400
+Alex: M Z one binds the V H L complex with
+a K d of one hundred fifty nanomolar.
+
+66
+00:04:01.400 --> 00:04:03.775
+Close to the parent ligand.
+
+67
+00:04:04.275 --> 00:04:09.875
+And cis M Z one shows no measurable
+binding to V H L at all.
+
+68
+00:04:10.475 --> 00:04:11.900
+So the control is clean.
+
+69
+00:04:12.700 --> 00:04:15.825
+But nothing in the binding explains
+selectivity.
+
+70
+00:04:16.125 --> 00:04:17.350
+David: Then the cells.
+
+71
+00:04:18.125 --> 00:04:19.450
+What happened in HeLa cells?
+
+72
+00:04:21.600 --> 00:04:27.700
+Alex: At one micromolar for twenty four
+hours, all three compounds removed B R D
+four completely.
+
+73
+00:04:28.375 --> 00:04:29.700
+No protein left on the blot.
+
+74
+00:04:30.950 --> 00:04:35.050
+B R D two and B R D three were only partly
+removed.
+
+75
+00:04:35.050 --> 00:04:37.475
+M Z one was the strongest.
+
+76
+00:04:38.225 --> 00:04:39.725
+M Z two was weaker.
+
+77
+00:04:40.650 --> 00:04:45.300
+M Z three was the weakest on B R D two and
+B R D three.
+
+78
+00:04:45.750 --> 00:04:48.750
+David: How low can you go and still see
+the preference?
+
+79
+00:04:50.175 --> 00:04:54.800
+Alex: At one micromolar, more than ninety
+percent of all B E T proteins were gone.
+
+80
+00:04:55.325 --> 00:04:59.350
+But the preference for B R D four is
+clearest at low doses.
+
+81
+00:05:02.975 --> 00:05:03.900
+Between zero point one and zero point five
+micromolar.
+
+82
+00:05:04.425 --> 00:05:09.400
+There, B R D four falls fast, and the
+other two barely move.
+
+83
+00:05:09.750 --> 00:05:11.100
+David: How fast is it?
+
+84
+00:05:11.100 --> 00:05:12.700
+Alex: They watched it live.
+
+85
+00:05:13.100 --> 00:05:18.925
+In U two O S cells, they tagged B R D four
+with green fluorescent protein.
+
+86
+00:05:19.775 --> 00:05:24.575
+Five micromolar M Z one wiped out the
+signal in three hours.
+
+87
+00:05:25.450 --> 00:05:28.650
+The control, cis M Z one, did nothing.
+
+88
+00:05:30.300 --> 00:05:31.700
+HeLa cells showed the same pattern.
+
+89
+00:05:32.325 --> 00:05:33.700
+David: Let us check the mechanism.
+
+90
+00:05:34.575 --> 00:05:35.475
+Is it really the proteasome?
+
+91
+00:05:36.900 --> 00:05:37.300
+Alex: Yes.
+
+92
+00:05:37.700 --> 00:05:41.575
+They added M G one three two, a proteasome
+blocker.
+
+93
+00:05:41.950 --> 00:05:43.900
+It fully stopped the degradation.
+
+94
+00:05:44.525 --> 00:05:47.075
+Without the proteasome, nothing happens.
+
+95
+00:05:47.075 --> 00:05:53.675
+And cis M Z one, which cannot bind V H L,
+never degrades anything.
+
+96
+00:05:54.150 --> 00:05:56.600
+David: One worry with V H L ligands.
+
+97
+00:05:57.250 --> 00:06:01.975
+They sit in the same pocket as H I F one
+alpha, the natural substrate.
+
+98
+00:06:02.775 --> 00:06:05.275
+Does M Z one stabilize H I F?
+
+99
+00:06:05.950 --> 00:06:07.550
+Alex: They tested that directly.
+
+100
+00:06:07.975 --> 00:06:13.550
+Even at ten micromolar, there was no sign
+of H I F one alpha stabilization.
+
+101
+00:06:14.200 --> 00:06:19.175
+The hypoxia mimic cobalt chloride gave a
+strong signal in the same experiment.
+
+102
+00:06:19.875 --> 00:06:23.325
+And V H L levels stayed flat for thirty
+six hours.
+
+103
+00:06:23.325 --> 00:06:25.575
+David: What about off targets?
+
+104
+00:06:26.150 --> 00:06:28.850
+J Q one is known to bind other proteins.
+
+105
+00:06:30.200 --> 00:06:36.075
+Alex: Two known off targets, D D B one and
+R A D two three B, were checked.
+
+106
+00:06:36.675 --> 00:06:42.550
+Neither was degraded at one micromolar or
+one hundred nanomolar over thirty six
+hours.
+
+107
+00:06:43.175 --> 00:06:46.125
+So the degradation stays on the B E T
+family.
+
+108
+00:06:46.700 --> 00:06:48.225
+David: How long does the effect last?
+
+109
+00:06:48.975 --> 00:06:52.600
+If you wash the drug away, does B R D four
+come back?
+
+110
+00:06:53.675 --> 00:06:54.350
+Alex: Slowly.
+
+111
+00:06:54.775 --> 00:06:58.775
+They treated cells for four hours, then
+washed the compound out.
+
+112
+00:06:58.775 --> 00:07:03.325
+B R D four only started to recover after
+twenty hours.
+
+113
+00:07:03.950 --> 00:07:08.950
+Without the wash, no protein was
+detectable even after forty eight hours.
+
+114
+00:07:10.275 --> 00:07:13.100
+So one short treatment gives a long
+lasting effect.
+
+115
+00:07:13.525 --> 00:07:14.950
+David: Now the key test.
+
+116
+00:07:15.675 --> 00:07:20.375
+Does selective degradation change the cell
+differently from plain inhibition?
+
+117
+00:07:21.075 --> 00:07:24.650
+Alex: They compared M Z one with J Q one
+on six genes.
+
+118
+00:07:31.575 --> 00:07:32.925
+M Y C, P two one, A R E G, F A S, T Y R O
+three, and F G F R one.
+
+119
+00:07:34.450 --> 00:07:36.475
+At one hundred nanomolar for twenty four
+hours.
+
+120
+00:07:37.275 --> 00:07:41.075
+Both drugs pushed M Y C down and P two one
+up.
+
+121
+00:07:41.800 --> 00:07:44.125
+Those are B R D four driven genes.
+
+122
+00:07:44.575 --> 00:07:47.375
+David: But the other genes told a
+different story.
+
+123
+00:07:48.150 --> 00:07:48.575
+Alex: Exactly.
+
+124
+00:07:49.375 --> 00:07:55.125
+J Q one changed F A S, T Y R O three, and
+F G F R one strongly.
+
+125
+00:07:55.875 --> 00:07:57.825
+M Z one barely moved them.
+
+126
+00:07:57.825 --> 00:08:03.650
+Then they used si R N A to knock down each
+B E T protein one at a time.
+
+127
+00:08:04.400 --> 00:08:07.175
+F A S turned out to be a B R D two gene.
+
+128
+00:08:07.625 --> 00:08:10.775
+So the gene fingerprint matches the
+protein fingerprint.
+
+129
+00:08:11.350 --> 00:08:13.025
+David: That is the payoff.
+
+130
+00:08:13.875 --> 00:08:17.075
+A narrower drug gives a narrower response.
+
+131
+00:08:18.725 --> 00:08:19.625
+Alex: One loose end.
+
+132
+00:08:20.050 --> 00:08:24.175
+M Y C fell at twelve hours, then recovered
+by twenty four hours.
+
+133
+00:08:24.925 --> 00:08:26.550
+J Q one kept it down.
+
+134
+00:08:27.050 --> 00:08:29.225
+The paper does not fully explain it.
+
+135
+00:08:30.000 --> 00:08:33.225
+David: So why is B R D four the one that
+falls?
+
+136
+00:08:33.975 --> 00:08:37.950
+The binding data say the warhead cannot
+tell them apart.
+
+137
+00:08:38.675 --> 00:08:40.850
+Alex: That is the open question of this
+paper.
+
+138
+00:08:41.275 --> 00:08:42.750
+The authors offer two ideas.
+
+139
+00:08:43.400 --> 00:08:48.925
+Maybe B R D four has lysines on its
+surface that are easier to tag with
+ubiquitin.
+
+140
+00:08:49.525 --> 00:08:53.000
+Or maybe the three way complex simply fits
+together better.
+
+141
+00:08:53.600 --> 00:08:55.300
+They do not prove either one here.
+
+142
+00:08:56.050 --> 00:08:57.275
+David: And that work came later.
+
+143
+00:08:57.950 --> 00:09:00.900
+The crystal structure of the three way
+complex arrived in two thousand seventeen.
+
+144
+00:09:03.250 --> 00:09:05.650
+That paper comes later in this series.
+
+145
+00:09:06.700 --> 00:09:07.400
+Alex: Right.
+
+146
+00:09:08.150 --> 00:09:09.925
+This paper shows the phenomenon.
+
+147
+00:09:10.675 --> 00:09:12.675
+The structure paper explains it.
+
+148
+00:09:13.275 --> 00:09:15.675
+But the message already stands on its own.
+
+149
+00:09:18.100 --> 00:09:21.900
+A P R O T A C can be more selective than
+its parent inhibitor.
+
+150
+00:09:22.750 --> 00:09:25.525
+Selectivity does not have to come from the
+warhead.
+
+151
+00:09:26.125 --> 00:09:28.200
+It can come from the complex itself.
+
+152
+00:09:28.925 --> 00:09:30.425
+David: There is a nice footnote.
+
+153
+00:09:31.150 --> 00:09:35.275
+Around the same time, two other groups
+published similar degraders.
+
+154
+00:09:35.925 --> 00:09:37.450
+d B E T one, and A R V eight two five.
+
+155
+00:09:41.100 --> 00:09:48.200
+Both use cereblon instead of V H L. We
+covered A R V eight two five in episode
+thirty.
+
+156
+00:09:50.675 --> 00:09:53.175
+Alex: Same target, same warhead, different
+ligase.
+
+157
+00:09:54.300 --> 00:09:57.175
+Three papers, one idea, in the same year.
+
+158
+00:09:57.825 --> 00:10:03.200
+Two thousand fifteen was the year
+degraders went from proof of concept to a
+real toolkit.
+
+159
+00:10:04.200 --> 00:10:05.800
+David: Let us sum up.
+
+160
+00:10:06.450 --> 00:10:11.550
+M Z one joins J Q one to a V H L ligand.
+
+161
+00:10:11.550 --> 00:10:22.100
+It degrades B R D four completely at one
+micromolar, and prefers B R D four over
+its cousins at low doses.
+
+162
+00:10:23.150 --> 00:10:26.125
+The effect needs V H L and the proteasome.
+
+163
+00:10:27.725 --> 00:10:30.000
+It lasts long after washout.
+
+164
+00:10:30.725 --> 00:10:34.650
+And its gene fingerprint is narrower than
+J Q one.
+
+165
+00:10:35.575 --> 00:10:38.275
+Alex: The lesson is bigger than one
+molecule.
+
+166
+00:10:39.050 --> 00:10:42.675
+The Crews series showed that P R O T A Cs
+work.
+
+167
+00:10:43.425 --> 00:10:45.525
+This paper shows they can be picky.
+
+168
+00:10:45.525 --> 00:10:49.300
+And the pickiness lives in the ternary
+complex.
+
+169
+00:10:49.700 --> 00:10:54.825
+David: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+170
+00:10:55.475 --> 00:10:56.425
+See you next time.

@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP33 | ACS Chem Biol | Alessio Ciulli: MZ1: The PROTAC That Degrades BRD4, Not Its Cousins</title>
+      <description><![CDATA[The opening episode of the Ciulli series, and the paper that made PROTACs selective. JQ1 blocks all three BET bromodomain proteins — BRD2, BRD3 and BRD4 — with about the same strength, yet MZ1, a PROTAC built from JQ1 plus the VHL ligand VHL-1, degrades BRD4 selectively over its cousins. At one micromolar for twenty-four hours, BRD4 is gone completely while BRD2 and BRD3 are only partly removed, and the preference is clearest at low doses, between 0.1 and 0.5 micromolar. The surprise is that binding cannot explain it: by ITC, MZ1 grips all three bromodomains about equally, at 115 to 382 nanomolar. The selectivity must live downstream, in the ternary complex — an idea the authors state but do not prove, leaving the molecular basis open. The controls are thorough: the inactive epimer cisMZ1 does nothing, the proteasome blocker MG132 stops the degradation, VHL levels stay flat, HIF-1alpha is not stabilised even at ten micromolar, and the effect lasts long after washout. The gene fingerprint confirms the selectivity: MZ1 matches JQ1 on the BRD4-driven genes MYC, P21 and AREG, but barely moves FAS, TYRO3 and FGFR1, because FAS is a BRD2 gene. Crews showed PROTACs work; Ciulli shows they can be picky. The structure that explains it comes later in this series.
+
+Paper: Zengerle, M., Chan, K.-H., & Ciulli, A. "Selective Small Molecule Induced Degradation of the BET Bromodomain Protein BRD4." ACS Chemical Biology 10, 1770–1777 (2015). DOI: 10.1021/acschembio.5b00216]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP33-0.8X.mp3" length="2630573" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP33-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP33-0.8X.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 18:16:38 +0800</pubDate>
+      <itunes:duration>10:58</itunes:duration>
+      <itunes:episode>33</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP32 | Chem Rev | Craig M. Crews: Small-Molecule Modulation of Protein Homeostasis</title>
       <description><![CDATA[The closing episode of the Crews series, and the widest lens yet. This 2017 Chemical Reviews survey by George Burslem and Craig Crews asks a bigger question than the PROTAC alone: what are all the ways a small molecule can control the level of a protein inside a cell? The toolbox has six families — proteasome inhibitors that stop the machine, molecular glues that rewire it, PROTACs that aim it, SNIPERs that recruit a different ligase, greasy tags that fake a misfolded protein, and genetic tags for the lab. The review retells the PROTAC story we followed paper by paper, adds the sharp details — a RIPK2 PROTAC at 1.4 nanomolar despite weak VHL binding, a linker where one extra ethylene glycol unit kills all activity, the hook effect, and CLIPTAC, a PROTAC assembled inside the cell — and ends with a scorecard of seven systems. Its verdict, written in 2017: of the techniques that work without genetic modification, PROTACs have the best chance of becoming new drugs. Two years later, the first PROTAC entered a human trial. Eight episodes, eighteen years, from a soil bacterium to a drug.
 
