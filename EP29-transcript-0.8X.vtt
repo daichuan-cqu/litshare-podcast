@@ -1,0 +1,653 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.050
+David: Welcome to LitShare.
+
+2
+00:00:02.625 --> 00:00:05.250
+This is Protein Degradation English
+Corner.
+
+3
+00:00:05.312 --> 00:00:06.562
+Episode twenty-nine.
+
+4
+00:00:07.775 --> 00:00:10.450
+Nature Chemical Biology, Craig M. Crews.
+
+5
+00:00:11.675 --> 00:00:15.150
+Our story today is catalytic knockdown.
+
+6
+00:00:15.775 --> 00:00:18.400
+The first PROTAC in a living animal.
+
+7
+00:00:19.100 --> 00:00:20.675
+Alex: Let us start with a correction.
+
+8
+00:00:22.650 --> 00:00:30.150
+Episode twenty-six was called chemical
+genetic control of protein levels,
+selective in vivo targeted degradation.
+
+9
+00:00:30.975 --> 00:00:33.325
+But its in vivo meant living cells.
+
+10
+00:00:34.050 --> 00:00:34.775
+No animal.
+
+11
+00:00:35.425 --> 00:00:37.125
+This paper is the real thing.
+
+12
+00:00:37.125 --> 00:00:39.800
+A PROTAC that works in a mouse.
+
+13
+00:00:40.525 --> 00:00:43.100
+David: And it proves a second thing at the
+same time.
+
+14
+00:00:43.825 --> 00:00:47.225
+A PROTAC is not used up when it destroys
+its target.
+
+15
+00:00:48.000 --> 00:00:50.125
+One molecule can destroy many.
+
+16
+00:00:51.000 --> 00:00:53.550
+That is the catalytic claim in the title.
+
+17
+00:00:54.300 --> 00:00:54.600
+Alex: Exactly.
+
+18
+00:00:55.350 --> 00:00:56.975
+Two proofs in one paper.
+
+19
+00:00:57.475 --> 00:00:59.025
+It works in a whole animal.
+
+20
+00:00:59.800 --> 00:01:02.825
+And it works catalytically, so the dose
+can be low.
+
+21
+00:01:03.625 --> 00:01:09.000
+Those are the two things the field needed
+before anyone would call PROTACs drugs.
+
+22
+00:01:09.000 --> 00:01:12.675
+David: First, the problem the paper opens
+with.
+
+23
+00:01:13.275 --> 00:01:15.150
+Why is a normal drug not enough?
+
+24
+00:01:15.975 --> 00:01:18.775
+Alex: A normal inhibitor works by
+occupancy.
+
+25
+00:01:19.450 --> 00:01:21.800
+It sits on its target and blocks it.
+
+26
+00:01:22.525 --> 00:01:28.775
+To get a real effect you often need more
+than ninety percent of the target
+occupied, all the time.
+
+27
+00:01:29.500 --> 00:01:33.625
+That means a high dose, and a high dose
+means side effects.
+
+28
+00:01:34.700 --> 00:01:37.050
+The paper asks a different question.
+
+29
+00:01:37.875 --> 00:01:41.275
+What if you do not block the protein, but
+remove it?
+
+30
+00:01:41.275 --> 00:01:47.500
+And what if one drug molecule can remove
+many proteins, one after another?
+
+31
+00:01:48.100 --> 00:01:50.075
+David: That is the event driven idea.
+
+32
+00:01:50.700 --> 00:01:52.800
+The drug does not need to stay bound.
+
+33
+00:01:53.325 --> 00:01:59.275
+It brings the target to the ligase, the
+target gets tagged, the drug leaves and
+finds another one.
+
+34
+00:02:00.700 --> 00:02:00.950
+Alex: Right.
+
+35
+00:02:01.400 --> 00:02:04.125
+And to prove it, the team built two new
+PROTACs.
+
+36
+00:02:05.300 --> 00:02:08.875
+Both use the small molecule V H L ligand
+from episode twenty-seven.
+
+37
+00:02:10.675 --> 00:02:16.950
+The first targets E R R alpha, a nuclear
+receptor that controls how cells make
+energy.
+
+38
+00:02:16.950 --> 00:02:23.700
+The second targets R I P K two, a kinase
+that drives innate immune signaling.
+
+39
+00:02:23.975 --> 00:02:26.550
+David: Start with E R R alpha.
+
+40
+00:02:27.275 --> 00:02:28.275
+What did they measure?
+
+41
+00:02:29.050 --> 00:02:33.425
+Alex: In M C F seven breast cancer cells,
+eight hours of treatment.
+
+42
+00:02:34.100 --> 00:02:36.150
+The degradation was dose dependent.
+
+43
+00:02:36.850 --> 00:02:43.425
+The maximum was eighty-six percent, and
+the dose for half of that, the D C fifty,
+was about one hundred nanomolar.
+
+44
+00:02:45.200 --> 00:02:49.950
+The mirror image version, with the V H L
+binding flipped, did nothing.
+
+45
+00:02:49.950 --> 00:02:58.025
+And the proteasome blocker epoxomicin,
+from episode twenty-five, stopped the
+degradation completely.
+
+46
+00:02:58.650 --> 00:03:01.450
+So it goes through V H L and the
+proteasome.
+
+47
+00:03:02.500 --> 00:03:04.775
+David: And R I P K two was the stronger
+one.
+
+48
+00:03:06.075 --> 00:03:07.125
+Alex: Much stronger.
+
+49
+00:03:07.900 --> 00:03:18.100
+In T H P one monocytes, a white blood cell
+line, the maximum degradation was more
+than ninety-five percent at ten nanomolar
+and above.
+
+50
+00:03:18.975 --> 00:03:24.700
+The D C fifty was one point four
+nanomolar, the mean of four experiments.
+
+51
+00:03:24.700 --> 00:03:30.325
+That is about seventy times more potent
+than the E R R alpha PROTAC.
+
+52
+00:03:31.375 --> 00:03:34.275
+The team also showed the hook effect.
+
+53
+00:03:37.350 --> 00:03:43.500
+Above three micromolar, the degradation
+got worse, and at thirty micromolar the
+protein level was back to normal.
+
+54
+00:03:44.375 --> 00:03:51.425
+Too much PROTAC makes two separate pairs
+instead of one three way complex, so the
+machine stalls.
+
+55
+00:03:51.950 --> 00:03:53.325
+David: How fast is it?
+
+56
+00:03:54.275 --> 00:03:54.600
+Alex: Fast.
+
+57
+00:03:55.375 --> 00:03:57.775
+Degradation was visible after one hour.
+
+58
+00:03:58.225 --> 00:04:00.650
+It was nearly complete after four hours.
+
+59
+00:04:00.650 --> 00:04:02.275
+That is striking.
+
+60
+00:04:03.700 --> 00:04:06.750
+R I P K two normally lives for about sixty
+hours.
+
+61
+00:04:07.475 --> 00:04:11.275
+The PROTAC does not wait for the protein
+to turn over on its own.
+
+62
+00:04:11.750 --> 00:04:12.975
+It forces the issue.
+
+63
+00:04:13.775 --> 00:04:15.050
+And it is reversible.
+
+64
+00:04:15.825 --> 00:04:17.175
+Wash the compound out.
+
+65
+00:04:17.625 --> 00:04:20.650
+The protein comes back to normal within
+twenty-four hours.
+
+66
+00:04:21.425 --> 00:04:23.875
+No toxicity was seen at any dose.
+
+67
+00:04:24.700 --> 00:04:30.800
+David: Before the animal work, they had to
+prove the mechanism, the three way complex
+and the catalytic step.
+
+68
+00:04:30.862 --> 00:04:32.112
+How?
+
+69
+00:04:32.138 --> 00:04:32.800
+Alex: Two experiments.
+
+70
+00:04:33.400 --> 00:04:39.950
+First, they pulled down V H L from cell
+lysates and looked for R I P K two coming
+along with it.
+
+71
+00:04:41.100 --> 00:04:47.225
+With thirty nanomolar PROTAC, sixteen
+times more R I P K two was captured than
+background.
+
+72
+00:04:49.000 --> 00:04:53.400
+At three hundred nanomolar, the capture
+fell by half, the hook effect again.
+
+73
+00:04:54.250 --> 00:05:10.350
+Second, they rebuilt the whole
+ubiquitination cascade in a test tube, E
+one, E two, E three, plus radioactively
+labeled R I P K two, and counted how many
+target molecules each PROTAC could tag.
+
+74
+00:05:10.550 --> 00:05:11.750
+David: And the numbers?
+
+75
+00:05:12.425 --> 00:05:14.350
+Alex: They used three amounts of PROTAC.
+
+76
+00:05:15.425 --> 00:05:20.700
+Half a picomole tagged one point seven
+picomoles of R I P K two.
+
+77
+00:05:21.450 --> 00:05:22.525
+One picomole tagged three point four.
+
+78
+00:05:24.925 --> 00:05:26.100
+Two picomoles tagged four.
+
+79
+00:05:27.650 --> 00:05:33.475
+So each PROTAC molecule tagged about three
+targets, a ratio of three point three,
+three point four, and two point zero.
+
+80
+00:05:37.925 --> 00:05:52.425
+The authors call this a conservative
+estimate, because in a cell the tagged
+protein would be destroyed and the PROTAC
+freed to tag another one, instead of
+piling more tags on the same protein.
+
+81
+00:05:53.375 --> 00:05:58.325
+The mirror image PROTAC tagged nothing,
+even after thirty-five minutes.
+
+82
+00:05:59.825 --> 00:06:02.775
+David: So one drug molecule, three
+targets, at least.
+
+83
+00:06:03.800 --> 00:06:05.450
+That is the catalytic proof.
+
+84
+00:06:06.325 --> 00:06:07.850
+What about specificity?
+
+85
+00:06:09.450 --> 00:06:13.425
+A PROTAC that degrades the wrong proteins
+would be useless.
+
+86
+00:06:14.575 --> 00:06:16.700
+Alex: They ran a proteomics experiment.
+
+87
+00:06:17.225 --> 00:06:25.600
+M C F seven cells, five hundred nanomolar
+PROTAC E R R alpha, more than seven
+thousand five hundred proteins measured.
+
+88
+00:06:26.900 --> 00:06:35.250
+Only one other protein went down besides E
+R R alpha, a protein called B C R. The
+mirror image version degraded neither.
+
+89
+00:06:35.975 --> 00:06:44.725
+And for R I P K two, they checked the
+natural job of V H L, which is to destroy
+H I F, the oxygen sensor.
+
+90
+00:06:45.525 --> 00:06:49.550
+Up to three micromolar, no effect on H I F
+at all.
+
+91
+00:06:49.550 --> 00:06:51.275
+Only a small effect at thirty micromolar.
+
+92
+00:06:53.325 --> 00:07:00.075
+So there is more than a thousand fold
+window between degrading the target and
+disturbing the ligase's own work.
+
+93
+00:07:00.700 --> 00:07:01.300
+David: Now the animal.
+
+94
+00:07:01.775 --> 00:07:03.675
+This is the part the title promises.
+
+95
+00:07:04.525 --> 00:07:11.275
+Alex: Mice with human breast tumors, M D A
+M B two three one tumors, implanted under
+the skin.
+
+96
+00:07:12.025 --> 00:07:18.200
+Once the tumors were larger than one
+hundred cubic millimeters, the mice were
+split into two groups of five.
+
+97
+00:07:19.500 --> 00:07:21.025
+One group got the vehicle.
+
+98
+00:07:21.025 --> 00:07:33.075
+The other got one hundred milligrams per
+kilogram of PROTAC E R R alpha, injected
+into the abdomen, three times a day, four
+doses in total.
+
+99
+00:07:34.775 --> 00:07:40.025
+About five hours after the last dose, the
+mice were sacrificed and the tissues
+analyzed.
+
+100
+00:07:40.700 --> 00:07:41.775
+David: What did they find?
+
+101
+00:07:42.625 --> 00:07:51.750
+Alex: E R R alpha was down by about forty-
+four percent in the heart, forty-four
+percent in the kidney, and thirty-nine
+percent in the tumors.
+
+102
+00:07:52.750 --> 00:07:54.725
+All statistically significant.
+
+103
+00:07:54.725 --> 00:08:00.200
+The compound reached the tissues and the
+tumor, and it degraded its target there.
+
+104
+00:08:00.975 --> 00:08:11.750
+The paper also measured the compound
+levels in each tissue and compared them
+with the D C fifty measured in mouse
+serum, so the exposure matched the effect.
+
+105
+00:08:12.225 --> 00:08:13.625
+David: Forty percent is not ninety
+percent.
+
+106
+00:08:15.300 --> 00:08:17.250
+Be honest about the limits.
+
+107
+00:08:18.075 --> 00:08:18.750
+Alex: Three limits.
+
+108
+00:08:19.450 --> 00:08:24.925
+First, the dose is high, one hundred
+milligrams per kilogram, three times a
+day.
+
+109
+00:08:24.925 --> 00:08:28.700
+This is a proof of concept, not a drug
+dose.
+
+110
+00:08:29.450 --> 00:08:36.600
+Second, the knockdown is partial, around
+forty percent, not the ninety percent seen
+in cells.
+
+111
+00:08:37.000 --> 00:08:41.800
+Third, the paper itself calls it a
+preliminary mouse study.
+
+112
+00:08:42.600 --> 00:08:46.500
+One target, one tumor model, five mice per
+group.
+
+113
+00:08:47.075 --> 00:08:49.125
+The authors are clear about that.
+
+114
+00:08:49.650 --> 00:08:51.675
+David: Still, the two proofs stand.
+
+115
+00:08:52.375 --> 00:08:56.375
+It works in a whole animal, and it works
+catalytically.
+
+116
+00:08:56.375 --> 00:08:57.200
+Alex: Yes.
+
+117
+00:08:57.625 --> 00:09:00.525
+And the paper ends with the idea that
+matters most.
+
+118
+00:09:01.175 --> 00:09:04.100
+Under this event driven paradigm the rules
+change.
+
+119
+00:09:04.900 --> 00:09:07.225
+Occupancy no longer sets the ceiling.
+
+120
+00:09:07.800 --> 00:09:10.100
+What sets the ceiling now is kinetics.
+
+121
+00:09:10.875 --> 00:09:13.075
+How fast the three way complex forms.
+
+122
+00:09:13.725 --> 00:09:15.525
+How fast the tag is transferred.
+
+123
+00:09:16.150 --> 00:09:17.950
+How fast the protein is destroyed.
+
+124
+00:09:18.700 --> 00:09:22.225
+A small molecule can act with the
+efficiency of an enzyme.
+
+125
+00:09:22.925 --> 00:09:26.175
+That sentence is the bridge from a tool to
+a drug.
+
+126
+00:09:26.725 --> 00:09:28.825
+David: The arc of this series so far.
+
+127
+00:09:30.900 --> 00:09:32.175
+Episode twenty-five stopped the machine.
+
+128
+00:09:34.050 --> 00:09:36.600
+Episode twenty-six aimed it with a
+peptide, in cells.
+
+129
+00:09:38.900 --> 00:09:41.050
+Episode twenty-seven gave it a small
+molecule handle.
+
+130
+00:09:43.100 --> 00:09:47.125
+Episode twenty-eight turned that handle
+into a delete button for any tagged
+protein.
+
+131
+00:09:49.375 --> 00:09:55.250
+Episode twenty-nine takes it into a living
+animal, and proves one molecule can
+destroy many targets.
+
+132
+00:09:56.250 --> 00:09:57.925
+Next time, the other ligase.
+
+133
+00:09:59.175 --> 00:09:59.975
+Cereblon.
+
+134
+00:10:00.500 --> 00:10:05.400
+And a molecule called d B E T one that
+takes down B R D four.
+
+135
+00:10:05.400 --> 00:10:11.500
+You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+136
+00:10:12.125 --> 00:10:13.175
+See you next time.

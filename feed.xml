@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP29 | Nat Chem Biol | Craig M. Crews: Catalytic Knockdown: The First PROTAC in a Living Animal</title>
+      <description><![CDATA[Episode twenty-six was called in vivo targeted degradation, but its in vivo meant living cells. This 2015 Nature Chemical Biology paper is the real thing: the first PROTAC shown to work in a living animal, and the paper that proved PROTACs are catalytic. Bondeson, Mares, Smith and colleagues, a Yale-GSK team, built two VHL-based PROTACs. PROTAC_ERRalpha degraded its target ERRalpha in breast cancer cells with a DC50 of about 100 nanomolar and a maximum of 86 percent; PROTAC_RIPK2 degraded the kinase RIPK2 in monocytes with a DC50 of 1.4 nanomolar and more than 95 percent knockdown. The mechanism was nailed down piece by piece: a ternary complex that recruits RIPK2 sixteen-fold at 30 nanomolar, a hook effect above 3 micromolar, mirror-image epimers that bind nothing and degrade nothing, and epoxomicin blocking the effect. Then the catalytic proof: in a reconstituted ubiquitination cascade, half a picomole of PROTAC tagged 1.7 picomoles of RIPK2, a stoichiometry of about three to one. In mice with human breast tumours, 100 milligrams per kilogram injected three times a day cut ERRalpha by 44 percent in heart, 44 percent in kidney and 39 percent in the tumours. The dose was high and the knockdown partial, and the authors call the mouse study preliminary — but the two proofs stand. Under an event-driven paradigm, a small molecule can act with the efficiency of an enzyme.
+
+Paper: Bondeson, D. P. et al. "Catalytic in vivo protein knockdown by small-molecule PROTACs." Nature Chemical Biology 11, 611–617 (2015). DOI: 10.1038/nchembio.1858]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP29-0.8X.mp3" length="2455469" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP29-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP29-0.8X.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 16:51:13 +0800</pubDate>
+      <itunes:duration>10:13</itunes:duration>
+      <itunes:episode>29</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP28 | ACS Chem Biol | Craig M. Crews: HaloPROTACs: Degrading Any Protein You Can Tag</title>
       <description><![CDATA[EP27 gave the field a small-molecule VHL ligand. This 2015 ACS Chemical Biology paper shows what to build with it: a PROTAC that deletes any protein you can fuse to a HaloTag. HaloTag7, a modified bacterial dehalogenase, grabs hexyl chloride tags covalently and irreversibly, so a chloroalkane linked to the VHL ligand drags any HaloTag fusion to the proteasome. Ten HaloPROTACs were made, testing two linker positions on the VHL ligand. The phenol-linked HaloPROTAC3 was the star: 90% degradation of GFP-HaloTag7 at 625 nanomolar, a DC50 of 19 nanomolar, one of the most potent PROTACs described to date. Linker length mattered — short linkers failed, long linkers hooked, the intermediate length showed almost no hook effect — and so did the VHL grip: the mirror-image ent-HaloPROTAC bound nothing and degraded nothing, while five mirror-image controls, excess VHL ligand VL285, and the proteasome blocker epoxomicin (from EP25) all confirmed the mechanism. HaloPROTAC3 beat the old hydrophobic tag HyT36 on both potency and extent, worked in 4 to 8 hours, reversed on washout, left HIF untouched, and knocked down nearly all of two real kinases, ERK1 and MEK1, at 500 nanomolar. With HaloTag fusions for 20,000 human genes commercially available, the paper turned the PROTAC from a parlor trick into a general tool for biology.
 
