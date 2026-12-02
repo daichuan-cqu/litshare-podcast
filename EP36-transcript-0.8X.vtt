@@ -1,0 +1,665 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.150
+David: Welcome to LitShare.
+
+2
+00:00:02.775 --> 00:00:05.500
+This is Protein Degradation English
+Corner.
+
+3
+00:00:05.562 --> 00:00:06.812
+Episode thirty-six.
+
+4
+00:00:08.250 --> 00:00:10.525
+Nature Communications, Alessio Ciulli.
+
+5
+00:00:12.100 --> 00:00:17.450
+Homo-P R O T A Cs: Making VHL Degrade
+Itself.
+
+6
+00:00:18.950 --> 00:00:19.525
+Here is the question.
+
+7
+00:00:22.200 --> 00:00:27.100
+A P R O T A C works by hijacking an E3
+ligase to destroy a target protein.
+
+8
+00:00:27.875 --> 00:00:32.475
+What happens if you point that same trick
+at the ligase itself?
+
+9
+00:00:33.950 --> 00:00:37.600
+Alex: That is the question a team from
+Dundee set out to answer.
+
+10
+00:00:38.325 --> 00:00:39.650
+Their paper is in Nature Communications,
+2017.
+
+11
+00:00:42.675 --> 00:00:47.750
+First author Chiara Maniaci, and the
+corresponding author is Alessio Ciulli.
+
+12
+00:00:49.025 --> 00:00:50.325
+Their idea has a name.
+
+13
+00:00:51.175 --> 00:01:00.075
+Homo-P R O T A C. Two copies of the same
+VHL ligand, joined by a linker, in one
+molecule.
+
+14
+00:01:00.825 --> 00:01:08.775
+David: So instead of one end grabbing the
+ligase and the other end grabbing a
+target, both ends grab the ligase.
+
+15
+00:01:09.325 --> 00:01:09.900
+Alex: Exactly.
+
+16
+00:01:10.700 --> 00:01:13.475
+One molecule holds two copies of VHL.
+
+17
+00:01:13.850 --> 00:01:20.250
+And when two VHL complexes sit that close
+together, one can tag the other for
+destruction.
+
+18
+00:01:21.025 --> 00:01:22.400
+The ligase eats itself.
+
+19
+00:01:23.075 --> 00:01:25.850
+The authors call it suicide-type
+knockdown.
+
+20
+00:01:26.325 --> 00:01:29.425
+David: Before we get to the result, why
+VHL?
+
+21
+00:01:30.050 --> 00:01:31.100
+Why this ligase?
+
+22
+00:01:32.325 --> 00:01:34.675
+Alex: Because Ciulli's group had the
+ligand.
+
+23
+00:01:35.125 --> 00:01:41.850
+It is a small molecule that binds VHL with
+a Kd of about one hundred eighty-eight
+nanomolar.
+
+24
+00:01:42.450 --> 00:01:48.450
+It belongs to the same family as the
+ligand in MZ1, the BRD4 degrader from
+episode thirty-three.
+
+25
+00:01:50.325 --> 00:01:53.425
+The team knew it well, and they knew how
+to link it.
+
+26
+00:01:53.700 --> 00:01:55.425
+David: How did they build the molecules?
+
+27
+00:01:56.150 --> 00:01:56.600
+Alex: They made three.
+
+28
+00:01:58.875 --> 00:02:02.750
+All three join two copies of the ligand
+through its left-hand end, the acetyl
+group.
+
+29
+00:02:03.250 --> 00:02:04.950
+The only difference is the linker.
+
+30
+00:02:05.425 --> 00:02:08.950
+A chain of three, four, or five ethylene
+glycol units.
+
+31
+00:02:09.525 --> 00:02:10.775
+The shortest one is C M oh nine.
+
+32
+00:02:12.425 --> 00:02:14.175
+The middle one is C M ten.
+
+33
+00:02:14.825 --> 00:02:16.500
+The longest is C M eleven.
+
+34
+00:02:17.175 --> 00:02:18.850
+They also made two controls.
+
+35
+00:02:19.675 --> 00:02:25.175
+One has both binding ends flipped to the
+cis form, which cannot bind VHL at all.
+
+36
+00:02:25.775 --> 00:02:30.775
+The other has one end flipped, so it can
+only bind one VHL at a time.
+
+37
+00:02:31.150 --> 00:02:31.900
+David: And the longest one won.
+
+38
+00:02:34.050 --> 00:02:34.850
+Alex: By a lot.
+
+39
+00:02:35.550 --> 00:02:42.675
+C M eleven wiped out the long form of VHL
+completely, at ten nanomolar, in four
+hours.
+
+40
+00:02:42.675 --> 00:02:49.050
+The half-degrading concentration, the D C
+fifty, is under one hundred nanomolar.
+
+41
+00:02:49.600 --> 00:02:58.650
+That is more than a thousand times better
+than the parent ligand on its own, which
+only works in cells at around one hundred
+micromolar.
+
+42
+00:02:59.025 --> 00:03:00.450
+David: Ten nanomolar.
+
+43
+00:03:00.925 --> 00:03:01.800
+And how fast?
+
+44
+00:03:02.600 --> 00:03:02.925
+Alex: Fast.
+
+45
+00:03:03.975 --> 00:03:11.225
+At one micromolar, more than seventy
+percent of the protein was gone after two
+hours, and essentially all of it after
+eight.
+
+46
+00:03:12.700 --> 00:03:18.025
+In a second cell line, U2OS, the protein
+was gone after one hour.
+
+47
+00:03:18.600 --> 00:03:19.900
+The effect lasted.
+
+48
+00:03:20.500 --> 00:03:23.325
+After a full day, the protein was still
+down.
+
+49
+00:03:23.850 --> 00:03:26.550
+David: You keep saying the long form of
+VHL.
+
+50
+00:03:27.050 --> 00:03:28.625
+There are two forms?
+
+51
+00:03:29.375 --> 00:03:29.725
+Alex: Yes.
+
+52
+00:03:30.250 --> 00:03:33.150
+The VHL gene makes two versions of the
+protein.
+
+53
+00:03:33.775 --> 00:03:36.525
+The long one is called p V H L thirty.
+
+54
+00:03:37.125 --> 00:03:39.325
+It has two hundred thirteen amino acids
+and weighs thirty kilodaltons.
+
+55
+00:03:42.775 --> 00:03:45.400
+The short one is p V H L nineteen.
+
+56
+00:03:46.175 --> 00:03:48.125
+It has one hundred sixty amino acids and
+weighs nineteen kilodaltons.
+
+57
+00:03:51.850 --> 00:03:56.050
+The short one is missing a fifty-three
+amino acid tail at the front.
+
+58
+00:03:56.875 --> 00:04:00.950
+And in human tissues, the short one is the
+more common form.
+
+59
+00:04:01.225 --> 00:04:03.125
+David: And the drug only kills the long
+one.
+
+60
+00:04:04.850 --> 00:04:05.950
+Alex: Almost only.
+
+61
+00:04:06.550 --> 00:04:08.400
+The long form is gone completely.
+
+62
+00:04:09.075 --> 00:04:10.825
+The short form drops by only about ten
+percent.
+
+63
+00:04:12.375 --> 00:04:14.375
+That selectivity was a surprise.
+
+64
+00:04:15.175 --> 00:04:16.450
+Nobody designed it in.
+
+65
+00:04:16.850 --> 00:04:18.475
+It just came out of the experiment.
+
+66
+00:04:19.150 --> 00:04:20.525
+David: That raises a question.
+
+67
+00:04:21.650 --> 00:04:27.650
+VHL's normal job is to destroy HIF one
+alpha, the hypoxia factor.
+
+68
+00:04:28.325 --> 00:04:35.700
+If you destroy VHL, HIF should pile up,
+and the cell should think it is starving
+for oxygen.
+
+69
+00:04:36.525 --> 00:04:37.325
+Did that happen?
+
+70
+00:04:38.075 --> 00:04:38.700
+Alex: It did not.
+
+71
+00:04:39.100 --> 00:04:40.400
+That is the second surprise.
+
+72
+00:04:41.525 --> 00:04:47.400
+HIF one alpha rose only a little, far less
+than with the parent inhibitor at high
+dose.
+
+73
+00:04:48.175 --> 00:04:50.875
+A reporter for hypoxia stayed silent.
+
+74
+00:04:51.825 --> 00:04:56.525
+And a known HIF target gene, C A nine, did
+not switch on at all.
+
+75
+00:04:57.225 --> 00:04:58.375
+The reason is simple.
+
+76
+00:04:58.375 --> 00:05:05.500
+The short form of VHL is still there, and
+it is enough to keep HIF one alpha down.
+
+77
+00:05:06.100 --> 00:05:10.300
+David: So you can knock down VHL without
+setting off the hypoxia alarm.
+
+78
+00:05:11.275 --> 00:05:12.350
+What about the dose?
+
+79
+00:05:15.075 --> 00:05:17.525
+P R O T A Cs usually stop working at very
+high doses.
+
+80
+00:05:18.350 --> 00:05:19.875
+Alex: The same thing happens here.
+
+81
+00:05:21.050 --> 00:05:24.950
+At one hundred micromolar, the molecules
+behave like plain inhibitors.
+
+82
+00:05:25.500 --> 00:05:32.025
+Each molecule grabs only one VHL, so no
+pair forms, and no degradation happens.
+
+83
+00:05:32.675 --> 00:05:33.875
+That is the hook effect.
+
+84
+00:05:34.500 --> 00:05:37.150
+The sweet spot is in the nanomolar range.
+
+85
+00:05:37.575 --> 00:05:42.100
+David: How do we know the degradation is
+really the proteasome doing the work?
+
+86
+00:05:42.800 --> 00:05:43.575
+Alex: Three controls.
+
+87
+00:05:44.175 --> 00:05:48.050
+First, a proteasome blocker stops the
+degradation completely.
+
+88
+00:05:48.750 --> 00:05:56.450
+Second, a drug that blocks neddylation,
+the switch that turns the ligase complex
+on, also stops it.
+
+89
+00:05:57.300 --> 00:06:03.850
+Third, flooding the cells with the parent
+ligand competes for the binding site and
+blocks the effect.
+
+90
+00:06:03.850 --> 00:06:10.075
+And the cis-cis control, which cannot bind
+VHL, does nothing at all.
+
+91
+00:06:10.450 --> 00:06:12.025
+David: What about the binding itself?
+
+92
+00:06:13.425 --> 00:06:16.850
+Two VHL proteins on one small molecule.
+
+93
+00:06:17.800 --> 00:06:19.000
+That should be measurable.
+
+94
+00:06:20.200 --> 00:06:20.775
+Alex: It is.
+
+95
+00:06:21.525 --> 00:06:29.450
+By calorimetry, C M eleven binds VHL with
+a Kd of eleven nanomolar, and the
+stoichiometry is zero point six.
+
+96
+00:06:31.600 --> 00:06:34.600
+That means one molecule binds two
+proteins.
+
+97
+00:06:35.525 --> 00:06:40.250
+Compared with the parent ligand, the
+avidity is more than eighteen-fold.
+
+98
+00:06:41.125 --> 00:06:44.650
+A size-exclusion experiment confirms it.
+
+99
+00:06:45.025 --> 00:06:49.500
+The protein peak shifts, exactly as you
+expect for a dimer.
+
+100
+00:06:50.325 --> 00:06:52.625
+The shorter linkers bind less tightly.
+
+101
+00:06:53.600 --> 00:06:57.050
+C M ten has a Kd of thirty-two nanomolar.
+
+102
+00:06:58.925 --> 00:07:03.450
+C M oh nine is weaker still, and mostly
+forms one-to-one complexes.
+
+103
+00:07:04.100 --> 00:07:09.250
+David: So the longer linker makes a better
+dimer, and the better dimer degrades
+better.
+
+104
+00:07:10.088 --> 00:07:12.925
+But why does it only kill the long
+isoform?
+
+105
+00:07:13.700 --> 00:07:16.750
+The binding does not care which isoform it
+grabs.
+
+106
+00:07:17.625 --> 00:07:21.325
+Alex: That is the puzzle, and the paper is
+honest about it.
+
+107
+00:07:21.950 --> 00:07:25.000
+The team measured binding to both
+isoforms.
+
+108
+00:07:25.525 --> 00:07:27.500
+The ligand binds both equally.
+
+109
+00:07:28.225 --> 00:07:30.500
+The dimer forms with both equally.
+
+110
+00:07:31.200 --> 00:07:34.050
+So the selectivity is not in the
+recognition.
+
+111
+00:07:34.950 --> 00:07:37.150
+Their best guess is the tail itself.
+
+112
+00:07:38.925 --> 00:07:46.175
+The fifty-three amino acid tail on the
+long form has no lysine at all, so it
+cannot be the ubiquitin target.
+
+113
+00:07:46.925 --> 00:07:50.425
+But the tail is predicted to be
+disordered, floppy.
+
+114
+00:07:51.025 --> 00:07:56.475
+And proteins with floppy ends are easier
+for the proteasome to grab and chew up.
+
+115
+00:07:57.250 --> 00:07:59.675
+That is a hypothesis, not a proof.
+
+116
+00:08:00.625 --> 00:08:02.500
+The paper says so plainly.
+
+117
+00:08:02.725 --> 00:08:05.275
+David: There was one more unexpected
+result.
+
+118
+00:08:05.338 --> 00:08:06.588
+Cullin two.
+
+119
+00:08:07.300 --> 00:08:07.725
+Alex: Yes.
+
+120
+00:08:08.975 --> 00:08:12.400
+Cullin two is the scaffold of the whole
+VHL ligase complex.
+
+121
+00:08:13.125 --> 00:08:14.650
+Its levels fell by up to seventy-three
+percent.
+
+122
+00:08:16.325 --> 00:08:24.025
+The authors think it gets ubiquitinated as
+a bystander, because it sits right next to
+VHL in the complex.
+
+123
+00:08:25.000 --> 00:08:33.025
+As far as they know, no P R O T A C had
+ever degraded a protein from the same
+complex as its direct target.
+
+124
+00:08:33.750 --> 00:08:34.800
+That is a first.
+
+125
+00:08:35.475 --> 00:08:36.600
+David: What is still missing?
+
+126
+00:08:37.400 --> 00:08:37.900
+Alex: Three things.
+
+127
+00:08:38.500 --> 00:08:42.425
+First, there is no structure of the two-
+VHL complex.
+
+128
+00:08:43.250 --> 00:08:44.800
+The authors call for it directly.
+
+129
+00:08:45.600 --> 00:08:47.950
+Second, everything is in cells.
+
+130
+00:08:48.500 --> 00:08:49.900
+There is no animal data.
+
+131
+00:08:50.600 --> 00:08:53.775
+Third, the protein level does something
+odd.
+
+132
+00:08:54.475 --> 00:09:00.625
+After a day or so, about eleven percent of
+the long form comes back, then it falls
+again.
+
+133
+00:09:01.325 --> 00:09:02.375
+Nobody knows why.
+
+134
+00:09:03.100 --> 00:09:06.150
+The rebound is real, and it is
+unexplained.
+
+135
+00:09:06.475 --> 00:09:07.350
+David: So what is the takeaway?
+
+136
+00:09:10.000 --> 00:09:12.575
+Alex: A P R O T A C does not have to aim
+at a target.
+
+137
+00:09:13.375 --> 00:09:17.200
+Aim it at the ligase itself, and the
+ligase destroys itself.
+
+138
+00:09:18.075 --> 00:09:28.150
+One molecule, two copies of the same
+ligand, and VHL is gone at ten nanomolar,
+fast, and without setting off the hypoxia
+alarm.
+
+139
+00:09:28.850 --> 00:09:37.875
+It is a new way to knock down an E3 ligase
+with a small molecule, and a new tool for
+asking what VHL actually does.
+
+140
+00:09:38.900 --> 00:09:43.425
+You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+141
+00:09:44.000 --> 00:09:44.850
+See you next time.
