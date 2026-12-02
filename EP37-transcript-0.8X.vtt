@@ -1,0 +1,796 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.850
+David: Welcome to LitShare.
+
+2
+00:00:01.912 --> 00:00:03.162
+Episode thirty seven.
+
+3
+00:00:04.725 --> 00:00:06.550
+Alex: Today's paper is a review.
+
+4
+00:00:07.000 --> 00:00:09.225
+The corresponding author is Alessio
+Ciulli.
+
+5
+00:00:11.200 --> 00:00:13.250
+David: The title is Ternary Complexes.
+
+6
+00:00:13.550 --> 00:00:15.625
+The New Dimension in Degrader Design.
+
+7
+00:00:16.550 --> 00:00:18.700
+Alex: This episode is a little different.
+
+8
+00:00:19.325 --> 00:00:21.275
+The last two were about experiments.
+
+9
+00:00:22.125 --> 00:00:23.450
+Today we step back.
+
+10
+00:00:24.125 --> 00:00:28.100
+This is a review from Scott Hughes and
+Alessio Ciulli at Dundee.
+
+11
+00:00:28.975 --> 00:00:34.375
+What did the first ternary structures
+teach us, and how should they change
+degrader design?
+
+12
+00:00:34.925 --> 00:00:36.200
+David: Start with the old way.
+
+13
+00:00:36.200 --> 00:00:39.425
+How did drug design work before this?
+
+14
+00:00:40.050 --> 00:00:41.350
+Alex: The old way was binary.
+
+15
+00:00:41.825 --> 00:00:43.150
+One drug, one pocket.
+
+16
+00:00:43.675 --> 00:00:47.075
+You find a pocket, you fill it, and you
+block what the protein does.
+
+17
+00:00:47.775 --> 00:00:50.700
+That is how the first structure guided
+drugs were made.
+
+18
+00:00:51.200 --> 00:00:52.300
+David: And the problem?
+
+19
+00:00:53.050 --> 00:00:55.425
+Alex: It only works where there is a
+pocket to fill.
+
+20
+00:00:55.925 --> 00:00:57.225
+Many proteins have none.
+
+21
+00:00:57.925 --> 00:01:01.175
+Protein protein interfaces are wide and
+flat and wet.
+
+22
+00:01:01.850 --> 00:01:03.875
+Small molecules slide off them.
+
+23
+00:01:04.400 --> 00:01:07.375
+So a large part of the proteome looked
+undruggable.
+
+24
+00:01:08.025 --> 00:01:10.750
+The review says the field needed a
+different idea.
+
+25
+00:01:11.475 --> 00:01:15.200
+David: The different idea is to stabilise
+an interaction, not block one.
+
+26
+00:01:16.725 --> 00:01:17.050
+Alex: Exactly.
+
+27
+00:01:17.750 --> 00:01:20.900
+Instead of breaking a protein protein
+interaction, you build one.
+
+28
+00:01:21.975 --> 00:01:24.875
+A small molecule that holds two proteins
+together.
+
+29
+00:01:25.575 --> 00:01:28.200
+The review calls these P P I modulators.
+
+30
+00:01:28.700 --> 00:01:29.450
+Two families.
+
+31
+00:01:30.100 --> 00:01:33.500
+Molecular glues, and bivalent degraders,
+the P R O T A C s.
+
+32
+00:01:35.025 --> 00:01:37.075
+David: Molecular glues sound new.
+
+33
+00:01:37.850 --> 00:01:38.350
+Are they?
+
+34
+00:01:39.175 --> 00:01:39.475
+Alex: No.
+
+35
+00:01:40.025 --> 00:01:41.650
+Nature invented them first.
+
+36
+00:01:42.500 --> 00:01:48.875
+Cyclosporin A binds cyclophilin A, and the
+pair grabs calcineurin and blocks its
+active site.
+
+37
+00:01:49.575 --> 00:01:51.625
+That is how it suppresses T cells.
+
+38
+00:01:52.525 --> 00:01:57.200
+Rapamycin does the same with F K B P
+twelve and mTOR.
+
+39
+00:01:57.875 --> 00:01:59.050
+Plants do it too.
+
+40
+00:01:59.750 --> 00:02:05.675
+The hormone auxin binds the T I R one
+ligase and hands it a new substrate to
+destroy.
+
+41
+00:02:06.425 --> 00:02:07.850
+David: So glues are an old trick.
+
+42
+00:02:08.725 --> 00:02:12.025
+Drug design is only now learning to use it
+on purpose.
+
+43
+00:02:13.375 --> 00:02:13.750
+Alex: Right.
+
+44
+00:02:14.275 --> 00:02:15.775
+The famous example is thalidomide.
+
+45
+00:02:18.050 --> 00:02:23.325
+Thalidomide and its cousins lenalidomide
+and pomalidomide are immunomodulatory
+drugs.
+
+46
+00:02:25.725 --> 00:02:26.900
+In two thousand ten, the target was found.
+
+47
+00:02:27.850 --> 00:02:31.950
+Cereblon, C R B N, the substrate receptor
+of a Cullin four ligase.
+
+48
+00:02:34.100 --> 00:02:38.450
+The drug reshapes its surface, so cereblon
+grabs new proteins.
+
+49
+00:02:42.225 --> 00:02:42.625
+Ikaros one and three, and C K one alpha.
+
+50
+00:02:43.300 --> 00:02:46.600
+David: And only lenalidomide degrades C K
+one alpha.
+
+51
+00:02:47.275 --> 00:02:47.650
+Why?
+
+52
+00:02:48.575 --> 00:02:53.700
+Alex: Because small differences between
+the drugs change the surface in different
+ways.
+
+53
+00:02:54.200 --> 00:02:57.125
+The glutarimide ring sits in a pocket
+lined by three tryptophans.
+
+54
+00:02:59.375 --> 00:03:01.775
+The rest sticks out and remodels the
+surface.
+
+55
+00:03:02.600 --> 00:03:04.500
+Two crystal structures show it.
+
+56
+00:03:05.175 --> 00:03:09.950
+One has cereblon, lenalidomide, and C K
+one alpha.
+
+57
+00:03:10.825 --> 00:03:13.050
+The other has cereblon, a newer analogue,
+and G S P T one.
+
+58
+00:03:16.675 --> 00:03:21.675
+Both dock with a beta hairpin loop and
+share a key glycine at the interface.
+
+59
+00:03:21.675 --> 00:03:24.650
+Mutate it, and binding breaks.
+
+60
+00:03:25.250 --> 00:03:29.850
+But they dock from different directions,
+so the ligase is permissive.
+
+61
+00:03:30.100 --> 00:03:32.225
+David: So glues reshape one protein.
+
+62
+00:03:32.900 --> 00:03:33.325
+What about P R O T A C s?
+
+63
+00:03:38.375 --> 00:03:39.725
+Alex: A P R O T A C is bivalent.
+
+64
+00:03:40.250 --> 00:03:42.250
+Two heads, joined by a linker.
+
+65
+00:03:42.925 --> 00:03:44.050
+One grabs the target.
+
+66
+00:03:44.625 --> 00:03:46.350
+The other grabs the E three ligase.
+
+67
+00:03:47.700 --> 00:03:48.800
+The idea is from two thousand one, from
+Crews, Deshaies, and Sakamoto.
+
+68
+00:03:53.075 --> 00:03:54.800
+The first ones were peptides.
+
+69
+00:03:54.800 --> 00:04:00.450
+One used a piece of the N F kappa B
+inhibitor to recruit the S C F ligase.
+
+70
+00:04:01.675 --> 00:04:12.275
+Another used a short piece of H I F one
+alpha to recruit V H L. But peptides are
+big and floppy, and poor at crossing
+membranes.
+
+71
+00:04:12.725 --> 00:04:17.775
+David: So the field needed small molecule
+V H L ligands.
+
+72
+00:04:18.375 --> 00:04:19.575
+Alex: That took a decade.
+
+73
+00:04:21.750 --> 00:04:26.800
+In two thousand twelve, the Ciulli group
+in Cambridge and the Crews group at Yale
+reported the first ones.
+
+74
+00:04:26.800 --> 00:04:36.725
+Careful work around the key hydroxyproline
+turned them into nanomolar binders, and
+then into a potent V H L inhibitor.
+
+75
+00:04:37.000 --> 00:04:38.050
+David: Then came M Z one.
+
+76
+00:04:40.075 --> 00:04:40.525
+Alex: Right.
+
+77
+00:04:42.625 --> 00:04:47.400
+In two thousand fifteen, the Ciulli lab
+joined J Q one to the V H L ligand and
+made M Z one.
+
+78
+00:04:50.100 --> 00:04:57.800
+J Q one blocks all three B E T
+bromodomains about equally, with a K d
+near one hundred nanomolar.
+
+79
+00:04:57.800 --> 00:05:05.750
+But M Z one degrades B R D four
+preferentially, with a greater than ten
+fold window.
+
+80
+00:05:06.475 --> 00:05:10.775
+The same year, two C R B N based degraders
+appeared, A R V eight two five and d B E T
+one.
+
+81
+00:05:16.800 --> 00:05:17.775
+Those degrade all three.
+
+82
+00:05:19.225 --> 00:05:23.150
+So the choice of ligase matters, not just
+the warhead.
+
+83
+00:05:23.600 --> 00:05:29.950
+David: If J Q one binds all three equally,
+why does M Z one pick B R D four?
+
+84
+00:05:32.050 --> 00:05:33.925
+Alex: That is the central question.
+
+85
+00:05:34.250 --> 00:05:37.050
+And the answer is the ternary complex.
+
+86
+00:05:37.775 --> 00:05:40.625
+For years, designers thought in binary
+terms.
+
+87
+00:05:41.100 --> 00:05:43.275
+They optimised each head separately.
+
+88
+00:05:44.150 --> 00:05:46.225
+Then they joined the heads with a linker.
+
+89
+00:05:47.025 --> 00:05:48.425
+The linker was just rope.
+
+90
+00:05:49.325 --> 00:05:51.800
+Most linkers were P E G chains.
+
+91
+00:05:52.500 --> 00:05:57.250
+The attachment point was picked where the
+structure looked solvent exposed.
+
+92
+00:05:57.675 --> 00:06:01.625
+David: But better binary binding does not
+mean better degradation.
+
+93
+00:06:02.950 --> 00:06:03.500
+Alex: Exactly.
+
+94
+00:06:04.425 --> 00:06:07.750
+There are cases where tighter binding
+gives worse degradation.
+
+95
+00:06:08.300 --> 00:06:11.400
+And linker length alone can flip the
+result.
+
+96
+00:06:12.325 --> 00:06:17.575
+One oestrogen receptor degrader worked
+best with a sixteen atom linker.
+
+97
+00:06:19.825 --> 00:06:23.375
+A T B K one degrader changed dramatically
+with linker length alone.
+
+98
+00:06:23.850 --> 00:06:25.925
+David: The structure from the last
+episode.
+
+99
+00:06:26.625 --> 00:06:27.225
+The bowl.
+
+100
+00:06:27.875 --> 00:06:28.325
+Alex: Yes.
+
+101
+00:06:28.775 --> 00:06:35.875
+In early two thousand seventeen, Gadd and
+colleagues solved the first P R O T A C
+ternary structure.
+
+102
+00:06:41.200 --> 00:06:45.750
+B R D four B D two, M Z one, and the V H L
+complex, at two point seven angstroms.
+
+103
+00:06:46.825 --> 00:06:52.600
+The two proteins form a bowl shaped
+interface, and M Z one sits inside it.
+
+104
+00:06:53.275 --> 00:07:00.550
+The buried surface is more than two
+thousand six hundred square angstroms,
+more than either glue structure.
+
+105
+00:07:01.100 --> 00:07:03.650
+David: And the linker is not just rope.
+
+106
+00:07:04.475 --> 00:07:05.450
+Alex: Far from it.
+
+107
+00:07:05.950 --> 00:07:08.150
+The P E G linker is heavily buried.
+
+108
+00:07:08.675 --> 00:07:10.150
+It touches both proteins.
+
+109
+00:07:10.725 --> 00:07:15.450
+Parts of each warhead that are exposed in
+the binary structures are buried here
+instead.
+
+110
+00:07:17.100 --> 00:07:20.700
+J Q one touches V H L. The V H L ligand
+touches B R D four.
+
+111
+00:07:22.475 --> 00:07:26.125
+The linker folds up and sandwiches itself
+between the two heads.
+
+112
+00:07:26.800 --> 00:07:29.100
+That folding suggested a new design.
+
+113
+00:07:29.900 --> 00:07:37.775
+The tert leucine group sits close to J Q
+one, so the group replaced it with
+penicillamine and built the A T series.
+
+114
+00:07:38.400 --> 00:07:40.925
+More selective, slightly less potent.
+
+115
+00:07:42.900 --> 00:07:46.350
+David: So selectivity lives in the ternary
+complex.
+
+116
+00:07:47.225 --> 00:07:48.325
+How do you measure it?
+
+117
+00:07:49.250 --> 00:07:51.925
+Alex: With a number called cooperativity,
+alpha.
+
+118
+00:07:52.425 --> 00:07:55.600
+Does the second protein make the first one
+bind better?
+
+119
+00:07:56.475 --> 00:08:01.100
+If alpha is greater than one, the two
+proteins like each other in the complex.
+
+120
+00:08:01.800 --> 00:08:04.250
+If it is less than one, they repel.
+
+121
+00:08:05.375 --> 00:08:16.900
+Gadd measured it with reverse I T C. Every
+B E T bromodomain showed positive
+cooperativity, but B R D four B D two was
+the strongest.
+
+122
+00:08:17.725 --> 00:08:21.500
+And the amount of complex formed tracked
+alpha closely.
+
+123
+00:08:22.425 --> 00:08:24.000
+David: Correlation is not proof.
+
+124
+00:08:24.875 --> 00:08:25.750
+Did they test it?
+
+125
+00:08:26.250 --> 00:08:27.975
+Alex: They did, with a clean swap.
+
+126
+00:08:28.525 --> 00:08:37.900
+They took three interface residues from B
+R D four B D two and put them into B R D
+two B D one, and vice versa.
+
+127
+00:08:38.825 --> 00:08:41.300
+The cooperativity flipped with the
+residues.
+
+128
+00:08:41.300 --> 00:08:44.350
+And binary binding did not change at all.
+
+129
+00:08:44.975 --> 00:08:50.275
+So the selectivity is written in the
+protein protein contacts, not in the
+warheads.
+
+130
+00:08:50.625 --> 00:08:52.975
+David: That is the new dimension in the
+title.
+
+131
+00:08:53.725 --> 00:08:53.925
+Alex: Yes.
+
+132
+00:08:54.400 --> 00:08:59.025
+Design has been working in two dimensions,
+one binary interaction at a time.
+
+133
+00:08:59.700 --> 00:09:01.750
+The ternary complex adds a third.
+
+134
+00:09:02.325 --> 00:09:04.450
+The whole is greater than the sum of the
+parts.
+
+135
+00:09:04.775 --> 00:09:08.650
+A weak ligand can work if the complex is
+cooperative enough.
+
+136
+00:09:09.375 --> 00:09:11.925
+A promiscuous ligand can become selective.
+
+137
+00:09:13.125 --> 00:09:15.300
+David: What should designers actually do
+differently?
+
+138
+00:09:16.000 --> 00:09:17.650
+Alex: The review lays out a pipeline.
+
+139
+00:09:18.300 --> 00:09:19.275
+First, the basics.
+
+140
+00:09:19.850 --> 00:09:22.725
+Stability, solubility, permeability.
+
+141
+00:09:23.125 --> 00:09:33.325
+Then binary engagement, measured by I T C,
+fluorescence polarisation, S P R, and B L
+I. Then the new part.
+
+142
+00:09:34.750 --> 00:09:36.475
+Characterise the ternary complex itself.
+
+143
+00:09:37.450 --> 00:09:39.625
+Crystal structures when you can get them.
+
+144
+00:09:40.400 --> 00:09:49.075
+Cooperativity by I T C. Assays like
+AlphaLISA and T R FRET to count how much
+complex forms.
+
+145
+00:09:49.900 --> 00:09:52.400
+Then ubiquitination and degradation.
+
+146
+00:09:53.225 --> 00:09:57.500
+David: Does the review give an example
+where cooperativity already paid off?
+
+147
+00:09:58.250 --> 00:09:59.875
+Alex: Yes, our last episode.
+
+148
+00:10:00.500 --> 00:10:01.000
+The homo P R O T A C s.
+
+149
+00:10:04.000 --> 00:10:08.350
+Two V H L ligands joined together, so V H
+L degrades itself.
+
+150
+00:10:09.075 --> 00:10:14.300
+The most potent one, C M eleven, was also
+the most cooperative for V H L
+dimerisation.
+
+151
+00:10:15.775 --> 00:10:17.775
+Same lesson, different molecule.
+
+152
+00:10:18.200 --> 00:10:20.125
+David: What are the limits of this review?
+
+153
+00:10:20.875 --> 00:10:21.250
+Alex: Three.
+
+154
+00:10:21.825 --> 00:10:23.350
+The first limit is simple.
+
+155
+00:10:23.900 --> 00:10:26.275
+It is a review, not new experiments.
+
+156
+00:10:26.975 --> 00:10:28.800
+It synthesises what was known in two
+thousand seventeen.
+
+157
+00:10:31.175 --> 00:10:33.550
+The second limit is the sample size.
+
+158
+00:10:34.075 --> 00:10:37.750
+At that point there was exactly one
+ternary structure.
+
+159
+00:10:38.600 --> 00:10:40.525
+One example shows it can be done.
+
+160
+00:10:41.200 --> 00:10:43.525
+It does not show it always works that way.
+
+161
+00:10:44.350 --> 00:10:46.175
+The third limit is the tools.
+
+162
+00:10:46.900 --> 00:10:48.275
+They were still catching up.
+
+163
+00:10:48.275 --> 00:10:52.250
+I T C is slow and needs a lot of material.
+
+164
+00:10:52.950 --> 00:10:54.275
+David: And the takeaway?
+
+165
+00:10:55.800 --> 00:10:59.375
+Alex: Design for the ternary complex, not
+just for binary affinity.
+
+166
+00:11:00.525 --> 00:11:05.775
+Borrow surface area and molecular
+recognition from nature, the way glues
+already do.
+
+167
+00:11:06.700 --> 00:11:09.000
+Measure cooperativity, and use it.
+
+168
+00:11:09.525 --> 00:11:10.975
+That is the new dimension.
+
+169
+00:11:11.775 --> 00:11:16.850
+David: One sentence to remember: a
+degrader is not two binders plus a rope.
+
+170
+00:11:17.525 --> 00:11:21.225
+It is a three body system, and the third
+body decides.
+
+171
+00:11:22.475 --> 00:11:27.325
+David: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+172
+00:11:28.000 --> 00:11:29.000
+See you next time.
