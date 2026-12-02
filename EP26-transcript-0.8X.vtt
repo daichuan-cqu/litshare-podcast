@@ -1,0 +1,664 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.650
+David: Welcome to LitShare.
+
+2
+00:00:02.200 --> 00:00:04.925
+This is Protein Degradation English
+Corner.
+
+3
+00:00:04.988 --> 00:00:06.238
+Episode twenty-six.
+
+4
+00:00:09.300 --> 00:00:09.875
+J A C S, Craig M. Crews.
+
+5
+00:00:11.675 --> 00:00:14.075
+Our story today is chemical knockouts.
+
+6
+00:00:14.625 --> 00:00:17.050
+A PROTAC that works in living cells.
+
+7
+00:00:20.650 --> 00:00:22.950
+In two thousand one, the PROTAC worked in
+a test tube.
+
+8
+00:00:23.375 --> 00:00:27.025
+The question is whether it can work inside
+a living cell.
+
+9
+00:00:27.850 --> 00:00:30.550
+Alex: That is the question this paper
+answers.
+
+10
+00:00:33.450 --> 00:00:46.375
+In two thousand one, Crews's group showed
+that a PROTAC could force the degradation
+of a protein called methionine
+aminopeptidase two, but only in a cell
+lysate, a soup of broken-open cells.
+
+11
+00:00:47.100 --> 00:00:54.325
+The next version needed microinjection, a
+needle pushing the molecule into one cell
+at a time.
+
+12
+00:00:55.125 --> 00:00:56.175
+Neither is a drug.
+
+13
+00:00:56.900 --> 00:01:00.175
+Neither is a tool you can just add to
+cells and watch.
+
+14
+00:01:01.150 --> 00:01:03.050
+David: Why was that so hard?
+
+15
+00:01:04.225 --> 00:01:07.300
+What stops a PROTAC from walking into a
+cell?
+
+16
+00:01:08.575 --> 00:01:09.525
+Alex: The E3 end.
+
+17
+00:01:10.050 --> 00:01:16.725
+The first PROTACs used a peptide to grab
+the E3 ligase, and peptides do not cross
+cell membranes.
+
+18
+00:01:17.150 --> 00:01:19.050
+They are too big and too charged.
+
+19
+00:01:19.425 --> 00:01:23.825
+So the molecule could only work if you
+broke the cell open or injected it.
+
+20
+00:01:25.375 --> 00:01:29.875
+The two thousand four paper fixes that
+with three design changes, in two new
+molecules, PROTAC four and PROTAC five.
+
+21
+00:01:33.050 --> 00:01:37.050
+David: Start with the first change, the E3
+side.
+
+22
+00:01:37.450 --> 00:01:38.750
+Alex: They switched ligases.
+
+23
+00:01:39.500 --> 00:01:50.150
+Instead of S C F, they used V H L, the von
+Hippel-Lindau tumor suppressor protein,
+part of the V B C Cul two E3 ligase
+complex.
+
+24
+00:01:50.875 --> 00:02:02.100
+And the ligand is a seven amino acid
+peptide, A L A P Y I P, copied from H I F
+one alpha, the hypoxia factor.
+
+25
+00:02:02.100 --> 00:02:15.425
+Under normal oxygen, the cell's own prolyl
+hydroxylase adds an oxygen to the central
+proline of that sequence, and only then
+does V H L recognize it and bind.
+
+26
+00:02:16.950 --> 00:02:20.425
+David: So the PROTAC does not invent
+anything new.
+
+27
+00:02:20.950 --> 00:02:24.850
+It reuses a disposal signal the cell
+already runs.
+
+28
+00:02:25.950 --> 00:02:26.475
+Alex: Exactly.
+
+29
+00:02:27.400 --> 00:02:31.050
+H I F one alpha is normally destroyed this
+way all the time.
+
+30
+00:02:31.700 --> 00:02:35.200
+The PROTAC just plugs into that existing
+disposal route.
+
+31
+00:02:35.775 --> 00:02:38.625
+But the peptide still has to get inside
+the cell.
+
+32
+00:02:38.625 --> 00:02:40.825
+That is the second change.
+
+33
+00:02:41.225 --> 00:02:43.225
+David: The polyarginine tag.
+
+34
+00:02:43.825 --> 00:02:44.150
+Alex: Yes.
+
+35
+00:02:44.650 --> 00:02:47.850
+Eight D-arginines attached to the end of
+the peptide.
+
+36
+00:02:49.000 --> 00:02:54.000
+Arginine-rich tails cross membranes, the
+same trick the HIV Tat protein uses.
+
+37
+00:02:54.625 --> 00:03:02.400
+And because these are D-arginines, the
+mirror image of the natural form, the
+cell's proteases cannot chew them up.
+
+38
+00:03:03.125 --> 00:03:07.975
+The tag makes the whole molecule cell-
+permeable and stable enough to survive.
+
+39
+00:03:08.375 --> 00:03:11.025
+David: And the third change is on the
+target side.
+
+40
+00:03:11.025 --> 00:03:12.650
+Alex: A ligand called A P two one nine
+nine eight.
+
+41
+00:03:15.575 --> 00:03:22.875
+It was designed by ARIAD Pharmaceuticals
+for a mutant form of a protein called F K
+B P twelve.
+
+42
+00:03:23.575 --> 00:03:33.975
+The mutant, F thirty-six V, has a hole
+where a phenylalanine used to be, and the
+ligand has a bump that fits exactly into
+that hole.
+
+43
+00:03:34.650 --> 00:03:38.325
+So it binds only the mutant, never the
+normal protein.
+
+44
+00:03:39.050 --> 00:03:42.300
+The target is orthogonal, clean by design.
+
+45
+00:03:42.725 --> 00:03:45.425
+David: What did they actually watch
+disappear?
+
+46
+00:03:45.425 --> 00:03:47.400
+Alex: A glowing target.
+
+47
+00:03:47.925 --> 00:03:56.900
+They built HeLa cells that stably express
+the mutant F K B P twelve fused to E G F
+P, the green fluorescent protein.
+
+48
+00:03:57.650 --> 00:04:00.500
+If the PROTAC works, the green glow fades.
+
+49
+00:04:03.375 --> 00:04:06.550
+At twenty-five micromolar, after two and a
+half hours, the fluorescence was gone.
+
+50
+00:04:07.500 --> 00:04:09.150
+And a Western blot confirmed it.
+
+51
+00:04:09.675 --> 00:04:13.075
+The protein was destroyed, not just
+switched off.
+
+52
+00:04:14.050 --> 00:04:15.425
+David: Two and a half hours is fast.
+
+53
+00:04:16.175 --> 00:04:20.200
+But how do we know the PROTAC did it, and
+not something else?
+
+54
+00:04:20.200 --> 00:04:21.600
+Alex: Two controls.
+
+55
+00:04:22.150 --> 00:04:29.000
+First, they added the two halves
+separately, the bump ligand on its own and
+the H I F peptide on its own.
+
+56
+00:04:29.525 --> 00:04:30.225
+Nothing happened.
+
+57
+00:04:31.300 --> 00:04:33.175
+The two ends must be chemically linked.
+
+58
+00:04:33.825 --> 00:04:42.825
+Second, they tried the same experiment in
+seven eight six O cells, a kidney cancer
+line that makes no V H L protein at all.
+
+59
+00:04:43.400 --> 00:04:44.975
+Again, nothing happened.
+
+60
+00:04:45.775 --> 00:04:48.025
+No V H L, no degradation.
+
+61
+00:04:48.925 --> 00:04:51.850
+That proves the E3 ligase is required.
+
+62
+00:04:52.450 --> 00:04:54.425
+David: Did the cells survive the
+treatment?
+
+63
+00:04:55.050 --> 00:04:55.350
+Alex: Yes.
+
+64
+00:04:56.375 --> 00:05:01.100
+Bright-field images before and after
+showed the same cell density and the same
+shape.
+
+65
+00:05:02.575 --> 00:05:05.100
+Destroying one chosen protein does not
+kill the cell.
+
+66
+00:05:05.800 --> 00:05:09.675
+That matters, because the whole idea is a
+scalpel, not a hammer.
+
+67
+00:05:10.100 --> 00:05:12.525
+David: That is one artificial target.
+
+68
+00:05:13.175 --> 00:05:13.875
+Did they try a real one?
+
+69
+00:05:15.175 --> 00:05:16.075
+Alex: That is PROTAC five.
+
+70
+00:05:19.050 --> 00:05:39.775
+Same E3 module, but the target ligand is D
+H T, dihydrotestosterone, and the target
+is the androgen receptor, the A R. The
+androgen receptor drives prostate tumor
+growth, even in some tumors that no longer
+respond to hormone therapy.
+
+71
+00:05:40.600 --> 00:05:44.250
+So this is a disease-relevant target, not
+a model.
+
+72
+00:05:44.875 --> 00:05:45.650
+David: And the result?
+
+73
+00:05:46.250 --> 00:05:57.875
+Alex: In H E K two nine three cells
+expressing G F P-tagged A R, twenty-five
+to one hundred micromolar of PROTAC five
+cut the fluorescence within one hour.
+
+74
+00:05:59.725 --> 00:06:01.300
+Below twenty-five micromolar, nothing.
+
+75
+00:06:01.300 --> 00:06:07.400
+A Western blot with an anti-A R antibody
+confirmed the receptor was gone.
+
+76
+00:06:07.875 --> 00:06:09.100
+David: Same controls?
+
+77
+00:06:09.975 --> 00:06:10.900
+Alex: Stronger ones.
+
+78
+00:06:12.000 --> 00:06:19.100
+Pretreating the cells with epoxomicin, the
+proteasome inhibitor from our last
+episode, blocked the degradation
+completely.
+
+79
+00:06:19.700 --> 00:06:22.150
+That proves the proteasome does the
+cutting.
+
+80
+00:06:22.150 --> 00:06:30.900
+And adding a ten-fold excess of
+testosterone, which competes for the same
+binding site on the receptor, also blocked
+it.
+
+81
+00:06:31.550 --> 00:06:36.925
+The D H T end has to bind the receptor,
+and the proteasome has to do the work.
+
+82
+00:06:36.925 --> 00:06:39.400
+Everything in the chain was tested.
+
+83
+00:06:40.350 --> 00:06:41.000
+David: Wait.
+
+84
+00:06:41.325 --> 00:06:43.900
+The title of this paper says in vivo.
+
+85
+00:06:44.675 --> 00:06:47.550
+But everything you described is in
+cultured cells.
+
+86
+00:06:48.250 --> 00:06:49.300
+Where are the animals?
+
+87
+00:06:50.575 --> 00:06:51.075
+Alex: Good catch.
+
+88
+00:06:51.700 --> 00:06:53.500
+There are no animals in this paper.
+
+89
+00:06:54.225 --> 00:06:59.300
+In vivo here means in living cells, as
+opposed to the test tube lysate of two
+thousand one.
+
+90
+00:07:01.175 --> 00:07:04.625
+The authors use the phrase for intact
+cells in a dish.
+
+91
+00:07:05.200 --> 00:07:10.300
+The first real animal experiment with a
+PROTAC came eleven years later, in two
+thousand fifteen.
+
+92
+00:07:11.700 --> 00:07:15.975
+So the title is honest, but the words need
+translating.
+
+93
+00:07:16.500 --> 00:07:20.025
+This paper proves the idea works in a
+living cell.
+
+94
+00:07:20.750 --> 00:07:22.000
+The mouse comes later.
+
+95
+00:07:22.675 --> 00:07:25.225
+David: So what does this paper actually
+change?
+
+96
+00:07:25.925 --> 00:07:29.575
+Alex: It turns the PROTAC from a
+demonstration into a tool.
+
+97
+00:07:30.275 --> 00:07:33.125
+The authors call the result a chemical
+knockout.
+
+98
+00:07:33.500 --> 00:07:35.650
+A genetic knockout deletes a gene.
+
+99
+00:07:36.175 --> 00:07:40.775
+A chemical knockout removes the protein,
+without touching the DNA at all.
+
+100
+00:07:41.350 --> 00:07:42.600
+And you control it.
+
+101
+00:07:43.125 --> 00:07:47.025
+You choose the dose, you choose the
+timing, and you can wash it out.
+
+102
+00:07:47.025 --> 00:07:49.225
+A gene knockout is permanent.
+
+103
+00:07:49.775 --> 00:07:50.900
+This is reversible.
+
+104
+00:07:51.325 --> 00:07:53.450
+David: And the design is modular.
+
+105
+00:07:54.600 --> 00:07:56.875
+Alex: That is the point the discussion
+makes.
+
+106
+00:07:57.625 --> 00:08:03.000
+Swap the target ligand, keep the E3
+module, and you can aim at a different
+protein.
+
+107
+00:08:03.800 --> 00:08:13.300
+Any protein with a ligand and an exposed
+lysine nearby can in principle be
+degraded, because ubiquitin goes onto
+lysines.
+
+108
+00:08:14.000 --> 00:08:22.600
+And since some E3 ligases are only
+expressed in certain tissues, the authors
+even suggest tissue-specific drugs.
+
+109
+00:08:22.600 --> 00:08:30.800
+They also imagine libraries of PROTACs,
+screened for the phenotype they cause, to
+find new drug targets.
+
+110
+00:08:31.150 --> 00:08:32.250
+David: What are the limits?
+
+111
+00:08:33.000 --> 00:08:33.900
+Alex: Three big ones.
+
+112
+00:08:34.375 --> 00:08:35.450
+First, the doses.
+
+113
+00:08:37.900 --> 00:08:39.475
+Twenty-five to one hundred micromolar is
+high.
+
+114
+00:08:40.050 --> 00:08:42.700
+A real drug works at nanomolar doses.
+
+115
+00:08:43.625 --> 00:08:51.325
+Second, both targets are engineered G F P
+fusions, not natural proteins in their
+normal setting.
+
+116
+00:08:52.125 --> 00:08:55.225
+The paper never degrades an endogenous
+protein.
+
+117
+00:08:55.225 --> 00:08:59.675
+Third, the E3 ligand is still a peptide.
+
+118
+00:09:00.300 --> 00:09:06.025
+It needs the cell to hydroxylate it, and
+it carries a big charged arginine tail.
+
+119
+00:09:06.775 --> 00:09:10.125
+It works, but it is not a drug-like
+molecule.
+
+120
+00:09:10.850 --> 00:09:13.950
+The small-molecule E3 ligands come later.
+
+121
+00:09:14.475 --> 00:09:15.625
+David: And the linker?
+
+122
+00:09:16.050 --> 00:09:17.625
+Alex: The paper notes it too.
+
+123
+00:09:18.025 --> 00:09:25.175
+The spacer is two aminocaproic acids,
+twelve atoms long, and it was flexible
+enough for these two targets.
+
+124
+00:09:25.725 --> 00:09:35.125
+But the authors say different proteins
+will probably need different lengths,
+because the lysine that gets ubiquitinated
+has to sit in the right place.
+
+125
+00:09:35.700 --> 00:09:37.225
+David: Let me put the arc together.
+
+126
+00:09:39.125 --> 00:09:39.900
+Episode twenty-five stopped the
+proteasome.
+
+127
+00:09:41.350 --> 00:09:44.850
+This episode aims it, inside a living
+cell.
+
+128
+00:09:45.725 --> 00:09:46.550
+Alex: That is the arc.
+
+129
+00:09:48.275 --> 00:09:51.025
+Epoxomicin proved the proteasome could be
+stopped cleanly.
+
+130
+00:09:51.600 --> 00:09:55.925
+This paper proves it can be aimed, by
+simply adding a molecule to cells.
+
+131
+00:09:56.600 --> 00:09:57.050
+No needles.
+
+132
+00:09:57.525 --> 00:09:58.650
+No genetic engineering.
+
+133
+00:09:59.350 --> 00:10:02.900
+Two years after the idea, the PROTAC is a
+working tool.
+
+134
+00:10:03.525 --> 00:10:09.350
+David: Next time, we fix the weakest part
+of this design, the peptide E3 ligand.
+
+135
+00:10:09.950 --> 00:10:18.700
+A small molecule that grabs V H L. You
+have been listening to Protein Degradation
+English Corner, from Litshare.
+
+136
+00:10:19.400 --> 00:10:20.375
+See you next time.

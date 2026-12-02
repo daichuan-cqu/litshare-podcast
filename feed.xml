@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP26 | JACS | Craig M. Crews: Chemical Knockouts: PROTACs That Work in Living Cells</title>
+      <description><![CDATA[In 2001, the PROTAC degraded a protein in a test tube. This 2004 JACS paper makes it work in living cells. Two new molecules, PROTAC-4 and PROTAC-5, carry a VHL-binding peptide from HIF-1-alpha, a poly-D-arginine tag that smuggles them across the membrane, and a bump-hole ligand that binds only a mutant FKBP12 or the androgen receptor. In HeLa cells, 25 micromolar PROTAC-4 erases a glowing FKBP12 fusion in two and a half hours; in HEK293 cells, PROTAC-5 erases the androgen receptor within one hour. Controls prove every link: unlinked pieces do nothing, VHL-null cells do nothing, and epoxomicin blocks it, so the proteasome does the cutting. One honest note: the paper's "in vivo" means living cells, not animals — the mouse work came eleven years later. The authors call the result a chemical knockout: remove a protein without touching its gene, with dose and timing control. EP25 stopped the machine; EP26 aims it.
+
+Paper: Schneekloth, J. S. Jr. et al. "Chemical Genetic Control of Protein Levels: Selective in Vivo Targeted Degradation." Journal of the American Chemical Society 126, 3748–3754 (2004). DOI: 10.1021/ja039025z]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP26-0.8X.mp3" length="2484749" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP26-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP26-0.8X.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 16:21:26 +0800</pubDate>
+      <itunes:duration>10:21</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP25 | PNAS | Craig M. Crews: Epoxomicin: The Proteasome Inhibitor That Started It All</title>
       <description><![CDATA[Before the PROTAC, there was a mystery: a natural product from a soil bacterium that shrank melanoma tumors in mice, with no known target. In this 1999 PNAS paper, Craig Crews's group at Yale went fishing for it with a biotinylated probe and pulled out the answer — the 20S proteasome. Epoxomicin covalently binds four catalytic beta subunits (LMP7, X, MECL1, Z) and blocks the chymotrypsin-like activity with an association rate of 35,400 per molar per second, four to five times faster than the best inhibitors of the day, while leaving trypsin, chymotrypsin, papain, calpain and cathepsin B untouched up to 50 micromolar. In cells it raises p53 thirty-fold; in mice it cuts ear swelling by 44% at a nontoxic dose and by 95% in the irritation model, by blocking NF-kappa-B. The paper is honest about what it does not show — the atomic structure of the adduct came later. The epoxyketone pharmacophore went on to become carfilzomib, an approved multiple myeloma drug. The prequel to the PROTAC: first stop the machine, then aim it.
 
