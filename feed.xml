@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP32 | Chem Rev | Craig M. Crews: Small-Molecule Modulation of Protein Homeostasis</title>
+      <description><![CDATA[The closing episode of the Crews series, and the widest lens yet. This 2017 Chemical Reviews survey by George Burslem and Craig Crews asks a bigger question than the PROTAC alone: what are all the ways a small molecule can control the level of a protein inside a cell? The toolbox has six families — proteasome inhibitors that stop the machine, molecular glues that rewire it, PROTACs that aim it, SNIPERs that recruit a different ligase, greasy tags that fake a misfolded protein, and genetic tags for the lab. The review retells the PROTAC story we followed paper by paper, adds the sharp details — a RIPK2 PROTAC at 1.4 nanomolar despite weak VHL binding, a linker where one extra ethylene glycol unit kills all activity, the hook effect, and CLIPTAC, a PROTAC assembled inside the cell — and ends with a scorecard of seven systems. Its verdict, written in 2017: of the techniques that work without genetic modification, PROTACs have the best chance of becoming new drugs. Two years later, the first PROTAC entered a human trial. Eight episodes, eighteen years, from a soil bacterium to a drug.
+
+Paper: Burslem, G. M. & Crews, C. M. "Small-Molecule Modulation of Protein Homeostasis." Chemical Reviews 117, 11269–11301 (2017). DOI: 10.1021/acs.chemrev.7b00077]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP32-0.8X.mp3" length="2270477" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP32-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP32-0.8X.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 17:28:41 +0800</pubDate>
+      <itunes:duration>9:27</itunes:duration>
+      <itunes:episode>32</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP31 | Cell Chem Biol | Craig M. Crews: Targeted Protein Degradation: From Chemical Biology to Drug Discovery</title>
       <description><![CDATA[This episode is different: not a single experiment, but a review — the field looking at itself in the mirror in 2017. Sixteen years after the first PROTAC, Craig Crews and Philipp Cromm take stock. Most drugs work by occupancy: an inhibitor must sit on its target and stay above ninety percent inhibition at all times. Degraders work by event: one brief meeting with the cell's destruction machinery is enough, and only about twenty percent of the human proteome is reachable with the old tools. The review walks the whole road — HSP90 inhibition, the SERD fulvestrant, hydrophobic tagging that reached the undruggable pseudokinase Her3 — then the PROTAC timeline: the 2001 proof of concept, the VHL ligand with a Kd of 185 nanomolar, HaloPROTACs at 19 nanomolar, the catalytic proof in animals, and ARV-825 degrading BRD4 at picomolar doses. Its most beautiful moment is the first ternary crystal structure, MZ1 holding BRD4 and VHL together in a bowl. And it is honest about what is missing: the linker, resistance, and the clinic — in 2017, no PROTAC had yet entered a human. The midpoint of the series: the science is proven, the drug is not here yet.
 

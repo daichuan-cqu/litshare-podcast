@@ -1,0 +1,634 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.925
+David: Welcome to LitShare.
+
+00:00:01.988 --> 00:00:03.238
+Episode thirty two.
+
+00:00:04.175 --> 00:00:05.350
+Chemical Reviews.
+
+00:00:06.125 --> 00:00:06.825
+Craig M. Crews.
+
+00:00:08.275 --> 00:00:12.475
+Small molecule modulation of protein
+homeostasis.
+
+00:00:13.200 --> 00:00:16.625
+Alex: This is the last episode of the
+Crews series.
+
+00:00:17.175 --> 00:00:18.425
+And it is a review.
+
+00:00:18.850 --> 00:00:20.325
+The second review in a row.
+
+00:00:20.875 --> 00:00:23.200
+But this one looks wider than the last.
+
+00:00:23.775 --> 00:00:28.300
+David: Last episode gathered sixteen years
+of P R O T A Cs into one picture.
+
+00:00:29.050 --> 00:00:31.100
+This review asks a bigger question.
+
+00:00:31.675 --> 00:00:35.775
+What are all the ways a small molecule can
+control protein levels?
+
+00:00:36.400 --> 00:00:38.275
+Alex: The starting point is simple.
+
+00:00:38.875 --> 00:00:41.125
+Most proteins have no pocket to block.
+
+00:00:41.925 --> 00:00:43.700
+Gene tools can silence them.
+
+00:00:44.150 --> 00:00:45.825
+But gene tools are slow.
+
+00:00:46.250 --> 00:00:48.275
+And they are hard to turn into drugs.
+
+00:00:49.000 --> 00:00:51.300
+David: Small molecules have three gifts.
+
+00:00:52.250 --> 00:00:53.300
+They enter cells.
+
+00:00:53.975 --> 00:00:54.975
+They act fast.
+
+00:00:55.575 --> 00:00:57.450
+And they can become drugs.
+
+00:00:58.575 --> 00:01:01.825
+The review sorts the whole toolbox into
+families.
+
+00:01:02.600 --> 00:01:03.525
+Alex: First family.
+
+00:01:03.950 --> 00:01:05.075
+Stop the machine.
+
+00:01:06.425 --> 00:01:08.850
+Proteasome inhibitors block all
+degradation at once.
+
+00:01:10.275 --> 00:01:10.950
+Epoxomicin was the proof.
+
+00:01:11.525 --> 00:01:12.025
+It became carfilzomib.
+
+00:01:13.425 --> 00:01:14.400
+A myeloma drug.
+
+00:01:14.850 --> 00:01:16.250
+David: But stopping everything is blunt.
+
+00:01:16.475 --> 00:01:17.475
+The cell needs its proteasome.
+
+00:01:18.975 --> 00:01:20.675
+These drugs work in the clinic.
+
+00:01:21.050 --> 00:01:23.750
+But they are poor tools for asking
+questions.
+
+00:01:24.475 --> 00:01:25.275
+Alex: Second family.
+
+00:01:25.650 --> 00:01:26.000
+The glue.
+
+00:01:27.425 --> 00:01:28.850
+Thalidomide was a mystery for decades.
+
+00:01:30.550 --> 00:01:31.625
+In twenty ten, its target was found.
+
+00:01:32.400 --> 00:01:34.525
+It binds the ligase cereblon.
+
+00:01:35.025 --> 00:01:37.375
+And it rewires what cereblon destroys.
+
+00:01:38.200 --> 00:01:40.050
+David: That rewiring is powerful.
+
+00:01:40.050 --> 00:01:48.550
+A newer analog called C C eight eight five
+degrades a protein called G S P T one.
+
+00:01:49.500 --> 00:01:51.675
+Nobody designed it for that target.
+
+00:01:52.325 --> 00:01:53.775
+It was found by screening.
+
+00:01:54.500 --> 00:01:58.800
+And it shows a glue can reach a protein no
+one planned to touch.
+
+00:01:59.400 --> 00:02:02.625
+Alex: The older drugs in this family are F
+D A approved.
+
+00:02:02.975 --> 00:02:05.550
+They prove degradation can treat disease.
+
+00:02:06.175 --> 00:02:07.625
+But they were found by luck.
+
+00:02:08.350 --> 00:02:11.350
+Designing a new glue from scratch is still
+hard.
+
+00:02:11.950 --> 00:02:12.675
+David: Third family.
+
+00:02:13.250 --> 00:02:17.800
+The P R O T A C. The star of this series.
+
+00:02:18.575 --> 00:02:20.125
+Two ends and a linker.
+
+00:02:20.925 --> 00:02:22.525
+One end grabs the target.
+
+00:02:23.225 --> 00:02:24.750
+The other grabs a ligase.
+
+00:02:25.375 --> 00:02:26.850
+The cell does the rest.
+
+00:02:28.125 --> 00:02:31.725
+Alex: The review retells the story we
+followed paper by paper.
+
+00:02:32.250 --> 00:02:32.875
+Two thousand one.
+
+00:02:33.350 --> 00:02:37.875
+The first P R O T A C. Ovalicin and a
+peptide.
+
+00:02:38.550 --> 00:02:42.825
+It destroyed Met A P two in cell extracts
+in thirty minutes.
+
+00:02:43.525 --> 00:02:44.325
+David: Two thousand eight.
+
+00:02:44.875 --> 00:02:47.375
+The first all small molecule version.
+
+00:02:48.475 --> 00:02:49.975
+Nutlin grabs M D M two.
+
+00:02:50.550 --> 00:02:53.250
+It removed the androgen receptor in cells.
+
+00:02:53.825 --> 00:02:55.050
+A proof of principle.
+
+00:02:55.550 --> 00:02:58.375
+But the field soon moved on to better
+handles.
+
+00:02:59.100 --> 00:03:00.700
+Alex: Then the V H L ligand.
+
+00:03:01.150 --> 00:03:04.350
+A small molecule that reads a hydroxylated
+proline.
+
+00:03:05.025 --> 00:03:10.300
+Built into Halo P R O T A Cs, it cleared
+tagged proteins almost completely.
+
+00:03:11.000 --> 00:03:13.100
+And it opened the door to real drugs.
+
+00:03:14.125 --> 00:03:15.800
+David: The numbers get sharp here.
+
+00:03:17.925 --> 00:03:22.450
+A P R O T A C for R I P K two works at one
+point four nanomolar.
+
+00:03:23.050 --> 00:03:26.900
+Even though its grip on V H L is two
+hundred times weaker.
+
+00:03:27.950 --> 00:03:29.750
+Binding is not the whole story.
+
+00:03:30.475 --> 00:03:33.225
+The shape of the three way complex matters
+more.
+
+00:03:34.150 --> 00:03:35.850
+Alex: And the proof of catalysis.
+
+00:03:36.550 --> 00:03:38.925
+One molecule destroys many targets.
+
+00:03:39.525 --> 00:03:40.700
+It is not used up.
+
+00:03:41.800 --> 00:03:42.425
+Bondeson showed it in twenty fifteen.
+
+00:03:44.150 --> 00:03:45.950
+In mice, not just in dishes.
+
+00:03:45.950 --> 00:03:48.000
+David: Then cereblon.
+
+00:03:50.750 --> 00:03:54.275
+A R V eight two five links pomalidomide to
+a B R D four binder.
+
+00:03:55.025 --> 00:03:59.150
+It degrades B R D four below one
+nanomolar.
+
+00:04:00.100 --> 00:04:04.575
+A sister molecule called D B E T one does
+the same.
+
+00:04:05.575 --> 00:04:10.800
+And M Z one gave the first crystal
+structure of the three way complex.
+
+00:04:11.575 --> 00:04:14.125
+Alex: That structure came from the Ciulli
+group.
+
+00:04:14.750 --> 00:04:17.350
+It shows the two proteins touching each
+other.
+
+00:04:18.000 --> 00:04:21.250
+The degrader folds inside a bowl they form
+together.
+
+00:04:21.250 --> 00:04:23.825
+It is the bridge to our next series.
+
+00:04:24.450 --> 00:04:26.250
+But that is a story for later.
+
+00:04:26.875 --> 00:04:29.275
+David: The review is honest about the
+fiddly parts.
+
+00:04:29.650 --> 00:04:30.275
+The linker is one.
+
+00:04:30.875 --> 00:04:36.750
+Three ethylene glycol units give a D C
+fifty of zero point eight micromolar.
+
+00:04:38.250 --> 00:04:41.650
+Add one more unit and the molecule stops
+working entirely.
+
+00:04:42.275 --> 00:04:44.450
+Alex: The dose response is strange too.
+
+00:04:45.000 --> 00:04:47.900
+More drug does not always mean more
+degradation.
+
+00:04:48.775 --> 00:04:51.025
+Past a point, the effect reverses.
+
+00:04:51.525 --> 00:04:53.475
+The review calls it the hook effect.
+
+00:04:53.475 --> 00:04:57.100
+Each end of the molecule grabs its own
+protein.
+
+00:04:57.725 --> 00:05:00.175
+And the three way complex never forms.
+
+00:05:00.850 --> 00:05:04.650
+David: One clever fix is to build the
+molecule inside the cell.
+
+00:05:05.525 --> 00:05:07.350
+Two halves enter separately.
+
+00:05:08.075 --> 00:05:12.525
+A tetrazine and a trans cyclooctene snap
+together inside.
+
+00:05:13.700 --> 00:05:21.475
+The authors call it C L I P T A C. The
+preassembled version does not work.
+
+00:05:22.250 --> 00:05:24.400
+Only the in cell version does.
+
+00:05:25.300 --> 00:05:26.650
+Alex: Fourth family.
+
+00:05:30.900 --> 00:05:32.950
+S N I P E R. These recruit a different
+ligase.
+
+00:05:33.013 --> 00:05:34.263
+C I A P one.
+
+00:05:36.400 --> 00:05:37.375
+The first versions used bestatin.
+
+00:05:39.150 --> 00:05:46.125
+A later ligand called L C L one six one
+pushed potency to low nanomolar.
+
+00:05:46.750 --> 00:05:48.975
+David: But S N I P E Rs have a flaw.
+
+00:05:49.675 --> 00:05:51.400
+They destroy the ligase too.
+
+00:05:52.375 --> 00:05:54.275
+And one version works in mouse tumors.
+
+00:05:55.000 --> 00:05:56.400
+So the idea is real.
+
+00:05:57.075 --> 00:05:58.625
+The trade off is real too.
+
+00:05:58.625 --> 00:06:00.225
+Alex: Fifth family.
+
+00:06:00.800 --> 00:06:02.125
+Hydrophobic tagging.
+
+00:06:02.650 --> 00:06:03.800
+The idea is simple.
+
+00:06:04.350 --> 00:06:06.300
+Stick a greasy tag on a protein.
+
+00:06:06.950 --> 00:06:08.875
+The cell thinks it is misfolded.
+
+00:06:09.300 --> 00:06:12.100
+And the quality control machinery clears
+it away.
+
+00:06:12.775 --> 00:06:14.550
+David: The oldest example is fulvestrant.
+
+00:06:16.100 --> 00:06:17.450
+A breast cancer drug.
+
+00:06:18.150 --> 00:06:20.275
+It destroys the estrogen receptor.
+
+00:06:21.025 --> 00:06:22.800
+It has been in the clinic for years.
+
+00:06:23.550 --> 00:06:24.925
+But it must be injected.
+
+00:06:25.625 --> 00:06:27.625
+It is poorly absorbed as a pill.
+
+00:06:28.500 --> 00:06:32.625
+Alex: The lab version uses an adamantyl
+tag on a chloroalkane.
+
+00:06:32.625 --> 00:06:35.550
+It cleared HaloTag fusions in cells.
+
+00:06:36.175 --> 00:06:36.925
+In zebrafish.
+
+00:06:37.225 --> 00:06:37.600
+In mice.
+
+00:06:37.975 --> 00:06:39.450
+And it caused no toxicity.
+
+00:06:40.125 --> 00:06:45.225
+A stronger version called H Y T thirty six
+handles even stable fusions.
+
+00:06:45.700 --> 00:06:48.750
+David: But greasy molecules have bad
+properties.
+
+00:06:49.550 --> 00:06:51.200
+They stick to serum proteins.
+
+00:06:51.825 --> 00:06:54.125
+And they are hard to make into clean
+drugs.
+
+00:06:55.725 --> 00:06:56.900
+The idea is general.
+
+00:06:57.550 --> 00:06:59.275
+The chemistry is not yet clean.
+
+00:07:00.875 --> 00:07:01.425
+Alex: Sixth family.
+
+00:07:02.000 --> 00:07:02.850
+The genetic tools.
+
+00:07:04.475 --> 00:07:04.950
+Destabilization domains.
+
+00:07:05.012 --> 00:07:06.262
+Auxin.
+
+00:07:06.850 --> 00:07:07.950
+Split ubiquitin.
+
+00:07:07.950 --> 00:07:11.200
+These need a tag engineered into the
+protein.
+
+00:07:11.675 --> 00:07:12.450
+They are precise.
+
+00:07:13.100 --> 00:07:16.000
+But they cannot touch a natural protein in
+a patient.
+
+00:07:17.275 --> 00:07:18.700
+David: Auxin is the fastest of all.
+
+00:07:19.125 --> 00:07:20.650
+Thirty minutes to full effect.
+
+00:07:21.425 --> 00:07:23.725
+But it needs genetic changes to work.
+
+00:07:24.425 --> 00:07:26.825
+And it has never worked in a live animal.
+
+00:07:27.550 --> 00:07:29.250
+Alex: The review ends with a scorecard.
+
+00:07:29.775 --> 00:07:30.575
+Seven systems.
+
+00:07:30.850 --> 00:07:31.400
+Four columns.
+
+00:07:32.125 --> 00:07:33.875
+Does it need genetic modification.
+
+00:07:34.375 --> 00:07:35.450
+Does it work in animals.
+
+00:07:35.850 --> 00:07:36.550
+How fast.
+
+00:07:36.875 --> 00:07:37.475
+Is it approved.
+
+00:07:38.325 --> 00:07:40.575
+David: Proteasome inhibitors are fast.
+
+00:07:41.975 --> 00:07:42.400
+Under one hour.
+
+00:07:42.400 --> 00:07:43.525
+And approved.
+
+00:07:43.525 --> 00:07:45.825
+But they hit everything.
+
+00:07:46.725 --> 00:07:48.750
+The glue drugs are approved too.
+
+00:07:49.500 --> 00:07:51.050
+But they reach few targets.
+
+00:07:53.200 --> 00:07:55.475
+P R O T A Cs take four to twelve hours.
+
+00:07:56.175 --> 00:07:57.675
+They are not approved yet.
+
+00:07:58.350 --> 00:08:00.275
+But they reach the most targets.
+
+00:08:01.600 --> 00:08:02.275
+Alex: And the verdict.
+
+00:08:03.025 --> 00:08:11.000
+Of the three techniques that work without
+genetic modification, P R O T A Cs have
+the best chance of becoming new drugs.
+
+00:08:11.800 --> 00:08:13.025
+That sentence was written in twenty
+seventeen.
+
+00:08:15.425 --> 00:08:17.900
+David: The review names the same prizes as
+the last one.
+
+00:08:19.325 --> 00:08:20.625
+Transcription factors.
+
+00:08:20.625 --> 00:08:21.400
+K Ras.
+
+00:08:22.950 --> 00:08:25.025
+Proteins no inhibitor can reach.
+
+00:08:25.925 --> 00:08:28.025
+A degrader only needs to bind.
+
+00:08:28.700 --> 00:08:30.100
+It does not need to block.
+
+00:08:30.925 --> 00:08:32.475
+Alex: So where does the series end.
+
+00:08:33.200 --> 00:08:35.900
+We started with a poison that stops the
+proteasome.
+
+00:08:36.575 --> 00:08:38.600
+We watched the field learn to aim it.
+
+00:08:39.275 --> 00:08:42.350
+This review says the toolbox is bigger
+than one machine.
+
+00:08:42.412 --> 00:08:43.662
+Glues.
+
+00:08:43.875 --> 00:08:44.350
+Tags.
+
+00:08:44.850 --> 00:08:45.225
+Recruited ligases.
+
+00:08:46.425 --> 00:08:48.150
+Each with its own trade offs.
+
+00:08:48.825 --> 00:08:51.025
+David: And the next step belongs to the
+future.
+
+00:08:52.250 --> 00:08:56.950
+Two years after this review, the first P R
+O T A C entered a human trial.
+
+00:08:56.950 --> 00:08:59.350
+That is a story for later.
+
+00:09:00.325 --> 00:09:04.475
+Our next series turns to the group that
+solved the first ternary structure.
+
+00:09:05.225 --> 00:09:06.575
+The Ciulli group.
+
+00:09:06.875 --> 00:09:10.925
+And the structural biology that made the
+next generation possible.
+
+00:09:12.050 --> 00:09:14.550
+Alex: Thank you for following the Crews
+series.
+
+00:09:15.100 --> 00:09:15.800
+Eight episodes.
+
+00:09:16.350 --> 00:09:17.350
+Eighteen years.
+
+00:09:17.975 --> 00:09:20.175
+From a soil bacterium to a drug.
+
+00:09:20.850 --> 00:09:25.425
+You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+00:09:26.050 --> 00:09:26.950
+See you next time.
+
