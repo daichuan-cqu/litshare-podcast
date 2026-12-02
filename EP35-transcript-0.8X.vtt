@@ -1,0 +1,698 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.450
+David: Welcome to LitShare.
+
+2
+00:00:01.512 --> 00:00:02.762
+Episode thirty five.
+
+3
+00:00:04.425 --> 00:00:06.175
+Nature Chemical Biology.
+
+4
+00:00:06.875 --> 00:00:07.750
+Alessio Ciulli.
+
+5
+00:00:09.425 --> 00:00:13.650
+The Ternary Structure That Explains M Z
+one's Selectivity.
+
+6
+00:00:14.125 --> 00:00:17.300
+Alex: In the last episode we left a
+question open.
+
+7
+00:00:18.175 --> 00:00:26.050
+M Z one binds B R D two, B R D three, and
+B R D four with about the same strength.
+
+8
+00:00:26.650 --> 00:00:30.075
+Yet it degrades B R D four far more than
+the other two.
+
+9
+00:00:31.500 --> 00:00:32.350
+How does it still pick one?
+
+10
+00:00:33.875 --> 00:00:38.350
+David: Today we get the answer, and the
+answer is a structure.
+
+11
+00:00:39.075 --> 00:00:39.375
+Alex: Right.
+
+12
+00:00:39.700 --> 00:00:44.750
+This is the paper from Morgan Gadd and the
+Ciulli group at Dundee, Nature Chemical
+Biology, two thousand seventeen.
+
+13
+00:00:47.350 --> 00:00:52.200
+It is the first crystal structure of a P R
+O T A C bound to both of its partners at
+once.
+
+14
+00:00:53.000 --> 00:00:58.675
+The E three ligase on one side, the target
+on the other, and the P R O T A C
+sandwiched in between.
+
+15
+00:00:59.175 --> 00:01:01.675
+David: So what exactly did they
+crystallize?
+
+16
+00:01:01.675 --> 00:01:21.350
+Alex: The second bromodomain of B R D
+four, called B R D four B D two, plus M Z
+one, plus V C B, the V H L complex with
+elongin B and elongin C. The structure was
+solved to two point seven angstrom
+resolution.
+
+17
+00:01:22.175 --> 00:01:24.275
+It is in the Protein Data Bank as five T
+thirty-five.
+
+18
+00:01:26.675 --> 00:01:29.525
+David: Remind us what M Z one is made of.
+
+19
+00:01:30.075 --> 00:01:35.050
+Alex: M Z one joins two ligands with a
+three unit P E G linker.
+
+20
+00:01:35.050 --> 00:01:40.050
+One end is J Q one, the pan B E T
+inhibitor.
+
+21
+00:01:40.725 --> 00:01:43.525
+The other end is the V H L ligand.
+
+22
+00:01:44.450 --> 00:01:46.025
+J Q one grabs the bromodomain.
+
+23
+00:01:47.550 --> 00:01:49.675
+The V H L ligand grabs the ligase.
+
+24
+00:01:50.875 --> 00:01:52.600
+The linker holds them together.
+
+25
+00:01:53.050 --> 00:01:56.300
+David: And the structure shows the two
+proteins actually touching?
+
+26
+00:01:57.000 --> 00:01:57.325
+Alex: Yes.
+
+27
+00:01:57.800 --> 00:01:58.925
+That is the surprise.
+
+28
+00:02:00.000 --> 00:02:03.150
+The two proteins do not just hang off the
+ends of M Z one.
+
+29
+00:02:03.700 --> 00:02:10.050
+They come together and form a bowl shaped
+interface, and M Z one sits inside the
+bowl.
+
+30
+00:02:10.050 --> 00:02:15.925
+The new contacts bury six hundred eighty-
+eight square angstroms of surface.
+
+31
+00:02:16.275 --> 00:02:17.950
+David: What holds the bowl together?
+
+32
+00:02:18.675 --> 00:02:20.150
+Alex: The base is hydrophobic.
+
+33
+00:02:20.500 --> 00:02:27.050
+A tryptophan from B R D four, tryptophan
+three seventy-four, sits on the W P F
+shelf.
+
+34
+00:02:27.750 --> 00:02:41.325
+It contacts arginine sixty-nine, proline
+seventy-one, and tyrosine one twelve of V
+H L. Proline seventy-one stacks on top,
+extending the shelf to P W P F.
+
+35
+00:02:41.500 --> 00:02:42.525
+David: What about the rim?
+
+36
+00:02:43.225 --> 00:02:44.975
+Alex: Two electrostatic arms.
+
+37
+00:02:45.675 --> 00:03:06.325
+On one side, aspartate three eighty-one
+and glutamate three eighty-three of B R D
+four form a zipper with arginine one oh
+seven and arginine one oh eight of V H L.
+On the other side, glutamate four thirty-
+eight of B R D four contacts arginine
+sixty-nine of V H L.
+
+38
+00:03:06.550 --> 00:03:08.275
+David: The zipper sounds familiar.
+
+39
+00:03:09.000 --> 00:03:11.750
+Has V H L used those arginines before?
+
+40
+00:03:12.600 --> 00:03:12.875
+Alex: Yes.
+
+41
+00:03:13.275 --> 00:03:18.550
+The same two arginines grip H I F one
+alpha, the natural V H L substrate.
+
+42
+00:03:18.550 --> 00:03:27.625
+Its aspartate five sixty-nine and
+aspartate five seventy-one sit exactly
+where B R D four puts its aspartate and
+glutamate.
+
+43
+00:03:28.275 --> 00:03:32.400
+So M Z one makes B R D four mimic the
+natural substrate.
+
+44
+00:03:32.825 --> 00:03:36.125
+David: Does the linker do anything, or is
+it just a rope?
+
+45
+00:03:36.900 --> 00:03:38.050
+Alex: It does real work.
+
+46
+00:03:38.350 --> 00:03:47.525
+One oxygen of the P E G linker forms a
+hydrogen bond with histidine four thirty-
+seven, a residue found only in B D two
+domains.
+
+47
+00:03:48.225 --> 00:03:50.800
+And M Z one folds onto itself.
+
+48
+00:03:50.800 --> 00:03:59.900
+The linker packs between the bulky tert
+leucine group of the V H L ligand and the
+chlorophenyl ring of J Q one.
+
+49
+00:04:01.650 --> 00:04:07.025
+All together the folding buries about
+nineteen hundred more square angstroms,
+for a total of about twenty-six hundred.
+
+50
+00:04:09.225 --> 00:04:10.550
+David: A structure is a snapshot.
+
+51
+00:04:11.650 --> 00:04:14.325
+How do we know these contacts matter in
+solution?
+
+52
+00:04:15.100 --> 00:04:17.400
+Alex: That is where the calorimetry comes
+in.
+
+53
+00:04:18.025 --> 00:04:24.075
+They used I T C, isothermal titration
+calorimetry, to measure the
+thermodynamics.
+
+54
+00:04:24.075 --> 00:04:27.225
+First they measured each binary step.
+
+55
+00:04:27.550 --> 00:04:30.025
+Then the full ternary complex.
+
+56
+00:04:30.650 --> 00:04:32.300
+The ratio is called alpha.
+
+57
+00:04:33.150 --> 00:04:37.025
+Alpha above one means the two proteins
+help each other bind.
+
+58
+00:04:37.725 --> 00:04:40.800
+The bigger the alpha, the more cooperative
+the complex.
+
+59
+00:04:41.500 --> 00:04:42.100
+David: And the numbers?
+
+60
+00:04:44.700 --> 00:04:45.600
+Alex: B R D four B D two has an alpha of
+eighteen.
+
+61
+00:04:45.662 --> 00:04:46.975
+B R D three B D two is eleven.
+
+62
+00:04:50.200 --> 00:04:51.950
+The B D one domains are only two to three.
+
+63
+00:04:53.650 --> 00:04:58.975
+And B R D four B D two also forms the most
+stable complex overall.
+
+64
+00:04:58.975 --> 00:05:02.525
+About minus twenty-two kilocalories per
+mole.
+
+65
+00:05:03.000 --> 00:05:03.525
+David: Eighteen versus two.
+
+66
+00:05:05.425 --> 00:05:08.850
+What does that mean for how much complex
+actually forms?
+
+67
+00:05:09.600 --> 00:05:13.050
+Alex: They ran the numbers through a model
+of ternary equilibrium.
+
+68
+00:05:14.600 --> 00:05:27.550
+At forty nanomolar protein, the B R D four
+B D two complex is about two and a half
+times more populated than the B R D two B
+D one complex.
+
+69
+00:05:28.900 --> 00:05:33.550
+And a proximity assay called Alpha LISA
+showed the same trend.
+
+70
+00:05:36.750 --> 00:05:38.650
+B R D four B D two gives the strongest
+signal.
+
+71
+00:05:41.750 --> 00:05:43.025
+B R D two B D one gives the weakest.
+
+72
+00:05:43.500 --> 00:05:44.975
+David: Correlation is nice.
+
+73
+00:05:45.650 --> 00:05:48.900
+But did they prove the contacts cause the
+cooperativity?
+
+74
+00:05:49.775 --> 00:05:51.650
+Alex: They did a swap experiment.
+
+75
+00:05:52.100 --> 00:05:56.300
+In B R D four B D two the three key
+residues are lysine three seventy-eight,
+glutamate three eighty-three, and alanine
+three eighty-four.
+
+76
+00:06:02.900 --> 00:06:10.375
+In B R D two B D one the corresponding
+residues are glutamine, valine, and
+lysine.
+
+77
+00:06:10.775 --> 00:06:12.200
+So they swapped them.
+
+78
+00:06:13.300 --> 00:06:16.175
+David: And the cooperativity followed the
+residues?
+
+79
+00:06:17.350 --> 00:06:17.950
+Alex: Exactly.
+
+80
+00:06:18.975 --> 00:06:23.625
+The B R D four mutant, called Q V K,
+dropped from an alpha of eighteen to four.
+
+81
+00:06:25.925 --> 00:06:30.525
+The B R D two mutant, called K E A, rose
+to an alpha of eight.
+
+82
+00:06:31.750 --> 00:06:33.425
+And here is the key control.
+
+83
+00:06:33.425 --> 00:06:39.650
+Neither mutant changed how tightly M Z one
+binds the bromodomain alone.
+
+84
+00:06:40.225 --> 00:06:45.300
+So the switch comes from the protein
+protein contacts, not from the warhead.
+
+85
+00:06:45.750 --> 00:06:48.600
+David: So the structure explains the
+selectivity.
+
+86
+00:06:49.200 --> 00:06:52.200
+Then they used it to design a better
+degrader.
+
+87
+00:06:52.700 --> 00:06:53.175
+Alex: Yes.
+
+88
+00:06:53.625 --> 00:06:55.500
+This is the second half of the paper.
+
+89
+00:06:56.150 --> 00:07:02.000
+The structure showed the tert leucine
+group of the V H L ligand points straight
+toward J Q one.
+
+90
+00:07:02.625 --> 00:07:08.625
+So they replaced it with penicillamine and
+linked it directly to J Q one with a
+thioether bond.
+
+91
+00:07:08.625 --> 00:07:11.950
+The first compound is called A T one.
+
+92
+00:07:12.425 --> 00:07:15.500
+David: Did A T one keep its grip on V H L?
+
+93
+00:07:16.200 --> 00:07:16.825
+Alex: It did.
+
+94
+00:07:17.400 --> 00:07:26.000
+The modified V H L ligand binds V H L with
+a K d of three hundred thirty nanomolar,
+close to the parent ligand.
+
+95
+00:07:26.400 --> 00:07:34.850
+And in I T C, A T one again picks B R D
+four B D two as the most cooperative
+partner.
+
+96
+00:07:35.575 --> 00:07:39.775
+Its alpha is seven, and it forms the most
+stable complex.
+
+97
+00:07:40.600 --> 00:07:44.050
+The mutants behaved the same way as with M
+Z one.
+
+98
+00:07:44.050 --> 00:07:49.525
+So A T one recruits the two proteins in
+the same orientation.
+
+99
+00:07:49.850 --> 00:07:51.125
+David: And in cells?
+
+100
+00:07:52.950 --> 00:08:01.800
+Alex: At one to three micromolar for
+twenty-four hours, A T one depletes B R D
+four and leaves B R D two and B R D three
+alone.
+
+101
+00:08:02.475 --> 00:08:04.350
+And the proteomics is striking.
+
+102
+00:08:05.225 --> 00:08:13.800
+Out of about fifty-seven hundred detected
+proteins, B R D four is the only one
+markedly depleted, down to about forty
+percent.
+
+103
+00:08:15.500 --> 00:08:20.375
+M Z one, by contrast, hits all three B E T
+proteins.
+
+104
+00:08:21.950 --> 00:08:23.700
+David: Exquisite selectivity.
+
+105
+00:08:24.500 --> 00:08:28.925
+But could it be about which lysines get
+ubiquitinated instead?
+
+106
+00:08:30.225 --> 00:08:31.950
+Alex: The authors checked that too.
+
+107
+00:08:32.300 --> 00:08:38.925
+They built a model of the full C R L two V
+H L assembly with the ternary complex
+docked in.
+
+108
+00:08:39.575 --> 00:08:46.075
+Several lysines sit fifty to sixty
+angstroms from the ubiquitin carrying
+enzyme, well within reach.
+
+109
+00:08:46.075 --> 00:08:53.950
+And they mapped one ubiquitination site,
+lysine three forty-six, on B R D four B D
+two.
+
+110
+00:08:54.675 --> 00:08:59.400
+But every B E T bromodomain has many
+surface lysines.
+
+111
+00:08:59.925 --> 00:09:05.000
+So the authors argue lysine access is
+unlikely to explain the selectivity.
+
+112
+00:09:05.650 --> 00:09:09.525
+The population of the ternary complex is
+the deciding factor.
+
+113
+00:09:09.925 --> 00:09:11.800
+David: What are the limits of this study?
+
+114
+00:09:12.375 --> 00:09:12.975
+Alex: Three things.
+
+115
+00:09:13.450 --> 00:09:16.025
+First, the crystal shows one orientation.
+
+116
+00:09:16.725 --> 00:09:19.325
+In solution the proteins may sample
+others.
+
+117
+00:09:19.325 --> 00:09:24.400
+Second, I T C needs large amounts of
+material and is slow.
+
+118
+00:09:25.200 --> 00:09:33.750
+Alpha LISA is faster, but bead based
+assays have their own caveats, and the
+hook effect complicates dose response
+curves.
+
+119
+00:09:34.525 --> 00:09:37.225
+Third, there is no animal data here.
+
+120
+00:09:37.875 --> 00:09:44.375
+The authors note V H L based B E T
+degraders were already bioavailable in
+animals.
+
+121
+00:09:45.075 --> 00:09:48.600
+But this paper itself stays in cells and
+test tubes.
+
+122
+00:09:49.100 --> 00:09:52.525
+David: Why does this paper matter beyond M
+Z one?
+
+123
+00:09:52.525 --> 00:09:56.150
+Alex: Because it changes how degraders
+should be designed.
+
+124
+00:09:56.550 --> 00:09:59.850
+Until now the field mostly used plug and
+play.
+
+125
+00:10:00.450 --> 00:10:02.375
+Try linkers until something works.
+
+126
+00:10:03.175 --> 00:10:06.300
+This paper says design for the ternary
+complex.
+
+127
+00:10:07.100 --> 00:10:10.550
+Pick combinations that make the two
+proteins fit together.
+
+128
+00:10:11.350 --> 00:10:14.425
+That fit adds selectivity on top of
+binding.
+
+129
+00:10:15.175 --> 00:10:19.700
+And it means a promiscuous ligand can
+become a selective degrader.
+
+130
+00:10:20.300 --> 00:10:25.625
+Even a weak ligand could work, if the
+ternary complex is cooperative enough.
+
+131
+00:10:26.175 --> 00:10:28.025
+David: And the idea reaches beyond P R O T
+A Cs.
+
+132
+00:10:28.725 --> 00:10:29.875
+Alex: Yes.
+
+133
+00:10:30.450 --> 00:10:31.975
+Molecular glues do it.
+
+134
+00:10:33.125 --> 00:10:33.975
+Auxin does it in plants.
+
+135
+00:10:34.825 --> 00:10:37.950
+The immunomodulatory drugs do it with
+cereblon.
+
+136
+00:10:38.725 --> 00:10:47.350
+This paper shows that two headed molecules
+can do it too, and that the induced
+interaction can be designed, measured, and
+used.
+
+137
+00:10:47.750 --> 00:10:49.375
+David: One sentence to remember?
+
+138
+00:10:50.025 --> 00:10:52.725
+Alex: M Z one does not just connect two
+proteins.
+
+139
+00:10:53.125 --> 00:10:54.425
+It makes them fit together.
+
+140
+00:10:54.800 --> 00:10:57.400
+And that fit is what picks B R D four.
+
+141
+00:10:58.175 --> 00:11:02.850
+David: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+142
+00:11:03.450 --> 00:11:04.450
+See you next time.
