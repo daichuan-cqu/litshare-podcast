@@ -1,0 +1,541 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.125
+David: Welcome to LitShare.
+
+2
+00:00:02.600 --> 00:00:05.275
+This is Protein Degradation English
+Corner.
+
+3
+00:00:05.337 --> 00:00:06.587
+Episode twenty-five.
+
+4
+00:00:10.075 --> 00:00:10.650
+P N A S, Craig M. Crews.
+
+5
+00:00:14.125 --> 00:00:16.975
+Epoxomicin: The Proteasome Inhibitor That
+Started It All.
+
+6
+00:00:17.625 --> 00:00:21.400
+A natural product that shrinks melanoma
+tumors in mice.
+
+7
+00:00:22.425 --> 00:00:23.950
+Nobody knows how it works.
+
+8
+00:00:24.975 --> 00:00:26.525
+How do you find its target?
+
+9
+00:00:27.450 --> 00:00:29.425
+Alex: That is where this story starts.
+
+10
+00:00:31.650 --> 00:00:36.025
+Epoxomicin comes from a soil bacterium, an
+Actinomycetes strain.
+
+11
+00:00:36.025 --> 00:00:44.500
+It was found in a screen for compounds
+that kill tumors in living mice, against
+mouse B sixteen melanoma.
+
+12
+00:00:45.300 --> 00:00:48.150
+Potent in animals, but its target was a
+mystery.
+
+13
+00:00:49.175 --> 00:00:55.550
+This paper, from Craig Crews's group at
+Yale in nineteen ninety-nine, goes fishing
+for it.
+
+14
+00:00:55.800 --> 00:01:01.000
+David: Before the fishing, why did the
+field need a new proteasome inhibitor at
+all?
+
+15
+00:01:01.950 --> 00:01:03.275
+There were already several.
+
+16
+00:01:04.075 --> 00:01:05.700
+Alex: Because the old ones were dirty.
+
+17
+00:01:06.475 --> 00:01:08.475
+The proteasome is the cell's shredder.
+
+18
+00:01:08.475 --> 00:01:24.475
+It chews up proteins tagged with
+ubiquitin, and it controls the cell cycle,
+antigen presentation, and the inflammatory
+switch N F kappa B. Peptide aldehydes
+blocked the proteasome, but they also
+blocked calpain and lysosomal cathepsins.
+
+19
+00:01:26.000 --> 00:01:33.300
+Vinyl sulfones like N L V S hit cathepsin
+S. Lactacystin, another natural product,
+hit cathepsin A and tripeptidyl peptidase
+two.
+
+20
+00:01:37.525 --> 00:01:38.925
+Every result was muddy.
+
+21
+00:01:39.525 --> 00:01:42.475
+You could never be sure the effect you saw
+came from the proteasome.
+
+22
+00:01:43.200 --> 00:01:48.350
+David: So the team needed a clean tool,
+and epoxomicin might be it.
+
+23
+00:01:48.900 --> 00:01:51.175
+But first they had to prove what it hits.
+
+24
+00:01:52.125 --> 00:01:52.625
+How?
+
+25
+00:01:53.400 --> 00:01:54.675
+Alex: Chemical genetics.
+
+26
+00:01:55.250 --> 00:02:05.475
+They made a biotinylated version of
+epoxomicin, a molecular hook, and fed it
+to mouse lymphoma cells, E L four, for
+four hours.
+
+27
+00:02:06.225 --> 00:02:11.400
+Then they pulled the hook out with
+streptavidin beads and looked at what came
+with it.
+
+28
+00:02:11.400 --> 00:02:13.775
+Three protein bands showed up, twenty-
+three, twenty-eight, and thirty
+kilodaltons.
+
+29
+00:02:19.025 --> 00:02:25.375
+And when they pretreated the cells with
+plain epoxomicin first, the bands
+disappeared.
+
+30
+00:02:26.225 --> 00:02:27.900
+The binding was specific.
+
+31
+00:02:28.525 --> 00:02:30.325
+David: What were the three bands?
+
+32
+00:02:31.225 --> 00:02:34.725
+Alex: Mass spectrometry and Edman
+sequencing gave the answer.
+
+33
+00:02:37.125 --> 00:02:39.000
+The twenty-three kilodalton band was L M P
+seven.
+
+34
+00:02:40.300 --> 00:02:41.875
+The twenty-eight was M E C L one.
+
+35
+00:02:43.075 --> 00:02:53.900
+The thirty was Z. Those are catalytic beta
+subunits of the twenty S proteasome, and
+the team also confirmed the housekeeping
+partner X in human B cells.
+
+36
+00:02:54.750 --> 00:03:00.350
+In short, epoxomicin covalently binds the
+very subunits that do the cutting.
+
+37
+00:03:00.725 --> 00:03:02.150
+David: Binding is one thing.
+
+38
+00:03:02.575 --> 00:03:04.150
+Does it actually stop the cutting?
+
+39
+00:03:05.875 --> 00:03:06.250
+Alex: Yes, and fast.
+
+40
+00:03:06.875 --> 00:03:21.575
+With purified bovine proteasome,
+epoxomicin blocks the chymotrypsin-like
+activity, the cut after large hydrophobic
+residues, with an association rate of
+thirty-five thousand four hundred per
+molar per second.
+
+41
+00:03:22.225 --> 00:03:34.225
+The trypsin-like activity falls about one
+hundred times more slowly, and the P G P H
+activity, the cut after acidic residues,
+about one thousand times more slowly.
+
+42
+00:03:34.700 --> 00:03:36.825
+So it is not equal-opportunity.
+
+43
+00:03:37.400 --> 00:03:39.950
+It prefers the chymotrypsin-like site.
+
+44
+00:03:39.950 --> 00:03:44.050
+David: How does that compare with the
+inhibitors people already had?
+
+45
+00:03:44.525 --> 00:04:00.425
+Alex: On the chymotrypsin-like activity,
+epoxomicin is four to five times faster
+than clasto-lactacystin beta-lactone and N
+L V S, and the paper reports it is eighty
+times faster than lactacystin itself.
+
+46
+00:04:01.200 --> 00:04:03.275
+And here is the selectivity test.
+
+47
+00:04:03.925 --> 00:04:19.275
+At concentrations up to fifty micromolar,
+epoxomicin does not touch trypsin,
+chymotrypsin, papain, calpain, or
+cathepsin B. N L V S, by contrast,
+inhibits cathepsin B at ten micromolar.
+
+48
+00:04:21.450 --> 00:04:23.975
+That is the clean tool the field needed.
+
+49
+00:04:24.575 --> 00:04:26.825
+David: What happens inside a living cell?
+
+50
+00:04:27.525 --> 00:04:30.000
+Alex: The proteasome's substrates pile up.
+
+51
+00:04:30.475 --> 00:04:40.875
+In human endothelial cells, one hundred
+nanomolar of epoxomicin for six hours
+raised the tumor suppressor p fifty-three
+thirty-fold.
+
+52
+00:04:43.375 --> 00:04:46.100
+Lactacystin needed fifty times the dose to
+manage a ten-fold rise.
+
+53
+00:04:46.100 --> 00:04:52.025
+In HeLa cells, ubiquitinated proteins
+accumulated within two hours.
+
+54
+00:04:52.750 --> 00:04:58.025
+Leave it longer than forty-eight hours,
+and more than ninety-five percent of the
+cells die.
+
+55
+00:04:58.950 --> 00:05:02.800
+The proteasome is essential, and shutting
+it down is lethal.
+
+56
+00:05:03.525 --> 00:05:06.050
+That is both the power and the problem.
+
+57
+00:05:06.525 --> 00:05:10.450
+David: The paper's title promises anti-
+inflammatory activity.
+
+58
+00:05:11.200 --> 00:05:14.600
+How does blocking the proteasome calm
+inflammation?
+
+59
+00:05:14.600 --> 00:05:25.075
+Alex: Through N F kappa B. In resting
+cells, N F kappa B is held in the
+cytoplasm by its inhibitor, I kappa B
+alpha.
+
+60
+00:05:25.975 --> 00:05:37.550
+When T N F alpha signals, the proteasome
+destroys I kappa B alpha, and N F kappa B
+moves into the nucleus and switches on
+inflammatory genes.
+
+61
+00:05:38.425 --> 00:05:45.650
+Block the proteasome, and I kappa B alpha
+survives, so N F kappa B stays locked up.
+
+62
+00:05:45.712 --> 00:05:47.025
+David: And the data?
+
+63
+00:05:47.050 --> 00:05:54.400
+Alex: In HeLa cells, T N F alpha destroyed
+I kappa B alpha within fifteen minutes.
+
+64
+00:05:56.650 --> 00:06:01.475
+Pretreatment with ten micromolar
+epoxomicin blocked that destruction ten-
+fold.
+
+65
+00:06:02.325 --> 00:06:13.800
+In a gel-shift assay, the DNA-binding
+activity of N F kappa B fell in a dose-
+dependent way, from one hundred nanomolar
+up.
+
+66
+00:06:14.450 --> 00:06:15.800
+And the control matters.
+
+67
+00:06:15.800 --> 00:06:23.350
+The DNA binding of A P two, a different
+transcription factor, did not change.
+
+68
+00:06:24.025 --> 00:06:31.275
+The effect was specific to the N F kappa B
+pathway, not a general shutdown of the
+nucleus.
+
+69
+00:06:31.950 --> 00:06:36.175
+David: Then the mouse experiment, the ear
+swelling test.
+
+70
+00:06:37.025 --> 00:06:42.800
+Alex: Yes, the picrylchloride model of
+contact sensitivity in BALB/c mice.
+
+71
+00:06:43.625 --> 00:06:51.575
+Mice are immunized with picrylchloride,
+then challenged on the ear six days later,
+and you measure how much the ear swells.
+
+72
+00:06:51.575 --> 00:06:58.225
+Daily epoxomicin at zero point five eight
+milligrams per kilogram cut the swelling
+by forty-four percent.
+
+73
+00:06:59.900 --> 00:07:03.425
+That dose was nontoxic, with no weight
+loss.
+
+74
+00:07:04.075 --> 00:07:13.700
+In a second test, a single high dose of
+two point nine milligrams per kilogram in
+non-immunized mice cut the irritation
+swelling by ninety-five percent.
+
+75
+00:07:15.850 --> 00:07:21.100
+Four mice per group, so this is a small
+study, but the effect is large.
+
+76
+00:07:21.700 --> 00:07:23.350
+David: What about the exact chemistry?
+
+77
+00:07:24.325 --> 00:07:27.525
+How does the epoxyketone grab the
+proteasome?
+
+78
+00:07:27.525 --> 00:07:31.250
+Alex: Here the paper is honest about what
+it does not know.
+
+79
+00:07:31.850 --> 00:07:38.400
+It shows covalent binding to the four
+catalytic subunits, but it does not solve
+the structure of the adduct.
+
+80
+00:07:38.975 --> 00:07:47.350
+The authors speculate that the epoxide is
+switched on inside the active site, by
+hydrogen bonding to a nearby proton-
+donating side chain.
+
+81
+00:07:48.750 --> 00:07:51.900
+The crystal structure would come later,
+from another group.
+
+82
+00:07:52.550 --> 00:07:58.300
+What this paper establishes is the target
+and the selectivity, not the atomic
+mechanism.
+
+83
+00:07:58.900 --> 00:08:01.525
+David: Why does this paper matter for our
+series?
+
+84
+00:08:01.525 --> 00:08:06.850
+It is nineteen ninety-nine, two years
+before the first PROTAC.
+
+85
+00:08:08.450 --> 00:08:10.300
+Alex: Because it is the prequel.
+
+86
+00:08:11.000 --> 00:08:12.750
+First you learn to stop the machine.
+
+87
+00:08:14.500 --> 00:08:24.725
+Epoxomicin proved you could shut down the
+proteasome selectively in a living animal
+and get a real therapeutic effect, less
+inflammation, without poisoning the mouse.
+
+88
+00:08:25.600 --> 00:08:33.850
+Two years later, Crews's group would
+invent the PROTAC, a molecule that aims
+the same machine at one chosen protein.
+
+89
+00:08:34.625 --> 00:08:36.150
+And the chemistry lived on.
+
+90
+00:08:36.150 --> 00:08:44.625
+The epoxyketone pharmacophore became the
+basis of carfilzomib, an approved drug for
+multiple myeloma.
+
+91
+00:08:45.350 --> 00:08:50.100
+One natural product, one clean tool, and a
+whole field follows.
+
+92
+00:08:50.650 --> 00:08:52.000
+David: What are the limits?
+
+93
+00:08:52.850 --> 00:08:53.225
+Alex: Three.
+
+94
+00:08:53.775 --> 00:08:59.050
+First, this is a mouse study with four
+animals per group, and no human data.
+
+95
+00:08:59.800 --> 00:09:06.125
+Second, the forty-four percent reduction
+in the immune-driven response is partial,
+not a cure.
+
+96
+00:09:07.025 --> 00:09:10.400
+Third, the mechanism stops at covalent
+binding.
+
+97
+00:09:10.400 --> 00:09:12.925
+The atomic detail came later.
+
+98
+00:09:13.475 --> 00:09:15.175
+And there is a deeper limit.
+
+99
+00:09:15.800 --> 00:09:18.800
+Shutting down the whole proteasome kills
+cells.
+
+100
+00:09:19.425 --> 00:09:23.925
+That is why aiming it, rather than
+stopping it, became the next idea.
+
+101
+00:09:24.800 --> 00:09:26.100
+David: So the arc is clear.
+
+102
+00:09:27.800 --> 00:09:34.625
+Epoxomicin finds the machine, proves it
+can be stopped cleanly, and sets up the
+question the PROTAC will answer.
+
+103
+00:09:35.725 --> 00:09:39.400
+Next time, we turn the machine around, and
+aim it.
+
+104
+00:09:40.600 --> 00:09:45.300
+You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+105
+00:09:45.300 --> 00:09:47.050
+See you next time.

@@ -16,6 +16,20 @@
     <itunes:image href="https://daichuan-cqu.github.io/litshare-podcast/cover.jpg" />
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>EP25 | PNAS | Craig M. Crews: Epoxomicin: The Proteasome Inhibitor That Started It All</title>
+      <description><![CDATA[Before the PROTAC, there was a mystery: a natural product from a soil bacterium that shrank melanoma tumors in mice, with no known target. In this 1999 PNAS paper, Craig Crews's group at Yale went fishing for it with a biotinylated probe and pulled out the answer — the 20S proteasome. Epoxomicin covalently binds four catalytic beta subunits (LMP7, X, MECL1, Z) and blocks the chymotrypsin-like activity with an association rate of 35,400 per molar per second, four to five times faster than the best inhibitors of the day, while leaving trypsin, chymotrypsin, papain, calpain and cathepsin B untouched up to 50 micromolar. In cells it raises p53 thirty-fold; in mice it cuts ear swelling by 44% at a nontoxic dose and by 95% in the irritation model, by blocking NF-kappa-B. The paper is honest about what it does not show — the atomic structure of the adduct came later. The epoxyketone pharmacophore went on to become carfilzomib, an approved multiple myeloma drug. The prequel to the PROTAC: first stop the machine, then aim it.
+
+Paper: Meng, L. et al. "Epoxomicin, a potent and selective proteasome inhibitor, exhibits in vivo antiinflammatory activity." Proceedings of the National Academy of Sciences USA 96, 10403–10408 (1999). DOI: 10.1073/pnas.96.17.10403]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP25-0.8X.mp3" length="2352653" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP25-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP25-0.8X.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 16:02:28 +0800</pubDate>
+      <itunes:duration>9:48</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
 <item>
       <title>EP24 | Adv Sci | Stuart L. Schreiber: A DNA-Encoded Library for Cooperative Inducers of Proximity</title>
       <description><![CDATA[Molecular glues are usually found by luck. In this 2026 Advanced Science paper, Bingqi Tong and the Schreiber lab — with Novartis — built a platform to find them on purpose: a DNA-encoded library that screens directly for chemical inducers of proximity. One generic precursor library, built by on-DNA strained allene cycloaddition, becomes three presenter-specific libraries — CRBN, VHL and FKBP12, nearly a million compounds in total. Screening the CRBN library against BRD9 found B67b, a molecular glue-like compound with cooperativity above 300: its binary Kd is above 20 micromolar, but with cereblon present it binds BRD9 at about 60 nanomolar, and a single stereocentre flip destroys the effect. In synovial sarcoma cells it stops growth as well as a potent BRD9 degrader — yet it does not degrade BRD9 at all, a reminder that cooperativity and degradation are not the same thing. The closing episode of the Schreiber series: from one glue found in 1991 to a platform for finding many.
