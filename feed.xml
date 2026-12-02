@@ -17,6 +17,20 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>EP31 | Cell Chem Biol | Craig M. Crews: Targeted Protein Degradation: From Chemical Biology to Drug Discovery</title>
+      <description><![CDATA[This episode is different: not a single experiment, but a review — the field looking at itself in the mirror in 2017. Sixteen years after the first PROTAC, Craig Crews and Philipp Cromm take stock. Most drugs work by occupancy: an inhibitor must sit on its target and stay above ninety percent inhibition at all times. Degraders work by event: one brief meeting with the cell's destruction machinery is enough, and only about twenty percent of the human proteome is reachable with the old tools. The review walks the whole road — HSP90 inhibition, the SERD fulvestrant, hydrophobic tagging that reached the undruggable pseudokinase Her3 — then the PROTAC timeline: the 2001 proof of concept, the VHL ligand with a Kd of 185 nanomolar, HaloPROTACs at 19 nanomolar, the catalytic proof in animals, and ARV-825 degrading BRD4 at picomolar doses. Its most beautiful moment is the first ternary crystal structure, MZ1 holding BRD4 and VHL together in a bowl. And it is honest about what is missing: the linker, resistance, and the clinic — in 2017, no PROTAC had yet entered a human. The midpoint of the series: the science is proven, the drug is not here yet.
+
+Paper: Cromm, P. M. & Crews, C. M. "Targeted Protein Degradation: from Chemical Biology to Drug Discovery." Cell Chemical Biology 24, 1003–1017 (2017). DOI: 10.1016/j.chembiol.2017.05.024]]></description>
+      <enclosure url="https://daichuan-cqu.github.io/litshare-podcast/EP31-0.8X.mp3" length="2785325" type="audio/mpeg" />
+      <podcast:transcript url="https://daichuan-cqu.github.io/litshare-podcast/EP31-transcript-0.8X.vtt" type="text/vtt" />
+      <guid>https://daichuan-cqu.github.io/litshare-podcast/EP31-0.8X.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 17:19:33 +0800</pubDate>
+      <itunes:duration>11:36</itunes:duration>
+      <itunes:episode>31</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>EP30 | Chem Biol | Craig M. Crews: ARV-825: Hijacking Cereblon to Degrade BRD4</title>
       <description><![CDATA[Until this paper, every PROTAC in this series used the VHL ligase. In 2015, Jing Lu at Arvinas and Craig M. Crews at Yale built ARV-825, the first cereblon-based PROTAC, and aimed it at BRD4, the transcriptional regulator that drives c-MYC in Burkitt lymphoma. The problem it solves is real: BRD4 inhibitors make BRD4 pile up several-fold, suppress c-MYC incompletely even at ten times the IC50, and lose their effect within four hours of washout. ARV-825 — an OTX015-derived binder linked to pomalidomide by a flexible PEG linker — degrades BRD4 with a DC50 below one nanomolar, more than half gone within two hours, even though it binds BRD4 at 28 to 90 nanomolar and cereblon at about three micromolar: the gap is catalysis, one molecule destroying many targets. Excess pomalidomide, proteasome blockers and a broken N-methylated analogue confirm the cereblon mechanism. The payoff is functional: c-MYC stays down for twenty-four hours after washout, and the PROTAC triggers apoptosis where high-dose inhibitors do not. A correction: this paper's molecule is ARV-825, not dBET1, which was a parallel paper from another team. And a limit, stated plainly: BRD2 and BRD3 go down too, and there is no animal data yet. The second engine of the PROTAC field: cereblon, the ligase that later took over.
 

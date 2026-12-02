@@ -1,0 +1,670 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.025
+David: Welcome to LitShare.
+
+00:00:02.088 --> 00:00:03.338
+Episode thirty one.
+
+00:00:04.150 --> 00:00:06.100
+Cell Chemical Biology.
+
+00:00:06.750 --> 00:00:07.450
+Craig M. Crews.
+
+00:00:08.875 --> 00:00:10.750
+Targeted protein degradation.
+
+00:00:10.750 --> 00:00:14.575
+From chemical biology to drug discovery.
+
+00:00:15.450 --> 00:00:17.025
+Alex: This episode is different.
+
+00:00:17.650 --> 00:00:19.350
+It is not a single experiment.
+
+00:00:19.775 --> 00:00:20.575
+It is a review.
+
+00:00:21.100 --> 00:00:23.150
+The field looks at itself in the mirror.
+
+00:00:23.725 --> 00:00:24.150
+The year is twenty seventeen.
+
+00:00:26.125 --> 00:00:27.675
+David: And the picture is striking.
+
+00:00:28.500 --> 00:00:33.125
+Sixteen years after the first P R O T A C,
+the science is proven.
+
+00:00:33.125 --> 00:00:35.825
+The drug is not here yet.
+
+00:00:36.250 --> 00:00:39.025
+That gap is the story of this review.
+
+00:00:39.850 --> 00:00:44.825
+Alex: If you followed this series, you
+have heard this story paper by paper.
+
+00:00:44.887 --> 00:00:46.137
+Epoxomicin.
+
+00:00:47.325 --> 00:00:50.700
+The first P R O T A C. The V H L ligand.
+
+00:00:51.800 --> 00:00:52.075
+Halo P R O T A Cs.
+
+00:00:54.325 --> 00:00:56.400
+Catalysis in a live animal.
+
+00:00:56.463 --> 00:00:57.713
+A R V eight two five.
+
+00:00:59.850 --> 00:01:03.375
+Today Crews gathers all of it into one
+picture.
+
+00:01:04.050 --> 00:01:05.950
+David: Let us start with the central idea.
+
+00:01:05.950 --> 00:01:08.850
+Most drugs work by occupancy.
+
+00:01:09.150 --> 00:01:12.675
+An inhibitor sits on its target and blocks
+it.
+
+00:01:13.325 --> 00:01:15.250
+To work, it must stay there.
+
+00:01:16.125 --> 00:01:21.150
+The drug level must stay above ninety
+percent inhibition at all times.
+
+00:01:21.900 --> 00:01:23.150
+Alex: That is a hard demand.
+
+00:01:23.675 --> 00:01:25.350
+High doses bring side effects.
+
+00:01:25.700 --> 00:01:28.225
+And some proteins have no pocket to block.
+
+00:01:28.875 --> 00:01:30.400
+They are transcription factors.
+
+00:01:30.825 --> 00:01:31.675
+They are scaffolds.
+
+00:01:32.100 --> 00:01:34.300
+They have no enzyme activity to inhibit.
+
+00:01:35.100 --> 00:01:36.775
+David: The review puts a number on it.
+
+00:01:37.375 --> 00:01:42.425
+Only about twenty percent of the human
+proteome is reachable with the old tools.
+
+00:01:43.425 --> 00:01:45.775
+The rest is called undruggable.
+
+00:01:46.475 --> 00:01:48.325
+Alex: Degradation changes the demand.
+
+00:01:48.750 --> 00:01:51.150
+A degrader does not need to block
+anything.
+
+00:01:51.600 --> 00:01:53.250
+It only needs a brief meeting.
+
+00:01:53.850 --> 00:01:57.025
+It brings the target to the cell's own
+destruction machine.
+
+00:01:57.600 --> 00:02:00.225
+Then it walks away and finds the next
+target.
+
+00:02:00.875 --> 00:02:04.275
+David: That machine is the ubiquitin
+proteasome system.
+
+00:02:05.225 --> 00:02:07.175
+Three enzymes work in a chain.
+
+00:02:08.325 --> 00:02:10.525
+E one activates ubiquitin.
+
+00:02:11.325 --> 00:02:12.825
+E two carries it.
+
+00:02:13.500 --> 00:02:15.600
+E three chooses the target.
+
+00:02:15.600 --> 00:02:18.525
+Alex: The E three ligases are the key.
+
+00:02:19.125 --> 00:02:22.500
+The human genome encodes more than six
+hundred of them.
+
+00:02:23.125 --> 00:02:25.750
+Only two E one enzymes exist.
+
+00:02:26.625 --> 00:02:29.275
+And only about forty E two enzymes.
+
+00:02:30.250 --> 00:02:33.000
+The diversity lives in the E three family.
+
+00:02:33.575 --> 00:02:36.725
+That is why they are the address labels of
+this field.
+
+00:02:37.150 --> 00:02:44.825
+David: A chain of at least four ubiquitins
+linked through lysine forty eight marks a
+protein for the proteasome.
+
+00:02:46.412 --> 00:02:48.975
+The proteasome then shreds it.
+
+00:02:49.975 --> 00:02:53.775
+The review walks through three E three
+families.
+
+00:02:54.400 --> 00:02:58.375
+RING ligases hand ubiquitin over directly.
+
+00:03:01.375 --> 00:03:07.525
+H E C T and R B R ligases take it onto
+themselves first and then pass it on.
+
+00:03:08.300 --> 00:03:12.150
+Alex: Before the P R O T A C, the field
+tried other roads.
+
+00:03:12.750 --> 00:03:15.150
+The first road was H S P ninety.
+
+00:03:15.875 --> 00:03:19.575
+This chaperone folds more than two hundred
+client proteins.
+
+00:03:20.300 --> 00:03:22.450
+Block it and the clients fall apart.
+
+00:03:22.450 --> 00:03:24.750
+David: It did not work as a drug.
+
+00:03:25.350 --> 00:03:28.300
+No H S P ninety inhibitor has won
+approval.
+
+00:03:29.025 --> 00:03:31.550
+The drug hits too many clients at once.
+
+00:03:32.450 --> 00:03:33.975
+The side effects are severe.
+
+00:03:34.525 --> 00:03:36.375
+And the pharmacology is poor.
+
+00:03:37.375 --> 00:03:40.400
+Alex: The second road was older than the
+field knew.
+
+00:03:41.750 --> 00:03:43.250
+Fulvestrant is a breast cancer drug.
+
+00:03:43.775 --> 00:03:44.475
+It was approved in two thousand two.
+
+00:03:46.550 --> 00:03:49.000
+It does not just block the estrogen
+receptor.
+
+00:03:49.775 --> 00:03:50.725
+It destroys it.
+
+00:03:51.225 --> 00:03:55.475
+It was the first molecule known to destroy
+its target selectively.
+
+00:03:56.200 --> 00:03:59.175
+David: The third road is hydrophobic
+tagging.
+
+00:03:59.625 --> 00:04:02.250
+A greasy tag is attached to a ligand.
+
+00:04:02.675 --> 00:04:05.575
+The cell sees a fake unfolded protein.
+
+00:04:06.475 --> 00:04:09.175
+The quality control machinery clears it
+away.
+
+00:04:09.875 --> 00:04:11.300
+Alex: The tag of choice is adamantyl.
+
+00:04:12.400 --> 00:04:14.250
+It is a small greasy cage.
+
+00:04:14.875 --> 00:04:20.125
+It degraded HaloTag fusion proteins in
+cells and in live zebrafish and mice.
+
+00:04:20.775 --> 00:04:21.575
+It even reached Her three.
+
+00:04:23.400 --> 00:04:23.850
+Her three is a pseudokinase.
+
+00:04:25.275 --> 00:04:27.475
+It has almost no enzyme activity.
+
+00:04:28.100 --> 00:04:29.650
+No inhibitor can touch it.
+
+00:04:30.200 --> 00:04:33.475
+A degrader cut it down at submicromolar
+doses.
+
+00:04:34.150 --> 00:04:35.325
+David: But the tag has limits.
+
+00:04:36.050 --> 00:04:38.000
+The mechanism is not fully clear.
+
+00:04:38.625 --> 00:04:41.575
+And greasy molecules stick to serum
+proteins.
+
+00:04:42.550 --> 00:04:44.375
+The field wanted a cleaner machine.
+
+00:04:45.375 --> 00:04:47.725
+That is where the P R O T A C comes in.
+
+00:04:48.450 --> 00:04:49.600
+Alex: The first proof came in two thousand
+one.
+
+00:04:51.225 --> 00:04:52.825
+The molecule had two ends.
+
+00:04:53.375 --> 00:04:54.950
+One end was ovalicin.
+
+00:04:55.525 --> 00:04:58.125
+It binds the enzyme Met A P two.
+
+00:04:58.700 --> 00:05:03.725
+The other end was a ten amino acid piece
+of I kappa B alpha.
+
+00:05:04.450 --> 00:05:07.400
+It binds the ligase beta T R C P.
+
+00:05:08.025 --> 00:05:10.950
+David: In frog egg extracts, it worked.
+
+00:05:11.775 --> 00:05:14.750
+Met A P two was ubiquitinated and
+destroyed.
+
+00:05:15.550 --> 00:05:22.000
+In human cells, the same design degraded
+the estrogen receptor and the androgen
+receptor.
+
+00:05:22.475 --> 00:05:24.725
+But it needed microinjection.
+
+00:05:25.400 --> 00:05:27.750
+The peptide could not cross the membrane.
+
+00:05:28.425 --> 00:05:30.275
+And its potency was only micromolar.
+
+00:05:32.025 --> 00:05:34.450
+Alex: The next step swapped the peptide.
+
+00:05:35.050 --> 00:05:40.750
+The V H L ligase reads a hydroxylated
+proline in H I F one alpha.
+
+00:05:40.750 --> 00:05:47.075
+A short peptide with that mark was fused
+to a tail of eight D arginines.
+
+00:05:47.525 --> 00:05:50.275
+It entered cells and degraded its targets.
+
+00:05:50.950 --> 00:05:56.750
+David: The first P R O T A C studied in a
+live animal was a phospho P R O T A C. It
+was a prodrug.
+
+00:05:58.250 --> 00:06:01.250
+A kinase called Her two switched it on.
+
+00:06:02.150 --> 00:06:11.500
+Once on, it destroyed P I three K. A
+second version used Trk A and destroyed F
+R S two alpha.
+
+00:06:11.500 --> 00:06:14.050
+Alex: Peptides are still peptides.
+
+00:06:14.400 --> 00:06:14.925
+They are big.
+
+00:06:15.375 --> 00:06:16.175
+They are cut by proteases.
+
+00:06:17.500 --> 00:06:21.625
+The field needed small molecule handles
+for E three ligases.
+
+00:06:22.350 --> 00:06:23.850
+Three arrived in turn.
+
+00:06:24.425 --> 00:06:26.550
+David: The first was nutlin three a.
+
+00:06:27.200 --> 00:06:28.950
+It binds M D M two.
+
+00:06:29.775 --> 00:06:34.775
+M D M two is the ligase that destroys the
+tumor suppressor p fifty three.
+
+00:06:35.850 --> 00:06:39.775
+A nutlin based degrader removed the
+androgen receptor.
+
+00:06:40.475 --> 00:06:42.650
+But only at micromolar doses.
+
+00:06:43.800 --> 00:06:46.050
+M D M two looked less promising.
+
+00:06:47.050 --> 00:06:48.100
+Alex: The second was bestatin.
+
+00:06:49.250 --> 00:06:51.900
+It binds the ligase C I A P one.
+
+00:06:52.550 --> 00:06:57.950
+These degraders are called S N I P E R.
+They degraded many targets.
+
+00:06:58.625 --> 00:07:01.075
+But bestatin also binds other enzymes.
+
+00:07:01.800 --> 00:07:04.175
+And C I A P one destroys itself.
+
+00:07:04.900 --> 00:07:10.925
+A later ligand called L C L one six one
+pushed the potency to low nanomolar.
+
+00:07:11.550 --> 00:07:14.275
+And it worked in mouse tumors for the
+first time.
+
+00:07:14.275 --> 00:07:16.375
+David: The third was the breakthrough.
+
+00:07:17.200 --> 00:07:23.500
+A small molecule for V H L. It is called V
+H L ligand one.
+
+00:07:24.375 --> 00:07:28.375
+It binds with a K D of one hundred eighty
+five nanomolar.
+
+00:07:29.375 --> 00:07:32.225
+Its R hydroxyproline is essential.
+
+00:07:33.100 --> 00:07:36.675
+Flip that single stereocenter and binding
+is gone.
+
+00:07:37.875 --> 00:07:48.025
+Alex: Built into Halo P R O T A Cs, it
+degraded green fluorescent protein with a
+D C fifty of nineteen nanomolar and a
+maximum degradation of ninety percent.
+
+00:07:49.875 --> 00:07:52.975
+That number set the standard for the
+field.
+
+00:07:53.525 --> 00:07:56.850
+David: Then came the proof that changed
+everything.
+
+00:08:00.000 --> 00:08:03.625
+In twenty fifteen, Bondeson and colleagues
+showed a P R O T A C works catalytically.
+
+00:08:04.250 --> 00:08:07.900
+A substoichiometric amount destroyed its
+target.
+
+00:08:08.725 --> 00:08:09.600
+One molecule.
+
+00:08:09.600 --> 00:08:10.950
+Many rounds.
+
+00:08:11.900 --> 00:08:13.575
+The drug is not consumed.
+
+00:08:14.200 --> 00:08:18.475
+Alex: The same study made a degrader for
+the estrogen related receptor alpha.
+
+00:08:19.125 --> 00:08:19.875
+It worked in mice.
+
+00:08:21.275 --> 00:08:23.225
+About forty percent of the target was gone
+in the tumor.
+
+00:08:23.750 --> 00:08:28.250
+That was the first catalytic P R O T A C
+in a live animal.
+
+00:08:28.750 --> 00:08:30.600
+David: And then cereblon arrived.
+
+00:08:31.325 --> 00:08:43.375
+Drugs like pomalidomide bind the ligase C
+R B N. Link pomalidomide to the B R D four
+inhibitor O T X zero one five and you get
+A R V eight two five.
+
+00:08:48.000 --> 00:08:50.600
+Alex: A R V eight two five is the molecule
+from our last episode.
+
+00:08:51.200 --> 00:08:54.575
+It degrades B R D four at picomolar doses.
+
+00:08:55.375 --> 00:08:59.350
+It beats its parent inhibitor in lymphoma
+and leukemia models.
+
+00:09:00.025 --> 00:09:06.000
+A sister molecule called D B E T one does
+the same with J Q one.
+
+00:09:06.725 --> 00:09:11.325
+And A R V seven seven one pushes into
+prostate cancer.
+
+00:09:12.150 --> 00:09:13.875
+It shrank tumors that resist enzalutamide.
+
+00:09:15.550 --> 00:09:19.300
+David: The review's most beautiful moment
+is a crystal structure.
+
+00:09:21.975 --> 00:09:26.050
+In twenty seventeen, the Ciulli group
+solved the first ternary complex.
+
+00:09:26.850 --> 00:09:32.725
+M Z one holds B R D four and V H L
+together.
+
+00:09:34.175 --> 00:09:35.825
+The two proteins touch each other.
+
+00:09:36.400 --> 00:09:37.400
+They form a bowl.
+
+00:09:38.250 --> 00:09:40.550
+The degrader folds inside it.
+
+00:09:41.050 --> 00:09:42.425
+Alex: That structure explains selectivity.
+
+00:09:43.800 --> 00:09:49.100
+M Z one favors B R D four over B R D two
+and B R D three.
+
+00:09:49.100 --> 00:09:52.975
+From that structure, the group designed A
+T one.
+
+00:09:53.675 --> 00:09:57.225
+It degrades B R D four and almost nothing
+else.
+
+00:09:57.800 --> 00:09:59.950
+David: The review is honest about what is
+missing.
+
+00:10:00.525 --> 00:10:02.750
+The linker matters more than people
+thought.
+
+00:10:03.525 --> 00:10:07.325
+Its length and its chemistry change
+potency and cell entry.
+
+00:10:08.175 --> 00:10:10.600
+A plug and play design is possible.
+
+00:10:11.200 --> 00:10:13.800
+But each new target needs its own tuning.
+
+00:10:14.525 --> 00:10:16.525
+Alex: Resistance is the open question.
+
+00:10:17.050 --> 00:10:19.975
+A degrader does not depend on blocking a
+pocket.
+
+00:10:20.550 --> 00:10:23.875
+So mutations that weaken binding may
+matter less.
+
+00:10:24.525 --> 00:10:26.525
+But the cell can still fight back.
+
+00:10:27.075 --> 00:10:29.000
+It can lose the E three ligase.
+
+00:10:29.425 --> 00:10:31.250
+Or it can pump the drug out.
+
+00:10:31.800 --> 00:10:33.925
+David: And the clinical question is still
+open.
+
+00:10:34.900 --> 00:10:37.925
+The review says trials are planned for the
+near future.
+
+00:10:40.700 --> 00:10:42.800
+In twenty seventeen, no P R O T A C has
+entered a human.
+
+00:10:43.775 --> 00:10:45.050
+The science is proven.
+
+00:10:45.650 --> 00:10:47.200
+The drug is not here yet.
+
+00:10:47.675 --> 00:10:49.250
+Alex: The review names the prizes.
+
+00:10:50.025 --> 00:10:50.150
+C Myc.
+
+00:10:51.200 --> 00:10:51.325
+K Ras.
+
+00:10:52.450 --> 00:10:53.350
+Transcription factors.
+
+00:10:53.412 --> 00:10:54.662
+Pseudokinases.
+
+00:10:55.375 --> 00:10:57.600
+Proteins no inhibitor could ever reach.
+
+00:10:58.125 --> 00:11:00.050
+The challenge is finding a handle on each
+one.
+
+00:11:01.250 --> 00:11:03.325
+But a degrader only needs to bind.
+
+00:11:03.875 --> 00:11:05.050
+It does not need to block.
+
+00:11:05.725 --> 00:11:09.150
+That gives the field more chances than
+inhibition ever did.
+
+00:11:09.850 --> 00:11:11.675
+David: That is the midpoint of this
+series.
+
+00:11:12.475 --> 00:11:14.875
+We started with a poison that stops the
+proteasome.
+
+00:11:16.400 --> 00:11:18.800
+We watched the field learn to aim it.
+
+00:11:19.525 --> 00:11:23.100
+This review gathers sixteen years into one
+picture.
+
+00:11:23.950 --> 00:11:25.700
+The next step is the clinic.
+
+00:11:26.275 --> 00:11:29.025
+And that step belongs to the future.
+
+00:11:29.900 --> 00:11:34.450
+Alex: You have been listening to Protein
+Degradation English Corner, from Litshare.
+
+00:11:34.850 --> 00:11:35.625
+See you next time.
